@@ -67,7 +67,15 @@
       "givenName": "Lucas",
       "familyName": "Melgarejo",
       "url": "https://lucasmelgarejo.me/",
-      "image": "https://lucasmelgarejo.me/og-image.png",
+      "image": {
+        "@type": "ImageObject",
+        "@id": "https://lucasmelgarejo.me/#photo",
+        "url": "https://lucasmelgarejo.me/lucas-melgarejo.jpg",
+        "contentUrl": "https://lucasmelgarejo.me/lucas-melgarejo.jpg",
+        "width": 800,
+        "height": 800,
+        "caption": "Lucas Melgarejo"
+      },
       "mainEntityOfPage": {
         "@id": "https://lucasmelgarejo.me/#profilepage"
       },
@@ -301,6 +309,7 @@
     <!-- HERO -->
     <section class="hero" id="inicio" aria-labelledby="hero-title">
       <div class="container hero-inner">
+        <div class="hero-copy">
         <p class="eyebrow reveal">Buenos Aires, Argentina</p>
         <h1 id="hero-title" class="reveal">Lucas Melgarejo</h1>
         <p class="hero-lead reveal">
@@ -313,6 +322,11 @@
           <a class="btn btn-ghost" href="https://www.linkedin.com/in/lucas-melgarejo" rel="me noopener" target="_blank">LinkedIn <span aria-hidden="true">↗</span><span class="visually-hidden"> (se abre en una pestaña nueva)</span></a>
           <a class="btn btn-ghost" href="https://github.com/lmelgarejoguerrero" rel="me noopener" target="_blank">GitHub <span aria-hidden="true">↗</span><span class="visually-hidden"> (se abre en una pestaña nueva)</span></a>
         </div>
+        </div>
+
+        <figure class="profile-photo hero-photo reveal">
+          <img src="/lucas-melgarejo.jpg" alt="Lucas Melgarejo" width="800" height="800" fetchpriority="high" decoding="async">
+        </figure>
 
         <dl class="highlights reveal" aria-label="Resumen actual">
           <div class="highlight-card">
