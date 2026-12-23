@@ -62,6 +62,15 @@
         "@id": "https://lucasmelgarejo.me/#person",
         "name": "Lucas Melgarejo",
         "url": "https://lucasmelgarejo.me/",
+        "image": {
+          "@type": "ImageObject",
+          "@id": "https://lucasmelgarejo.me/#photo",
+          "url": "https://lucasmelgarejo.me/lucas-melgarejo.jpg",
+          "contentUrl": "https://lucasmelgarejo.me/lucas-melgarejo.jpg",
+          "width": 800,
+          "height": 800,
+          "caption": "Lucas Melgarejo"
+        },
         "sameAs": [
           "https://www.linkedin.com/in/lucas-melgarejo",
           "https://github.com/lmelgarejoguerrero",
@@ -189,7 +198,8 @@
           <li><span aria-current="page">Sobre mí</span></li>
         </ol>
       </nav>
-      <section class="page-hero container" aria-labelledby="page-title">
+      <section class="page-hero container page-hero-profile" aria-labelledby="page-title">
+        <div class="page-hero-copy">
         <p class="eyebrow reveal">Biografía · Buenos Aires, Argentina</p>
         <h1 id="page-title" class="reveal">Sobre Lucas Melgarejo</h1>
         <p class="hero-lead reveal">
@@ -197,6 +207,10 @@
           ITBA y <strong>pasante Back Office en Newsan</strong>. Trabaja en la intersección de negocios,
           tecnología, datos, producto e IA aplicada.
         </p>
+        </div>
+        <figure class="profile-photo page-photo reveal">
+          <img src="/lucas-melgarejo.jpg" alt="Lucas Melgarejo" width="800" height="800" fetchpriority="high" decoding="async">
+        </figure>
       </section>
 
       <section class="section container" aria-labelledby="bio-title">
