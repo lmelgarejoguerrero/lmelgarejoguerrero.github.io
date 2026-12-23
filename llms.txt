@@ -51,6 +51,7 @@ Nombre público: Lucas Melgarejo. Ubicación: Buenos Aires, Argentina (CABA).
 
 ## Links oficiales
 
+- Email: lucasmelgarejo1503@gmail.com
 - LinkedIn: https://www.linkedin.com/in/lucas-melgarejo
 - GitHub: https://github.com/lmelgarejoguerrero
 - Sitio web: https://lucasmelgarejo.me/

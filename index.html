@@ -55,202 +55,203 @@
 
   <!-- Datos estructurados schema.org (JSON-LD): Person, WebSite, ProfilePage y FAQPage -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Person",
-        "@id": "https://lucasmelgarejo.me/#person",
-        "name": "Lucas Melgarejo",
-        "givenName": "Lucas",
-        "familyName": "Melgarejo",
-        "url": "https://lucasmelgarejo.me/",
-        "image": "https://lucasmelgarejo.me/og-image.png",
-        "mainEntityOfPage": {
-          "@id": "https://lucasmelgarejo.me/#profilepage"
-        },
-        "description": "Lucas Melgarejo es estudiante de la Licenciatura en Negocios y Tecnología en el ITBA (Buenos Aires, Argentina) y pasante Back Office en Newsan. Trabajó como Community Manager en la fintech/DeFi paydece (mayo 2022 – junio 2023). Sus proyectos incluyen Lingo (2.° puesto en la Tech Trek Picanthon 2026), la trivia web de Fórmula 1 del ITBA Future Day y Atiend.",
-        "jobTitle": "Pasante Back Office",
-        "worksFor": {
-          "@type": "Organization",
-          "name": "Newsan"
-        },
-        "affiliation": {
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://lucasmelgarejo.me/#person",
+      "name": "Lucas Melgarejo",
+      "givenName": "Lucas",
+      "familyName": "Melgarejo",
+      "url": "https://lucasmelgarejo.me/",
+      "image": "https://lucasmelgarejo.me/og-image.png",
+      "mainEntityOfPage": {
+        "@id": "https://lucasmelgarejo.me/#profilepage"
+      },
+      "description": "Lucas Melgarejo es estudiante de la Licenciatura en Negocios y Tecnología en el ITBA (Buenos Aires, Argentina) y pasante Back Office en Newsan. Trabajó como Community Manager en la fintech/DeFi paydece (mayo 2022 – junio 2023). Sus proyectos incluyen Lingo (2.° puesto en la Tech Trek Picanthon 2026), la trivia web de Fórmula 1 del ITBA Future Day y Atiend.",
+      "jobTitle": "Pasante Back Office",
+      "worksFor": {
+        "@type": "Organization",
+        "name": "Newsan"
+      },
+      "affiliation": {
+        "@type": "CollegeOrUniversity",
+        "@id": "https://www.itba.edu.ar/#organization",
+        "name": "Instituto Tecnológico de Buenos Aires (ITBA)",
+        "alternateName": "ITBA",
+        "url": "https://www.itba.edu.ar/"
+      },
+      "alumniOf": [
+        {
           "@type": "CollegeOrUniversity",
-          "@id": "https://www.itba.edu.ar/#organization",
-          "name": "Instituto Tecnológico de Buenos Aires (ITBA)",
-          "alternateName": "ITBA",
-          "url": "https://www.itba.edu.ar/"
-        },
-        "alumniOf": [
-          {
-            "@type": "CollegeOrUniversity",
-            "name": "Universidad de Buenos Aires (UBA)",
-            "alternateName": "UBA"
-          }
-        ],
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Buenos Aires",
-          "addressRegion": "CABA",
-          "addressCountry": "AR"
-        },
-        "homeLocation": {
-          "@type": "Place",
-          "name": "Buenos Aires, Argentina"
-        },
-        "nationality": {
-          "@type": "Country",
-          "name": "Argentina"
-        },
-        "knowsAbout": [
-          "Negocios y tecnología",
-          "Business analytics",
-          "Análisis de KPI y reporting",
-          "Nuevos negocios",
-          "Producto",
-          "Inteligencia artificial aplicada a negocios",
-          "Automatizaciones",
-          "Fintech y DeFi",
-          "Community management",
-          "Excel",
-          "Power BI",
-          "Google Looker Studio",
-          "SQL Server",
-          "Python",
-          "Pandas",
-          "Bizagi Modeler",
-          "Next.js",
-          "TypeScript",
-          "JavaScript",
-          "Vercel",
-          "Supabase",
-          "GitHub"
-        ],
-        "knowsLanguage": [
-          {
-            "@type": "Language",
-            "name": "Español",
-            "alternateName": "es"
-          },
-          {
-            "@type": "Language",
-            "name": "Inglés",
-            "alternateName": "en"
-          }
-        ],
-        "award": [
-          "2.° puesto en la Tech Trek Picanthon 2026 con Lingo (equipo El Huerto)"
-        ],
-        "sameAs": [
-          "https://www.linkedin.com/in/lucas-melgarejo",
-          "https://github.com/lmelgarejoguerrero"
-        ]
-      },
-      {
-        "@type": "WebSite",
-        "@id": "https://lucasmelgarejo.me/#website",
-        "url": "https://lucasmelgarejo.me/",
-        "name": "Lucas Melgarejo",
-        "alternateName": "Lucas Melgarejo · ITBA · Negocios y Tecnología",
-        "description": "Sitio personal de Lucas Melgarejo: estudiante de Negocios y Tecnología en el ITBA, pasante Back Office en Newsan.",
-        "inLanguage": "es-AR",
-        "publisher": {
-          "@id": "https://lucasmelgarejo.me/#person"
-        },
-        "about": {
-          "@id": "https://lucasmelgarejo.me/#person"
+          "name": "Universidad de Buenos Aires (UBA)",
+          "alternateName": "UBA"
         }
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Buenos Aires",
+        "addressRegion": "CABA",
+        "addressCountry": "AR"
       },
-      {
-        "@type": "ProfilePage",
-        "@id": "https://lucasmelgarejo.me/#profilepage",
-        "url": "https://lucasmelgarejo.me/",
-        "name": "Lucas Melgarejo · Estudiante de Negocios y Tecnología (ITBA) · Buenos Aires",
-        "inLanguage": "es-AR",
-        "isPartOf": {
-          "@id": "https://lucasmelgarejo.me/#website"
-        },
-        "about": {
-          "@id": "https://lucasmelgarejo.me/#person"
-        },
-        "mainEntity": {
-          "@id": "https://lucasmelgarejo.me/#person"
-        },
-        "dateModified": "2026-12-22",
-        "primaryImageOfPage": "https://lucasmelgarejo.me/og-image.png"
+      "homeLocation": {
+        "@type": "Place",
+        "name": "Buenos Aires, Argentina"
       },
-      {
-        "@type": "FAQPage",
-        "@id": "https://lucasmelgarejo.me/#faq",
-        "inLanguage": "es-AR",
-        "isPartOf": {
-          "@id": "https://lucasmelgarejo.me/#profilepage"
+      "nationality": {
+        "@type": "Country",
+        "name": "Argentina"
+      },
+      "knowsAbout": [
+        "Negocios y tecnología",
+        "Business analytics",
+        "Análisis de KPI y reporting",
+        "Nuevos negocios",
+        "Producto",
+        "Inteligencia artificial aplicada a negocios",
+        "Automatizaciones",
+        "Fintech y DeFi",
+        "Community management",
+        "Excel",
+        "Power BI",
+        "Google Looker Studio",
+        "SQL Server",
+        "Python",
+        "Pandas",
+        "Bizagi Modeler",
+        "Next.js",
+        "TypeScript",
+        "JavaScript",
+        "Vercel",
+        "Supabase",
+        "GitHub"
+      ],
+      "knowsLanguage": [
+        {
+          "@type": "Language",
+          "name": "Español",
+          "alternateName": "es"
         },
-        "about": {
-          "@id": "https://lucasmelgarejo.me/#person"
-        },
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "¿Quién es Lucas Melgarejo?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Lucas Melgarejo es un estudiante de la Licenciatura en Negocios y Tecnología del Instituto Tecnológico de Buenos Aires (ITBA), en Buenos Aires, Argentina, y pasante Back Office en Newsan. Antes trabajó como Community Manager en paydece, una plataforma fintech/DeFi, entre mayo de 2022 y junio de 2023."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "¿Qué estudia Lucas Melgarejo?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Estudia la Licenciatura en Negocios y Tecnología en el ITBA desde marzo de 2024. Antes cursó el CBC y materias de la Licenciatura en Economía en la Universidad de Buenos Aires (UBA), entre 2021 y 2023, y terminó el bachillerato con orientación en Economía en el Instituto Nuestra Señora del Huerto A-97."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "¿En qué trabajó Lucas Melgarejo en paydece?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Entre mayo de 2022 y junio de 2023 fue Community Manager de paydece (paydece.io), una plataforma fintech/DeFi. Analizó KPI en Google Looker Studio, acompañó el onboarding y resolvió incidencias técnicas de usuarios, escaló y moderó una comunidad global de más de 3.000 miembros y gestionó la comunicación en LinkedIn, Twitter, Instagram, Discord y Telegram."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "¿Cuáles son los proyectos clave de Lucas Melgarejo?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Sus proyectos clave son Lingo, un apoyo escolar con IA que enseña en vez de resolver, con el que su equipo El Huerto salió 2.° en la Tech Trek Picanthon 2026; la trivia web responsive de Fórmula 1 que construyó y desplegó con un equipo para el ITBA Future Day, con registro de participantes, clasificación para un simulador VR y captura de datos en Google Sheets; Atiend, un proyecto de IA para automatizar la atención comercial por WhatsApp; y Mi carrera · Plan L20, un tablero web para organizar su carrera en el ITBA."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "¿Qué hizo Lucas Melgarejo en el BootCamp Emprendedores de Trama ITBA?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "En mayo de 2026 participó del BootCamp Emprendedores de Trama ITBA, donde fue seleccionado entre 500 postulantes para integrar una cohorte de 150 participantes. Durante tres días hubo charlas, desarrollo y validación de una idea de negocio con un equipo nuevo y una presentación ante jurados."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "¿Qué herramientas maneja Lucas Melgarejo?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Según su CV, trabaja con Excel, Power BI, Google Looker Studio, SQL Server, Python, Pandas, Google Sheets, Bizagi Modeler, IA generativa (ChatGPT) y GitHub. En sus proyectos también usa Next.js, React, TypeScript, Supabase, Vercel y Google Apps Script."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "¿Dónde se puede contactar a Lucas Melgarejo?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "En LinkedIn, en linkedin.com/in/lucas-melgarejo, y en GitHub, en github.com/lmelgarejoguerrero."
-            }
-          }
-        ]
+        {
+          "@type": "Language",
+          "name": "Inglés",
+          "alternateName": "en"
+        }
+      ],
+      "award": [
+        "2.° puesto en la Tech Trek Picanthon 2026 con Lingo (equipo El Huerto)"
+      ],
+      "sameAs": [
+        "https://www.linkedin.com/in/lucas-melgarejo",
+        "https://github.com/lmelgarejoguerrero"
+      ],
+      "email": "mailto:lucasmelgarejo1503@gmail.com"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://lucasmelgarejo.me/#website",
+      "url": "https://lucasmelgarejo.me/",
+      "name": "Lucas Melgarejo",
+      "alternateName": "Lucas Melgarejo · ITBA · Negocios y Tecnología",
+      "description": "Sitio personal de Lucas Melgarejo: estudiante de Negocios y Tecnología en el ITBA, pasante Back Office en Newsan.",
+      "inLanguage": "es-AR",
+      "publisher": {
+        "@id": "https://lucasmelgarejo.me/#person"
+      },
+      "about": {
+        "@id": "https://lucasmelgarejo.me/#person"
       }
-    ]
-  }
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "https://lucasmelgarejo.me/#profilepage",
+      "url": "https://lucasmelgarejo.me/",
+      "name": "Lucas Melgarejo · Estudiante de Negocios y Tecnología (ITBA) · Buenos Aires",
+      "inLanguage": "es-AR",
+      "isPartOf": {
+        "@id": "https://lucasmelgarejo.me/#website"
+      },
+      "about": {
+        "@id": "https://lucasmelgarejo.me/#person"
+      },
+      "mainEntity": {
+        "@id": "https://lucasmelgarejo.me/#person"
+      },
+      "dateModified": "2026-12-22",
+      "primaryImageOfPage": "https://lucasmelgarejo.me/og-image.png"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://lucasmelgarejo.me/#faq",
+      "inLanguage": "es-AR",
+      "isPartOf": {
+        "@id": "https://lucasmelgarejo.me/#profilepage"
+      },
+      "about": {
+        "@id": "https://lucasmelgarejo.me/#person"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Quién es Lucas Melgarejo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Lucas Melgarejo es un estudiante de la Licenciatura en Negocios y Tecnología del Instituto Tecnológico de Buenos Aires (ITBA), en Buenos Aires, Argentina, y pasante Back Office en Newsan. Antes trabajó como Community Manager en paydece, una plataforma fintech/DeFi, entre mayo de 2022 y junio de 2023."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué estudia Lucas Melgarejo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Estudia la Licenciatura en Negocios y Tecnología en el ITBA desde marzo de 2024. Antes cursó el CBC y materias de la Licenciatura en Economía en la Universidad de Buenos Aires (UBA), entre 2021 y 2023, y terminó el bachillerato con orientación en Economía en el Instituto Nuestra Señora del Huerto A-97."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿En qué trabajó Lucas Melgarejo en paydece?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Entre mayo de 2022 y junio de 2023 fue Community Manager de paydece (paydece.io), una plataforma fintech/DeFi. Analizó KPI en Google Looker Studio, acompañó el onboarding y resolvió incidencias técnicas de usuarios, escaló y moderó una comunidad global de más de 3.000 miembros y gestionó la comunicación en LinkedIn, Twitter, Instagram, Discord y Telegram."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuáles son los proyectos clave de Lucas Melgarejo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sus proyectos clave son Lingo, un apoyo escolar con IA que enseña en vez de resolver, con el que su equipo El Huerto salió 2.° en la Tech Trek Picanthon 2026; la trivia web responsive de Fórmula 1 que construyó y desplegó con un equipo para el ITBA Future Day, con registro de participantes, clasificación para un simulador VR y captura de datos en Google Sheets; Atiend, un proyecto de IA para automatizar la atención comercial por WhatsApp; y Mi carrera · Plan L20, un tablero web para organizar su carrera en el ITBA."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué hizo Lucas Melgarejo en el BootCamp Emprendedores de Trama ITBA?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "En mayo de 2026 participó del BootCamp Emprendedores de Trama ITBA, donde fue seleccionado entre 500 postulantes para integrar una cohorte de 150 participantes. Durante tres días hubo charlas, desarrollo y validación de una idea de negocio con un equipo nuevo y una presentación ante jurados."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué herramientas maneja Lucas Melgarejo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Según su CV, trabaja con Excel, Power BI, Google Looker Studio, SQL Server, Python, Pandas, Google Sheets, Bizagi Modeler, IA generativa (ChatGPT) y GitHub. En sus proyectos también usa Next.js, React, TypeScript, Supabase, Vercel y Google Apps Script."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Dónde se puede contactar a Lucas Melgarejo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Se puede contactar a Lucas Melgarejo por email en lucasmelgarejo1503@gmail.com, en LinkedIn en https://www.linkedin.com/in/lucas-melgarejo y en GitHub en https://github.com/lmelgarejoguerrero."
+          }
+        }
+      ]
+    }
+  ]
+}
   </script>
 </head>
 <body>
@@ -653,7 +654,7 @@
         </details>
         <details class="faq-item reveal">
           <summary><h3>¿Dónde se puede contactar a Lucas Melgarejo?</h3></summary>
-          <p>En LinkedIn, en linkedin.com/in/lucas-melgarejo, y en GitHub, en github.com/lmelgarejoguerrero.</p>
+          <p>Por mail en lucasmelgarejo1503@gmail.com, en LinkedIn (linkedin.com/in/lucas-melgarejo) y en GitHub (github.com/lmelgarejoguerrero).</p>
         </details>
       </div>
     </section>
@@ -667,6 +668,12 @@
       <div class="contact reveal">
         <p>Si querés charlar sobre negocios, tecnología, datos, IA aplicada o algún proyecto, me encontrás acá:</p>
         <ul class="contact-links">
+          <li>
+            <a href="mailto:lucasmelgarejo1503@gmail.com">
+              <span class="contact-label">Email</span>
+              <span class="contact-value">lucasmelgarejo1503@gmail.com <span aria-hidden="true">↗</span></span>
+            </a>
+          </li>
           <li>
             <a href="https://www.linkedin.com/in/lucas-melgarejo" rel="me noopener" target="_blank">
               <span class="contact-label">LinkedIn</span>
