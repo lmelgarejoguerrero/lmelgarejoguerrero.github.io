@@ -3,7 +3,7 @@
 > Lucas Melgarejo es estudiante de la Licenciatura en Negocios y Tecnología en el Instituto Tecnológico de Buenos Aires (ITBA), en Buenos Aires, Argentina, y pasante Back Office en Newsan. Entre mayo de 2022 y junio de 2023 fue Community Manager en paydece, una plataforma fintech/DeFi. En diciembre de 2026 su equipo (El Huerto) obtuvo el 2.° puesto en la Tech Trek Picanthon 2026 con Lingo.
 
 Sitio oficial: https://lucasmelgarejo.me/
-Última actualización: 22 de diciembre de 2026.
+Última actualización: 23 de diciembre de 2026.
 Nombre público: Lucas Melgarejo. Ubicación: Buenos Aires, Argentina (CABA).
 
 ## Perfil
@@ -54,8 +54,20 @@ Nombre público: Lucas Melgarejo. Ubicación: Buenos Aires, Argentina (CABA).
 - Email: lucasmelgarejo1503@gmail.com
 - LinkedIn: https://www.linkedin.com/in/lucas-melgarejo
 - GitHub: https://github.com/lmelgarejoguerrero
+- X: https://x.com/lucassmelga
 - Sitio web: https://lucasmelgarejo.me/
 
 ## Contacto
 
 - LinkedIn: https://www.linkedin.com/in/lucas-melgarejo
+
+## Páginas del sitio
+
+- Inicio: https://lucasmelgarejo.me/
+- Sobre mí (biografía): https://lucasmelgarejo.me/sobre-mi/
+- Proyectos: https://lucasmelgarejo.me/proyectos/
+- Lingo (2.° puesto, Tech Trek Picanthon 2026): https://lucasmelgarejo.me/proyectos/lingo/
+- Trivia F1 · ITBA Future Day: https://lucasmelgarejo.me/proyectos/trivia-f1-itba-future-day/
+- Atiend: https://lucasmelgarejo.me/proyectos/atiend/
+- Mi carrera · Plan L20: https://lucasmelgarejo.me/proyectos/mi-carrera-plan-l20/
+- StepEnergy (BootCamp Emprendedores, Trama ITBA): https://lucasmelgarejo.me/proyectos/stepenergy/

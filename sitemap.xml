@@ -2,8 +2,34 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://lucasmelgarejo.me/</loc>
-    <lastmod>2026-12-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://lucasmelgarejo.me/sobre-mi/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://lucasmelgarejo.me/proyectos/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://lucasmelgarejo.me/proyectos/lingo/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://lucasmelgarejo.me/proyectos/trivia-f1-itba-future-day/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://lucasmelgarejo.me/proyectos/atiend/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://lucasmelgarejo.me/proyectos/mi-carrera-plan-l20/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://lucasmelgarejo.me/proyectos/stepenergy/</loc>
+    <lastmod>2026-12-23</lastmod>
   </url>
 </urlset>
