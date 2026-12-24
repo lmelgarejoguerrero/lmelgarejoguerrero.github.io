@@ -653,14 +653,14 @@ html.theme-switching *::after {
   );
   filter: blur(1.5px) drop-shadow(0 0 14px rgba(255, 255, 255, 0.55)) drop-shadow(0 0 38px rgba(255, 91, 31, 0.6));
   mix-blend-mode: screen;
-  opacity: 0.72;
+  opacity: calc(0.72 * (1 - min(1, var(--hero-progress, 0) * 1.8)));
   pointer-events: none;
 }
 
 .hero-beam-soft {
   height: clamp(30px, 6vw, 68px);
   filter: blur(28px);
-  opacity: 0.5;
+  opacity: calc(0.5 * (1 - min(1, var(--hero-progress, 0) * 1.8)));
   background: linear-gradient(
     90deg,
     rgba(79, 127, 214, 0) 0%,
@@ -687,7 +687,7 @@ html.theme-switching *::after {
 }
 
 :root[data-theme="light"] .hero-beam {
-  opacity: 0.28;
+  opacity: calc(0.28 * (1 - min(1, var(--hero-progress, 0) * 1.8)));
   filter: blur(2px);
   background: linear-gradient(
     90deg,
@@ -700,7 +700,7 @@ html.theme-switching *::after {
 }
 
 :root[data-theme="light"] .hero-beam-soft {
-  opacity: 0.22;
+  opacity: calc(0.22 * (1 - min(1, var(--hero-progress, 0) * 1.8)));
 }
 
 .hero-fallback,
@@ -718,20 +718,27 @@ html.theme-switching *::after {
 .hero-fallback {
   border-radius: 50%;
   background:
-    radial-gradient(92% 88% at 32% 24%, #182031 0%, #0d101a 28%, #07080c 56%, #020203 100%);
+    radial-gradient(circle at 30% 24%, rgba(220, 236, 255, 0.7), transparent 26%),
+    radial-gradient(circle at 28% 72%, rgba(255, 255, 255, 0.32), transparent 22%),
+    radial-gradient(circle at 74% 56%, rgba(255, 132, 58, 0.5), transparent 34%),
+    radial-gradient(92% 88% at 32% 24%, #1a2744 0%, #0b101c 34%, #07080e 62%, #030406 100%);
   box-shadow:
-    inset 18px 22px 40px -16px rgba(104, 146, 240, 0.5),
-    inset -20px -24px 44px -14px rgba(255, 91, 31, 0.55),
-    0 0 0 1px rgba(186, 210, 255, 0.28),
+    inset 18px 22px 40px -16px rgba(104, 146, 240, 0.55),
+    inset -20px -24px 44px -14px rgba(255, 91, 31, 0.58),
+    0 0 0 1px rgba(186, 210, 255, 0.34),
+    0 0 48px rgba(92, 146, 255, 0.28),
     0 24px 70px -22px rgba(0, 0, 0, 0.9);
 }
 
 :root[data-theme="light"] .hero-fallback {
-  background: radial-gradient(92% 88% at 32% 24%, #f7f1e6 0%, #e7dccb 34%, #d4c4ae 68%, #c4b199 100%);
+  background:
+    radial-gradient(circle at 30% 24%, rgba(255, 250, 242, 0.7), transparent 26%),
+    radial-gradient(circle at 74% 56%, rgba(184, 58, 11, 0.28), transparent 34%),
+    radial-gradient(92% 88% at 32% 24%, #3a3126 0%, #241e16 42%, #16120e 100%);
   box-shadow:
-    inset 16px 18px 36px -16px rgba(31, 74, 156, 0.28),
-    inset -18px -20px 40px -14px rgba(184, 58, 11, 0.26),
-    0 0 0 1px rgba(31, 74, 156, 0.18),
+    inset 16px 18px 36px -16px rgba(31, 74, 156, 0.32),
+    inset -18px -20px 40px -14px rgba(184, 58, 11, 0.3),
+    0 0 0 1px rgba(31, 74, 156, 0.22),
     0 22px 50px -24px rgba(60, 45, 25, 0.35);
 }
 
@@ -774,7 +781,11 @@ html.theme-switching *::after {
 
 .hero-orb-body {
   overflow: hidden;
-  background: radial-gradient(92% 88% at 32% 24%, #182031 0%, #0d101a 28%, #07080c 56%, #020203 100%);
+  background:
+    radial-gradient(circle at 30% 24%, rgba(220, 236, 255, 0.55), transparent 26%),
+    radial-gradient(circle at 28% 72%, rgba(255, 255, 255, 0.22), transparent 20%),
+    radial-gradient(circle at 74% 56%, rgba(255, 132, 58, 0.4), transparent 34%),
+    radial-gradient(92% 88% at 32% 24%, #1a2744 0%, #0b101c 34%, #07080e 62%, #030406 100%);
   box-shadow:
     inset 22px 26px 48px -16px rgba(104, 146, 240, 0.5),
     inset -24px -30px 52px -14px rgba(255, 91, 31, 0.55),
@@ -844,7 +855,10 @@ html.theme-switching *::after {
 }
 
 :root[data-theme="light"] .hero-orb-body {
-  background: radial-gradient(92% 88% at 32% 24%, #f8f3ea 0%, #ebe1d1 30%, #dccfbb 62%, #cbbba4 100%);
+  background:
+    radial-gradient(circle at 30% 24%, rgba(255, 250, 242, 0.55), transparent 26%),
+    radial-gradient(circle at 74% 56%, rgba(184, 58, 11, 0.24), transparent 34%),
+    radial-gradient(92% 88% at 32% 24%, #3a3126 0%, #241e16 42%, #16120e 100%);
   box-shadow:
     inset 18px 22px 40px -16px rgba(31, 74, 156, 0.28),
     inset -20px -24px 44px -14px rgba(184, 58, 11, 0.3),
@@ -893,7 +907,8 @@ html.theme-switching *::after {
   opacity: 1;
 }
 
-.hero-stage.is-live .hero-fallback {
+.hero-stage.is-live .hero-fallback,
+.hero-stage.is-live .hero-orb {
   opacity: 0;
 }
 
@@ -2123,6 +2138,10 @@ main > .section:first-child {
   .hero-orb-halo,
   .hero-orb-body {
     animation: none;
+  }
+
+  .hero-stage.is-live .hero-orb {
+    opacity: 0;
   }
 
   .hero {
