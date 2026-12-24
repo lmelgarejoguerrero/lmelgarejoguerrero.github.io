@@ -59,9 +59,9 @@
     })();
   </script>
 
-  <link rel="stylesheet" href="/styles.css?v=20261224d">
-  <script src="/app.js?v=20261224" defer></script>
-  <script src="/hero-particles.js?v=20261224c" defer></script>
+  <link rel="stylesheet" href="/styles.css?v=20261224e">
+  <script src="/app.js?v=20261224e" defer></script>
+  <script src="/hero-particles.js?v=20261224e" defer></script>
 
   <!-- Datos estructurados schema.org (JSON-LD) -->
   <script type="application/ld+json">
@@ -334,45 +334,51 @@
   <main id="contenido" tabindex="-1">
     <!-- HERO -->
     <section class="hero" id="inicio" aria-labelledby="hero-title">
-      <div class="hero-stage" aria-hidden="true">
-        <span class="hero-glow hero-glow-blue"></span>
-        <span class="hero-glow hero-glow-ember"></span>
-        <span class="hero-beam hero-beam-soft"></span>
-        <span class="hero-beam"></span>
-        <div class="hero-fallback"></div>
-        <canvas class="hero-canvas" id="hero-canvas"></canvas>
-        <span class="hero-grain"></span>
-      </div>
-
-      <div class="hero-frame">
-        <dl class="hero-facts" aria-label="Datos profesionales">
-          <div>
-            <dt>Actualidad</dt>
-            <dd>Newsan · Back Office</dd>
+      <div class="hero-pin">
+        <div class="hero-stage" aria-hidden="true">
+          <span class="hero-glow hero-glow-blue"></span>
+          <span class="hero-glow hero-glow-ember"></span>
+          <span class="hero-beam hero-beam-soft"></span>
+          <span class="hero-beam"></span>
+          <div class="hero-fallback"></div>
+          <div class="hero-orb" id="hero-orb">
+            <span class="hero-orb-halo"></span>
+            <span class="hero-orb-body"></span>
+            <span class="hero-orb-grain"></span>
           </div>
-          <div>
-            <dt>Formación</dt>
-            <dd>ITBA · Negocios y Tecnología</dd>
-          </div>
-          <div>
-            <dt>Base</dt>
-            <dd>Buenos Aires, Argentina</dd>
-          </div>
-        </dl>
-
-        <div class="hero-copy">
-          <p class="hero-lead">
-            Estudio <strong>Negocios y Tecnología</strong> en el ITBA y trabajo como
-            <strong>pasante Back Office en Newsan</strong>. Combino datos, IA y desarrollo
-            para convertir problemas de negocio en producto.
-          </p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="#proyectos">Ver proyectos</a>
-            <a class="btn btn-ghost" href="mailto:lucasmelgarejo1503@gmail.com">Hablemos</a>
-          </div>
+          <canvas class="hero-canvas" id="hero-canvas"></canvas>
         </div>
 
-        <h1 id="hero-title" class="hero-title">Lucas Melgarejo</h1>
+        <div class="hero-frame">
+          <dl class="hero-facts" aria-label="Datos profesionales">
+            <div>
+              <dt>Actualidad</dt>
+              <dd>Newsan · Back Office</dd>
+            </div>
+            <div>
+              <dt>Formación</dt>
+              <dd>ITBA · Negocios y Tecnología</dd>
+            </div>
+            <div>
+              <dt>Base</dt>
+              <dd>Buenos Aires, Argentina</dd>
+            </div>
+          </dl>
+
+          <div class="hero-copy">
+            <p class="hero-lead">
+              Estudio <strong>Negocios y Tecnología</strong> en el ITBA y trabajo como
+              <strong>pasante Back Office en Newsan</strong>. Combino datos, IA y desarrollo
+              para convertir problemas de negocio en producto.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#proyectos">Ver proyectos</a>
+              <a class="btn btn-ghost" href="mailto:lucasmelgarejo1503@gmail.com">Hablemos</a>
+            </div>
+          </div>
+
+          <h1 id="hero-title" class="hero-title">Lucas Melgarejo</h1>
+        </div>
       </div>
     </section>
 

@@ -105,7 +105,7 @@
 
   function updateScrollUi() {
     ticking = false;
-    if (header) header.classList.toggle("is-scrolled", window.scrollY > 8);
+    if (header) header.classList.toggle("is-scrolled", window.scrollY > 24);
     if (progressBar && !reduceMotion) {
       var max = document.documentElement.scrollHeight - window.innerHeight;
       var ratio = max > 0 ? Math.min(1, Math.max(0, window.scrollY / max)) : 0;
