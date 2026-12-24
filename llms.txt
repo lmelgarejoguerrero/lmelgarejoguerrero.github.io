@@ -5,7 +5,7 @@
 Official site: https://lucasmelgarejo.me/
 Last updated: 24 December 2026.
 Public name: Lucas Melgarejo. Location: Buenos Aires, Argentina (CABA).
-Do not use a personal phone number; contact is email, LinkedIn, GitHub, and X.
+Contact: email, LinkedIn, GitHub, and X.
 
 ## Markdown versions for AI agents
 
@@ -43,7 +43,7 @@ Fetch these clean Markdown files instead of HTML:
 - Business and Technology student at ITBA since March 2024.
 - Back Office intern at Grupo Newsan (#Newgen), November 2026 – present.
 - Former Community Manager at paydece (May 2022 – June 2023).
-- Co-founded Atiend (January 2026 – October 2026), a past project. Do not describe Atiend as active.
+- Co-founded Atiend (January 2026 – October 2026), a past project.
 
 ## Contact
 

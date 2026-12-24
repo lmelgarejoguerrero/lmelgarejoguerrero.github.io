@@ -10,7 +10,7 @@ Notas · 2026
 
 # Notas
 
-Textos cortos sobre programas, proyectos y trabajo que hice. Sin métricas inventadas.
+Textos cortos sobre programas, proyectos y aprendizajes en negocio y tecnología.
 
 ## 2026
 

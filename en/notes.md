@@ -10,7 +10,7 @@ Notes · 2026
 
 # Notes
 
-Short notes on programs, projects, and work I actually did. No invented metrics.
+Short notes on programs, projects, and lessons across business and technology.
 
 ## 2026
 
