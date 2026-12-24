@@ -599,8 +599,8 @@ html.theme-switching *::after {
   z-index: 0;
   pointer-events: none;
   background:
-    radial-gradient(58% 42% at 28% 18%, var(--hero-blue), transparent 72%),
-    radial-gradient(48% 36% at 74% 78%, var(--hero-ember), transparent 72%);
+    radial-gradient(58% 42% at 28% 18%, var(--hero-blue), transparent 66%),
+    radial-gradient(48% 36% at 74% 78%, var(--hero-ember), transparent 66%);
 }
 
 :root[data-theme="light"] .hero {
@@ -628,7 +628,7 @@ html.theme-switching *::after {
   width: min(78vw, 760px);
   aspect-ratio: 1.04;
   transform: translate(-70%, -72%) rotate(-16deg);
-  background: radial-gradient(closest-side, rgba(128, 166, 255, 0.86), rgba(63, 102, 196, 0.46) 46%, transparent 74%);
+  background: radial-gradient(closest-side, rgba(128, 166, 255, 0.86), rgba(63, 102, 196, 0.46) 42%, transparent 66%);
   filter: blur(34px);
   opacity: 0.82;
   animation: glow-blue 12s ease-in-out infinite alternate;
@@ -640,7 +640,7 @@ html.theme-switching *::after {
   width: min(72vw, 700px);
   aspect-ratio: 1;
   transform: translate(-28%, -22%) rotate(18deg);
-  background: radial-gradient(closest-side, rgba(255, 178, 106, 0.88), rgba(255, 91, 31, 0.46) 46%, transparent 74%);
+  background: radial-gradient(closest-side, rgba(255, 178, 106, 0.88), rgba(255, 91, 31, 0.46) 42%, transparent 66%);
   filter: blur(36px);
   opacity: 0.82;
   animation: glow-ember 14s ease-in-out -4s infinite alternate;
@@ -658,11 +658,11 @@ html.theme-switching *::after {
   background: linear-gradient(
     90deg,
     rgba(79, 127, 214, 0) 0%,
-    rgba(111, 147, 232, 0.85) 24%,
+    rgba(111, 147, 232, 0.85) 22%,
     #fff 46%,
     rgba(255, 206, 156, 0.95) 55%,
-    rgba(255, 91, 31, 0.82) 72%,
-    rgba(255, 91, 31, 0) 96%
+    rgba(255, 91, 31, 0.82) 70%,
+    rgba(255, 91, 31, 0) 84%
   );
   filter: blur(1.5px) drop-shadow(0 0 14px rgba(255, 255, 255, 0.55)) drop-shadow(0 0 38px rgba(255, 91, 31, 0.6));
   mix-blend-mode: screen;
@@ -677,10 +677,10 @@ html.theme-switching *::after {
   background: linear-gradient(
     90deg,
     rgba(79, 127, 214, 0) 0%,
-    rgba(79, 127, 214, 0.8) 24%,
+    rgba(79, 127, 214, 0.8) 22%,
     rgba(196, 220, 255, 0.95) 45%,
     rgba(255, 138, 66, 0.9) 62%,
-    rgba(255, 91, 31, 0) 95%
+    rgba(255, 91, 31, 0) 84%
   );
 }
 
@@ -690,12 +690,12 @@ html.theme-switching *::after {
 }
 
 :root[data-theme="light"] .hero-glow-blue {
-  background: radial-gradient(closest-side, rgba(45, 84, 170, 0.28), rgba(45, 84, 170, 0.12) 48%, transparent 74%);
+  background: radial-gradient(closest-side, rgba(45, 84, 170, 0.28), rgba(45, 84, 170, 0.12) 42%, transparent 66%);
   opacity: 0.7;
 }
 
 :root[data-theme="light"] .hero-glow-ember {
-  background: radial-gradient(closest-side, rgba(234, 88, 12, 0.26), rgba(184, 58, 11, 0.12) 48%, transparent 74%);
+  background: radial-gradient(closest-side, rgba(234, 88, 12, 0.26), rgba(184, 58, 11, 0.12) 42%, transparent 66%);
   opacity: 0.68;
 }
 
@@ -705,10 +705,10 @@ html.theme-switching *::after {
   background: linear-gradient(
     90deg,
     rgba(31, 74, 156, 0) 0%,
-    rgba(31, 74, 156, 0.35) 24%,
+    rgba(31, 74, 156, 0.35) 22%,
     rgba(23, 20, 14, 0.28) 46%,
     rgba(184, 58, 11, 0.32) 62%,
-    rgba(184, 58, 11, 0) 96%
+    rgba(184, 58, 11, 0) 84%
   );
 }
 
@@ -1159,11 +1159,11 @@ body:not(:has(.hero)) main > .section:last-of-type::after {
   height: min(82vh, 760px);
   pointer-events: none;
   background: radial-gradient(
-    ellipse 68% 62% at 50% 50%,
+    ellipse 62% 56% at 50% 50%,
     var(--ambient-core) 0%,
-    var(--ambient-mid) 34%,
-    var(--ambient-edge) 54%,
-    transparent 74%
+    var(--ambient-mid) 32%,
+    var(--ambient-edge) 50%,
+    transparent 68%
   );
 }
 
@@ -1932,8 +1932,8 @@ main > .section:first-child {
   z-index: -1;
   pointer-events: none;
   background:
-    radial-gradient(42% 50% at 22% 34%, var(--hero-blue), transparent 70%),
-    radial-gradient(36% 42% at 78% 62%, var(--hero-ember), transparent 72%);
+    radial-gradient(42% 50% at 22% 34%, var(--hero-blue), transparent 66%),
+    radial-gradient(36% 42% at 78% 62%, var(--hero-ember), transparent 66%);
   opacity: 0.75;
 }
 

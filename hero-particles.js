@@ -144,6 +144,7 @@
     "  col *= 1.0 + u_energy * 0.28;\n" +
     "  float sphere = smoothstep(1.16, 0.7, r);\n" +
     "  float halo = exp(-r * 1.8) * 0.64;\n" +
+    "  halo *= smoothstep(2.55, 1.48, r);\n" +
     "  float rim = exp(-pow((r - 0.9) * 4.6, 2.0));\n" +
     "  float tendrilNoise = fbm(vec3(sp * 1.65, t * 0.55));\n" +
     "  float tendril = smoothstep(0.46, 0.8, tendrilNoise) * smoothstep(1.5, 0.9, r) * smoothstep(0.74, 1.04, r);\n" +
@@ -151,12 +152,16 @@
     "  vec2 flareUv = vec2(uv.x * 0.94 + uv.y * 0.34, uv.y * 0.94 - uv.x * 0.34);\n" +
     "  float flare = exp(-abs(flareUv.y) / (u_radius * 0.042)) * exp(-abs(flareUv.x) / (u_radius * 2.05));\n" +
     "  flare *= mix(1.0, 0.48, u_light);\n" +
+    "  flare *= smoothstep(3.45, 1.92, abs(flareUv.x) / u_radius);\n" +
     "  vec3 flareCol = mix(ice, amber, smoothstep(-0.45, 0.72, flareUv.x / u_radius));\n" +
     "  flareCol = mix(flareCol, vec3(1.0), exp(-abs(flareUv.x) / (u_radius * 0.32)) * 0.7);\n" +
     "  float alpha = sphere * mix(0.96, 0.92, u_light) + halo * 0.52 + rim * 0.24 + tendril * 0.58 + flare * 0.34;\n" +
     "  vec3 rgb = col * sphere + ice * halo * 0.34 + mist * rim * cool * 0.22 + amber * tendril * 1.0 + flareCol * flare;\n" +
     "  rgb += ice * rim * cool * 0.22;\n" +
-    "  alpha = clamp(alpha, 0.0, 1.0) * u_alpha;\n" +
+    "  float canvasR = length((v_uv - 0.5) * 2.0);\n" +
+    "  float edgeFade = smoothstep(0.98, 0.58, canvasR);\n" +
+    "  alpha = clamp(alpha, 0.0, 1.0) * u_alpha * edgeFade;\n" +
+    "  rgb *= edgeFade;\n" +
     "  outColor = vec4(rgb * alpha, alpha);\n" +
     "}\n";
 
@@ -378,7 +383,7 @@
     restCx = rect.left - stageRect.left + rect.width / 2;
     restCy = rect.top - stageRect.top + rect.height / 2;
     orbR = Math.max(48, rect.width / 2);
-    orbPad = Math.round(orbR * 0.95);
+    orbPad = Math.round(Math.max(orbR * 2.55, Math.min(width, height) * 0.22));
   }
 
   function readProgress() {
@@ -405,6 +410,8 @@
 
   function resizeOrbTarget() {
     var size = Math.max(64, Math.round((orbR + orbPad) * 2));
+    var maxSize = Math.max(64, Math.round(Math.max(width, height) * 1.2));
+    size = Math.min(size, maxSize);
     var px = Math.round(size * dpr);
     if (glCanvas.width !== px || glCanvas.height !== px) {
       glCanvas.width = px;
@@ -464,12 +471,13 @@
     var pal = palette();
     orbCtx.clearRect(0, 0, size, size);
     orbCtx.globalAlpha = alpha;
-    var bloom = orbCtx.createRadialGradient(cx, cy, r * 0.1, cx, cy, r * 1.55);
+    var bloom = orbCtx.createRadialGradient(cx, cy, r * 0.1, cx, cy, r * 2.15);
     bloom.addColorStop(0, rgba(pal.ice, light ? 0.16 : 0.28));
+    bloom.addColorStop(0.62, rgba(pal.ice, light ? 0.06 : 0.1));
     bloom.addColorStop(1, "rgba(0,0,0,0)");
     orbCtx.fillStyle = bloom;
     orbCtx.beginPath();
-    orbCtx.arc(cx, cy, r * 1.55, 0, Math.PI * 2);
+    orbCtx.arc(cx, cy, r * 2.15, 0, Math.PI * 2);
     orbCtx.fill();
     var core = orbCtx.createRadialGradient(cx - r * 0.22, cy - r * 0.28, r * 0.08, cx, cy, r * 1.02);
     if (light) {
