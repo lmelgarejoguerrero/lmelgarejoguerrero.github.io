@@ -112,9 +112,9 @@
       glow.addColorStop(0.55, "rgba(184,58,11," + 0.05 * pulse + ")");
       glow.addColorStop(1, "rgba(242,237,227,0)");
     } else {
-      glow.addColorStop(0, "rgba(255,255,255," + 0.12 * pulse + ")");
-      glow.addColorStop(0.16, "rgba(186,210,255," + 0.07 * pulse + ")");
-      glow.addColorStop(0.52, "rgba(255,140,70," + 0.045 * pulse + ")");
+      glow.addColorStop(0, "rgba(255,255,255," + 0.1 * pulse + ")");
+      glow.addColorStop(0.16, "rgba(186,210,255," + 0.05 * pulse + ")");
+      glow.addColorStop(0.52, "rgba(255,140,70," + 0.035 * pulse + ")");
       glow.addColorStop(1, "rgba(5,5,6,0)");
     }
     ctx.fillStyle = glow;
