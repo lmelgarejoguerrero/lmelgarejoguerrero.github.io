@@ -33,7 +33,7 @@ Imagen para compartir: https://lucasmelgarejo.me/og-image.jpg
 
 - **Lingo** — apoyo escolar con IA (Tech Trek Picanthon 2026, 2.° puesto).
 - **Trivia F1 · ITBA Future Day** — trivia web responsive de Fórmula 1 construida y desplegada con un equipo para el ITBA Future Day (ITBA Future Day x F1 Sprint), en coordinación con la dirección de la carrera. Lógica aleatoria, registro de participantes, clasificación para el simulador VR y captura de datos en Google Sheets mediante Apps Script; despliegue en Vercel. Demo: https://f1-trivia-itba.vercel.app/ · Código: https://github.com/lmelgarejoguerrero/F1-trivia
-- **Atiend** — proyecto propio en curso, de dedicación parcial, junto a un amigo: IA y desarrollo de negocios para automatizar consultas, pedidos y seguimiento comercial. Relevamiento con potenciales clientes, análisis de nichos y validación de la propuesta de valor. Tecnologías: IA, Supabase, Vercel, GitHub y ecosistema de Meta.
+- **Atiend** — proyecto propio anterior, de dedicación parcial, junto a un amigo: IA y desarrollo de negocios para automatizar consultas, pedidos y seguimiento comercial. Relevó necesidades con potenciales clientes, analizó nichos y validó la propuesta de valor. Tecnologías: IA, Supabase, Vercel, GitHub y ecosistema de Meta.
 - **Mi carrera · Plan L20** — tablero personal para organizar la carrera en el ITBA (materias, correlativas, minors y horarios). Next.js, React, TypeScript, Tailwind CSS. https://github.com/lmelgarejoguerrero/proyecto-materias
 
 ## Educación

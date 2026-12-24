@@ -40,8 +40,8 @@
   <meta name="twitter:image" content="https://lucasmelgarejo.me/og-image.jpg">
   <meta name="twitter:image:alt" content="Lucas Melgarejo · Negocios y Tecnología en el ITBA · Buenos Aires">
 
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="icon" href="/favicon.svg?v=20261224b" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=20261224b">
   <link rel="sitemap" type="application/xml" href="/sitemap.xml">
 
   <!-- Tipografía -->
@@ -59,8 +59,9 @@
     })();
   </script>
 
-  <link rel="stylesheet" href="/styles.css">
-  <script src="/app.js" defer></script>
+  <link rel="stylesheet" href="/styles.css?v=20261224d">
+  <script src="/app.js?v=20261224" defer></script>
+  <script src="/hero-particles.js?v=20261224c" defer></script>
 
   <!-- Datos estructurados schema.org (JSON-LD) -->
   <script type="application/ld+json">
@@ -188,7 +189,7 @@
       "mainEntity": {
         "@id": "https://lucasmelgarejo.me/#person"
       },
-      "dateModified": "2026-12-24T13:00:00-03:00",
+      "dateModified": "2026-12-24T16:05:00-03:00",
       "primaryImageOfPage": "https://lucasmelgarejo.me/og-image.jpg"
     },
     {
@@ -231,7 +232,7 @@
           "name": "¿Cuáles son los proyectos clave de Lucas Melgarejo?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Sus proyectos clave son Lingo, un apoyo escolar con IA que enseña en vez de resolver, con el que su equipo El Huerto salió 2.° en la Tech Trek Picanthon 2026; la trivia web responsive de Fórmula 1 que construyó y desplegó con un equipo para el ITBA Future Day, con registro de participantes, clasificación para un simulador VR y captura de datos en Google Sheets; Atiend, un proyecto de IA para automatizar la atención comercial por WhatsApp; y Mi carrera · Plan L20, un tablero web para organizar su carrera en el ITBA."
+            "text": "Sus proyectos clave son Lingo, un apoyo escolar con IA que enseña en vez de resolver, con el que su equipo El Huerto salió 2.° en la Tech Trek Picanthon 2026; la trivia web responsive de Fórmula 1 que construyó y desplegó con un equipo para el ITBA Future Day, con registro de participantes, clasificación para un simulador VR y captura de datos en Google Sheets; Atiend, un proyecto anterior de IA para automatizar la atención comercial por WhatsApp; y Mi carrera · Plan L20, un tablero web para organizar su carrera en el ITBA."
           }
         },
         {
@@ -307,10 +308,7 @@
 
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="/" aria-label="Lucas Melgarejo, ir al inicio">
-        <span class="brand-mark" aria-hidden="true">LM</span>
-        <span>Lucas Melgarejo</span>
-      </a>
+      <a class="brand" href="/" aria-label="Lucas Melgarejo — Inicio">LM</a>
       <nav class="site-nav" id="site-nav" aria-label="Navegación principal">
         <ul>
           <li><a href="#sobre-mi">Sobre mí</a></li>
@@ -336,55 +334,67 @@
   <main id="contenido" tabindex="-1">
     <!-- HERO -->
     <section class="hero" id="inicio" aria-labelledby="hero-title">
-      <div class="hero-rails" aria-hidden="true"></div>
-      <div class="container hero-inner">
-        <p class="eyebrow reveal">Buenos Aires · Argentina</p>
-        <h1 id="hero-title" class="hero-title reveal">Lucas Melgarejo</h1>
-        <p class="hero-lead reveal">
-          Estudio <strong>Negocios y Tecnología</strong> en el ITBA y trabajo como
-          <strong>pasante Back Office en Newsan</strong>. Antes fui Community Manager en paydece.
-          Combino datos, IA y desarrollo web para convertir problemas de negocio en producto.
-        </p>
-        <div class="hero-actions reveal">
-          <a class="btn btn-primary" href="#proyectos">Ver proyectos</a>
-          <a class="btn btn-ghost" href="mailto:lucasmelgarejo1503@gmail.com">Hablemos</a>
-        </div>
+      <div class="hero-stage" aria-hidden="true">
+        <span class="hero-glow hero-glow-blue"></span>
+        <span class="hero-glow hero-glow-ember"></span>
+        <span class="hero-beam hero-beam-soft"></span>
+        <span class="hero-beam"></span>
+        <div class="hero-fallback"></div>
+        <canvas class="hero-canvas" id="hero-canvas"></canvas>
+        <span class="hero-grain"></span>
       </div>
 
-      <div class="container hero-stage reveal" aria-hidden="true">
-        <div class="cine-scene">
-          <span class="scene-glow scene-glow-blue"></span>
-          <span class="scene-glow scene-glow-ember"></span>
-          <span class="scene-beam scene-beam-soft"></span>
-          <span class="scene-beam"></span>
-          <span class="scene-orb-wrap">
-            <span class="scene-orb"></span>
-          </span>
-          <span class="scene-grain"></span>
-        </div>
-      </div>
-      <p class="hero-meta reveal">ITBA · Negocios y Tecnología <span aria-hidden="true">—</span> desde 2024</p>
-
-      <div class="container">
-        <dl class="highlights reveal" aria-label="Resumen profesional">
-          <div class="highlight-card">
-            <dt>Carrera</dt>
-            <dd><strong>ITBA</strong> · Negocios y Tecnología</dd>
-            <dd class="highlight-meta">Desde marzo de 2024</dd>
+      <div class="hero-frame">
+        <dl class="hero-facts" aria-label="Datos profesionales">
+          <div>
+            <dt>Actualidad</dt>
+            <dd>Newsan · Back Office</dd>
           </div>
-          <div class="highlight-card">
-            <dt>Experiencia</dt>
-            <dd><strong>Newsan</strong> · Pasante Back Office</dd>
-            <dd class="highlight-meta">Antes: paydece · Community Manager</dd>
+          <div>
+            <dt>Formación</dt>
+            <dd>ITBA · Negocios y Tecnología</dd>
           </div>
-          <div class="highlight-card highlight-accent">
-            <dt>Reconocimiento</dt>
-            <dd><strong>2.° puesto</strong> · Tech Trek Picanthon 2026</dd>
-            <dd class="highlight-meta">Proyecto Lingo · Equipo El Huerto</dd>
+          <div>
+            <dt>Base</dt>
+            <dd>Buenos Aires, Argentina</dd>
           </div>
         </dl>
+
+        <div class="hero-copy">
+          <p class="hero-lead">
+            Estudio <strong>Negocios y Tecnología</strong> en el ITBA y trabajo como
+            <strong>pasante Back Office en Newsan</strong>. Combino datos, IA y desarrollo
+            para convertir problemas de negocio en producto.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#proyectos">Ver proyectos</a>
+            <a class="btn btn-ghost" href="mailto:lucasmelgarejo1503@gmail.com">Hablemos</a>
+          </div>
+        </div>
+
+        <h1 id="hero-title" class="hero-title">Lucas Melgarejo</h1>
       </div>
     </section>
+
+    <div class="container highlights-wrap">
+      <dl class="highlights reveal" aria-label="Resumen profesional">
+        <div class="highlight-card">
+          <dt>Carrera</dt>
+          <dd><strong>ITBA</strong> · Negocios y Tecnología</dd>
+          <dd class="highlight-meta">Desde marzo de 2024</dd>
+        </div>
+        <div class="highlight-card">
+          <dt>Experiencia</dt>
+          <dd><strong>Newsan</strong> · Pasante Back Office</dd>
+          <dd class="highlight-meta">Antes: paydece · Community Manager</dd>
+        </div>
+        <div class="highlight-card highlight-accent">
+          <dt>Reconocimiento</dt>
+          <dd><strong>2.° puesto</strong> · Tech Trek Picanthon 2026</dd>
+          <dd class="highlight-meta">Proyecto Lingo · Equipo El Huerto</dd>
+        </div>
+      </dl>
+    </div>
 
     <!-- SOBRE MÍ -->
     <section class="section container" id="sobre-mi" aria-labelledby="sobre-mi-title">
@@ -403,7 +413,7 @@
           más de 3.000 miembros. Uso Excel, Power BI, SQL y Python para analizar información y apoyar decisiones.
         </p>
         <p>
-          En paralelo desarrollo proyectos propios como Atiend y participo en competencias y programas de
+          Desarrollé el proyecto propio Atiend y participo en competencias y programas de
           emprendedorismo, como el BootCamp Emprendedores de Trama ITBA (mayo de 2026) y la Tech Trek Picanthon 2026,
           donde mi equipo salió 2.°.
         </p>
@@ -559,12 +569,12 @@
 
           <li class="project-card reveal" data-category="producto">
             <article aria-labelledby="p-atiend">
-              <p class="project-kicker">Proyecto propio · En curso</p>
+              <p class="project-kicker">Proyecto propio · Anterior</p>
               <h3 id="p-atiend"><a href="/proyectos/atiend/">Atiend</a></h3>
               <p class="project-desc">
-                Proyecto de IA y desarrollo de negocios que llevo adelante junto a un amigo, con dedicación parcial.
-                Relevo necesidades con potenciales clientes, analizo nichos y oportunidades comerciales y participo
-                en la definición y validación de la propuesta de valor. Desarrollo e implemento soluciones de IA
+                Proyecto de IA y desarrollo de negocios que llevé adelante junto a un amigo, con dedicación parcial.
+                Relevé necesidades con potenciales clientes, analicé nichos y oportunidades comerciales y participé
+                en la definición y validación de la propuesta de valor. Desarrollé e implementé soluciones de IA
                 para automatizar consultas, pedidos y seguimiento.
               </p>
               <p class="project-links"><a href="/proyectos/atiend/">Ver el proyecto <span aria-hidden="true">→</span><span class="visually-hidden">: Atiend</span></a></p>
@@ -716,7 +726,7 @@
         </details>
         <details class="faq-item reveal">
           <summary><h3>¿Cuáles son los proyectos clave de Lucas Melgarejo?</h3></summary>
-          <p>Sus proyectos clave son Lingo, un apoyo escolar con IA que enseña en vez de resolver, con el que su equipo El Huerto salió 2.° en la Tech Trek Picanthon 2026; la trivia web responsive de Fórmula 1 que construyó y desplegó con un equipo para el ITBA Future Day, con registro de participantes, clasificación para un simulador VR y captura de datos en Google Sheets; Atiend, un proyecto de IA para automatizar la atención comercial por WhatsApp; y Mi carrera · Plan L20, un tablero web para organizar su carrera en el ITBA.</p>
+          <p>Sus proyectos clave son Lingo, un apoyo escolar con IA que enseña en vez de resolver, con el que su equipo El Huerto salió 2.° en la Tech Trek Picanthon 2026; la trivia web responsive de Fórmula 1 que construyó y desplegó con un equipo para el ITBA Future Day, con registro de participantes, clasificación para un simulador VR y captura de datos en Google Sheets; Atiend, un proyecto anterior de IA para automatizar la atención comercial por WhatsApp; y Mi carrera · Plan L20, un tablero web para organizar su carrera en el ITBA.</p>
         </details>
         <details class="faq-item reveal">
           <summary><h3>¿Qué hizo Lucas Melgarejo en el BootCamp Emprendedores de Trama ITBA?</h3></summary>
