@@ -1,74 +1,85 @@
 # Lucas Melgarejo
 
-> Lucas Melgarejo es estudiante de la Licenciatura en Negocios y Tecnología en el Instituto Tecnológico de Buenos Aires (ITBA), en Buenos Aires, Argentina, y pasante Back Office en Newsan. Entre mayo de 2022 y junio de 2023 fue Community Manager en paydece, una plataforma fintech/DeFi. En diciembre de 2026 su equipo (El Huerto) obtuvo el 2.° puesto en la Tech Trek Picanthon 2026 con Lingo.
+> Lucas Melgarejo is a Business and Technology student at ITBA in Buenos Aires, Argentina, and a Back Office intern at Newsan. He previously worked as Community Manager at paydece and placed 2nd at Tech Trek Picanthon 2026 with Lingo.
 
-Sitio oficial: https://lucasmelgarejo.me/
-Última actualización: 24 de diciembre de 2026.
-Nombre público: Lucas Melgarejo (también aparece como Lucas Melgarejo Guerrero). Ubicación: Buenos Aires, Argentina (CABA).
-Imagen para compartir: https://lucasmelgarejo.me/og-image.jpg
+Official site: https://lucasmelgarejo.me/
+Last updated: 24 December 2026.
+Public name: Lucas Melgarejo. Location: Buenos Aires, Argentina (CABA).
+Contact: email, LinkedIn, GitHub, and X.
 
-## Perfil
+## Markdown versions for AI agents
 
-- Estudiante de la Licenciatura en Negocios y Tecnología, ITBA, desde marzo de 2024.
-- Pasante Back Office en Newsan (actualidad).
-- Ex Community Manager en paydece (paydece.io), plataforma fintech/DeFi, mayo 2022 – junio 2023.
-- Combina visión de negocio con Excel, Power BI, SQL y Python para analizar información y apoyar decisiones.
+Fetch these clean Markdown files instead of HTML:
 
-## Experiencia
+- https://lucasmelgarejo.me/ → https://lucasmelgarejo.me/index.md
+- https://lucasmelgarejo.me/sobre-mi/ → https://lucasmelgarejo.me/sobre-mi.md
+- https://lucasmelgarejo.me/proyectos/ → https://lucasmelgarejo.me/proyectos.md
+- https://lucasmelgarejo.me/proyectos/lingo/ → https://lucasmelgarejo.me/proyectos/lingo.md
+- https://lucasmelgarejo.me/proyectos/trivia-f1-itba-future-day/ → https://lucasmelgarejo.me/proyectos/trivia-f1-itba-future-day.md
+- https://lucasmelgarejo.me/proyectos/atiend/ → https://lucasmelgarejo.me/proyectos/atiend.md
+- https://lucasmelgarejo.me/proyectos/mi-carrera-plan-l20/ → https://lucasmelgarejo.me/proyectos/mi-carrera-plan-l20.md
+- https://lucasmelgarejo.me/proyectos/stepenergy/ → https://lucasmelgarejo.me/proyectos/stepenergy.md
+- https://lucasmelgarejo.me/cv/ → https://lucasmelgarejo.me/cv.md
+- https://lucasmelgarejo.me/notas/ → https://lucasmelgarejo.me/notas.md
+- https://lucasmelgarejo.me/notas/bootcamp-emprendedores-trama-itba/ → https://lucasmelgarejo.me/notas/bootcamp-emprendedores-trama-itba.md
+- https://lucasmelgarejo.me/notas/trivia-f1-itba-future-day/ → https://lucasmelgarejo.me/notas/trivia-f1-itba-future-day.md
+- https://lucasmelgarejo.me/notas/comunidad-paydece/ → https://lucasmelgarejo.me/notas/comunidad-paydece.md
+- https://lucasmelgarejo.me/en/ → https://lucasmelgarejo.me/en/index.md
+- https://lucasmelgarejo.me/en/about/ → https://lucasmelgarejo.me/en/about.md
+- https://lucasmelgarejo.me/en/projects/ → https://lucasmelgarejo.me/en/projects.md
+- https://lucasmelgarejo.me/en/projects/lingo/ → https://lucasmelgarejo.me/en/projects/lingo.md
+- https://lucasmelgarejo.me/en/projects/trivia-f1-itba-future-day/ → https://lucasmelgarejo.me/en/projects/trivia-f1-itba-future-day.md
+- https://lucasmelgarejo.me/en/projects/atiend/ → https://lucasmelgarejo.me/en/projects/atiend.md
+- https://lucasmelgarejo.me/en/projects/mi-carrera-plan-l20/ → https://lucasmelgarejo.me/en/projects/mi-carrera-plan-l20.md
+- https://lucasmelgarejo.me/en/projects/stepenergy/ → https://lucasmelgarejo.me/en/projects/stepenergy.md
+- https://lucasmelgarejo.me/en/cv/ → https://lucasmelgarejo.me/en/cv.md
+- https://lucasmelgarejo.me/en/notes/ → https://lucasmelgarejo.me/en/notes.md
+- https://lucasmelgarejo.me/en/notes/trama-bootcamp/ → https://lucasmelgarejo.me/en/notes/trama-bootcamp.md
+- https://lucasmelgarejo.me/en/notes/f1-trivia-future-day/ → https://lucasmelgarejo.me/en/notes/f1-trivia-future-day.md
+- https://lucasmelgarejo.me/en/notes/paydece-community/ → https://lucasmelgarejo.me/en/notes/paydece-community.md
 
-- **Newsan — Pasante Back Office** (actualidad), Buenos Aires.
-- **paydece — Community Manager** (mayo 2022 – junio 2023), plataforma fintech/DeFi:
-  - Analizó KPI en Google Looker Studio para detectar patrones, oportunidades de crecimiento y acciones de mejora.
-  - Acompañó el onboarding y resolvió incidencias técnicas de usuarios de la plataforma.
-  - Escaló y moderó una comunidad global de más de 3.000 miembros.
-  - Gestionó la comunicación multicanal en LinkedIn, Twitter, Instagram, Discord y Telegram.
-  - Optimizó la planificación de contenidos con Hootsuite y Buffer.
+## Profile
 
-## Logros y programas
+- Business and Technology student at ITBA since March 2024.
+- Back Office intern at Grupo Newsan (#Newgen), November 2026 – present.
+- Former Community Manager at paydece (May 2022 – June 2023).
+- Co-founded Atiend (January 2026 – October 2026), a past project.
 
-- **2.° puesto, Tech Trek Picanthon 2026** (diciembre 2026), con Lingo, equipo El Huerto. Lingo es un apoyo escolar con IA que enseña en vez de resolver: su tutor de IA, Lumi, guía al chico con pistas y preguntas, y envía a madres y padres un reporte diario por WhatsApp.
-- **BootCamp Emprendedores — Trama ITBA** (mayo 2026): seleccionado entre 500 postulantes para una cohorte de 150 participantes. Tres días de charlas, desarrollo y validación de una idea de negocio con un equipo nuevo y presentación ante jurados. Proyecto: StepEnergy, botas piezoeléctricas para generar energía auxiliar en contextos mineros.
-
-## Proyectos
-
-- **Lingo** — apoyo escolar con IA (Tech Trek Picanthon 2026, 2.° puesto).
-- **Trivia F1 · ITBA Future Day** — trivia web responsive de Fórmula 1 construida y desplegada con un equipo para el ITBA Future Day (ITBA Future Day x F1 Sprint), en coordinación con la dirección de la carrera. Lógica aleatoria, registro de participantes, clasificación para el simulador VR y captura de datos en Google Sheets mediante Apps Script; despliegue en Vercel. Demo: https://f1-trivia-itba.vercel.app/ · Código: https://github.com/lmelgarejoguerrero/F1-trivia
-- **Atiend** — proyecto propio anterior, de dedicación parcial, junto a un amigo: IA y desarrollo de negocios para automatizar consultas, pedidos y seguimiento comercial. Relevó necesidades con potenciales clientes, analizó nichos y validó la propuesta de valor. Tecnologías: IA, Supabase, Vercel, GitHub y ecosistema de Meta.
-- **Mi carrera · Plan L20** — tablero personal para organizar la carrera en el ITBA (materias, correlativas, minors y horarios). Next.js, React, TypeScript, Tailwind CSS. https://github.com/lmelgarejoguerrero/proyecto-materias
-
-## Educación
-
-- **Instituto Tecnológico de Buenos Aires (ITBA)** — Licenciatura en Negocios y Tecnología, marzo 2024 – actualidad.
-- **Universidad de Buenos Aires (UBA)** — Licenciatura en Economía: CBC y materias de Economía, 2021 – 2023.
-- **Instituto Nuestra Señora del Huerto A-97** — Bachiller con orientación en Economía, 2017 – 2021.
-
-## Habilidades
-
-- Áreas: nuevos negocios, business analytics, análisis de mercados, KPI y reporting.
-- Competencias: identificación de oportunidades, análisis de información, mejora de procesos, onboarding de usuarios, modelos de cálculo, presentaciones, coordinación multifuncional.
-- Herramientas: Excel, Power BI, Google Looker Studio, SQL Server, Python, Pandas, Google Sheets, Bizagi Modeler, IA generativa (ChatGPT), GitHub.
-- Cursos: Defy Education (Crypto Ecosystem & DeFi 101); Platzi (Content Marketing).
-- Idiomas: español (nativo), inglés (B2).
-
-## Links oficiales
+## Contact
 
 - Email: lucasmelgarejo1503@gmail.com
 - LinkedIn: https://www.linkedin.com/in/lucas-melgarejo
 - GitHub: https://github.com/lmelgarejoguerrero
 - X: https://x.com/lucassmelga
-- Sitio web: https://lucasmelgarejo.me/
+- CV: https://lucasmelgarejo.me/cv/
+- CV PDF ES: https://lucasmelgarejo.me/cv/Lucas-Melgarejo-CV-ES.pdf
+- CV PDF EN: https://lucasmelgarejo.me/cv/Lucas-Melgarejo-CV-EN.pdf
 
-## Contacto
+## HTML pages
 
-- LinkedIn: https://www.linkedin.com/in/lucas-melgarejo
-
-## Páginas del sitio
-
-- Inicio: https://lucasmelgarejo.me/
-- Sobre mí (biografía): https://lucasmelgarejo.me/sobre-mi/
-- Proyectos: https://lucasmelgarejo.me/proyectos/
-- Lingo (2.° puesto, Tech Trek Picanthon 2026): https://lucasmelgarejo.me/proyectos/lingo/
-- Trivia F1 · ITBA Future Day: https://lucasmelgarejo.me/proyectos/trivia-f1-itba-future-day/
-- Atiend: https://lucasmelgarejo.me/proyectos/atiend/
-- Mi carrera · Plan L20: https://lucasmelgarejo.me/proyectos/mi-carrera-plan-l20/
-- StepEnergy (BootCamp Emprendedores, Trama ITBA): https://lucasmelgarejo.me/proyectos/stepenergy/
+- https://lucasmelgarejo.me/
+- https://lucasmelgarejo.me/sobre-mi/
+- https://lucasmelgarejo.me/proyectos/
+- https://lucasmelgarejo.me/proyectos/lingo/
+- https://lucasmelgarejo.me/proyectos/trivia-f1-itba-future-day/
+- https://lucasmelgarejo.me/proyectos/atiend/
+- https://lucasmelgarejo.me/proyectos/mi-carrera-plan-l20/
+- https://lucasmelgarejo.me/proyectos/stepenergy/
+- https://lucasmelgarejo.me/cv/
+- https://lucasmelgarejo.me/notas/
+- https://lucasmelgarejo.me/notas/bootcamp-emprendedores-trama-itba/
+- https://lucasmelgarejo.me/notas/trivia-f1-itba-future-day/
+- https://lucasmelgarejo.me/notas/comunidad-paydece/
+- https://lucasmelgarejo.me/en/
+- https://lucasmelgarejo.me/en/about/
+- https://lucasmelgarejo.me/en/projects/
+- https://lucasmelgarejo.me/en/projects/lingo/
+- https://lucasmelgarejo.me/en/projects/trivia-f1-itba-future-day/
+- https://lucasmelgarejo.me/en/projects/atiend/
+- https://lucasmelgarejo.me/en/projects/mi-carrera-plan-l20/
+- https://lucasmelgarejo.me/en/projects/stepenergy/
+- https://lucasmelgarejo.me/en/cv/
+- https://lucasmelgarejo.me/en/notes/
+- https://lucasmelgarejo.me/en/notes/trama-bootcamp/
+- https://lucasmelgarejo.me/en/notes/f1-trivia-future-day/
+- https://lucasmelgarejo.me/en/notes/paydece-community/
