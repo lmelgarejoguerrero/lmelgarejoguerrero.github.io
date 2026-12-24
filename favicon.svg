@@ -1,4 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="14" fill="#17181c"/>
-  <text x="32" y="42" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#faf9f6">LM</text>
+  <defs>
+    <linearGradient id="ember" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff9a5c"/>
+      <stop offset="1" stop-color="#ff5b1f"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="15" fill="url(#ember)"/>
+  <path d="M18 18h5.5v22H34v5.5H18V18zm17.5 0H41l5.5 14.6L52 18h5.5v27.5H52V29.2l-3.6 9.4h-4.7L40 29.2v16.3h-4.5V18z" fill="#1a0a03" transform="translate(-2.2 0)"/>
 </svg>

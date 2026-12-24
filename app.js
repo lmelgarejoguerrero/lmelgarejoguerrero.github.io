@@ -1,10 +1,11 @@
-/* Lucas Melgarejo · interacciones mínimas y accesibles
-   - Toggle de tema: sistema → claro → oscuro (persistido en localStorage)
-   - Barra de progreso de lectura (respeta prefers-reduced-motion)
+/* Lucas Melgarejo · lucasmelgarejo.me
+   Interacciones mínimas y accesibles, sin dependencias:
+   - Tema: oscuro (por defecto) ↔ claro, persistido en localStorage
+   - Menú móvil accesible (aria-expanded, Escape, clic fuera)
+   - Barra de progreso de lectura + estado del header
    - Filtro de proyectos por categoría con anuncios ARIA
-   - Protección en enlaces placeholder
-   - Copiar enlace de la página
-   - Animación sutil de entrada y sección activa en la navegación
+   - Protección de enlaces placeholder y copiar enlace
+   - Animación de entrada y sección activa en la navegación
 */
 (function () {
   "use strict";
@@ -16,81 +17,113 @@
     window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches
   );
 
-  /* ---------- Tema ---------- */
+  /* ---------- Tema (oscuro por defecto) ---------- */
   var THEME_KEY = "theme";
-  var MODES = ["system", "light", "dark"];
-  var LABELS = { system: "Tema: sistema", light: "Tema: claro", dark: "Tema: oscuro" };
+  var toggle = document.getElementById("theme-toggle");
+  var themeStatus = document.getElementById("theme-status");
+  var themeMeta = document.querySelector('meta[name="theme-color"]');
 
   function readTheme() {
     try {
-      var t = localStorage.getItem(THEME_KEY);
-      return t === "light" || t === "dark" ? t : "system";
+      return localStorage.getItem(THEME_KEY) === "light" ? "light" : "dark";
     } catch (e) {
-      return "system";
+      return "dark";
     }
   }
 
   function applyTheme(mode) {
-    if (mode === "light" || mode === "dark") {
-      root.setAttribute("data-theme", mode);
-    } else {
-      root.removeAttribute("data-theme");
-    }
+    if (mode === "light") root.setAttribute("data-theme", "light");
+    else root.removeAttribute("data-theme");
+    if (themeMeta) themeMeta.setAttribute("content", mode === "light" ? "#f2ede3" : "#0a0a0c");
     try {
-      if (mode === "system") localStorage.removeItem(THEME_KEY);
-      else localStorage.setItem(THEME_KEY, mode);
+      if (mode === "light") localStorage.setItem(THEME_KEY, "light");
+      else localStorage.removeItem(THEME_KEY);
     } catch (e) {}
   }
 
-  var toggle = document.getElementById("theme-toggle");
-  var themeStatus = document.getElementById("theme-status");
   if (toggle) {
     var mode = readTheme();
     var renderTheme = function (announce) {
-      var idx = MODES.indexOf(mode);
-      var next = MODES[(idx + 1) % MODES.length];
+      var next = mode === "dark" ? "claro" : "oscuro";
       toggle.setAttribute("data-mode", mode);
-      toggle.setAttribute(
-        "aria-label",
-        LABELS[mode] + ". Cambiar a " + LABELS[next].replace("Tema: ", "") + "."
-      );
-      toggle.title = LABELS[mode];
-      if (announce && themeStatus) {
-        themeStatus.textContent = LABELS[mode];
-      }
+      toggle.setAttribute("aria-label", "Tema " + (mode === "dark" ? "oscuro" : "claro") + ". Cambiar a tema " + next + ".");
+      toggle.title = "Tema " + (mode === "dark" ? "oscuro" : "claro");
+      if (announce && themeStatus) themeStatus.textContent = "Tema " + (mode === "dark" ? "oscuro" : "claro");
     };
     applyTheme(mode);
     renderTheme(false);
     toggle.hidden = false;
     toggle.addEventListener("click", function () {
-      mode = MODES[(MODES.indexOf(mode) + 1) % MODES.length];
+      mode = mode === "dark" ? "light" : "dark";
+      root.classList.add("theme-switching");
       applyTheme(mode);
       renderTheme(true);
+      window.requestAnimationFrame(function () {
+        window.requestAnimationFrame(function () {
+          root.classList.remove("theme-switching");
+        });
+      });
     });
   }
 
-  /* ---------- Barra de progreso de lectura ---------- */
+  /* ---------- Menú móvil ---------- */
+  var header = document.querySelector(".site-header");
+  var menuToggle = document.getElementById("menu-toggle");
+  var siteNav = document.getElementById("site-nav");
+
+  if (header && menuToggle && siteNav) {
+    var setMenu = function (open) {
+      header.classList.toggle("is-open", open);
+      menuToggle.setAttribute("aria-expanded", String(open));
+      menuToggle.setAttribute("aria-label", open ? "Cerrar menú" : "Abrir menú");
+    };
+    menuToggle.addEventListener("click", function () {
+      setMenu(!header.classList.contains("is-open"));
+    });
+    siteNav.addEventListener("click", function (event) {
+      if (event.target.closest && event.target.closest("a")) setMenu(false);
+    });
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "Escape" && header.classList.contains("is-open")) {
+        setMenu(false);
+        menuToggle.focus();
+      }
+    });
+    document.addEventListener("click", function (event) {
+      if (!header.classList.contains("is-open")) return;
+      if (header.contains(event.target)) return;
+      setMenu(false);
+    });
+    window.addEventListener("resize", function () {
+      if (window.innerWidth > 860 && header.classList.contains("is-open")) setMenu(false);
+    });
+  }
+
+  /* ---------- Barra de progreso + header con scroll ---------- */
   var progressBar = document.getElementById("scroll-progress");
-  if (progressBar && !reduceMotion) {
-    var ticking = false;
-    var updateProgress = function () {
-      ticking = false;
+  var ticking = false;
+
+  function updateScrollUi() {
+    ticking = false;
+    if (header) header.classList.toggle("is-scrolled", window.scrollY > 8);
+    if (progressBar && !reduceMotion) {
       var max = document.documentElement.scrollHeight - window.innerHeight;
       var ratio = max > 0 ? Math.min(1, Math.max(0, window.scrollY / max)) : 0;
       progressBar.style.transform = "scaleX(" + ratio.toFixed(4) + ")";
-    };
-    window.addEventListener(
-      "scroll",
-      function () {
-        if (!ticking) {
-          ticking = true;
-          window.requestAnimationFrame(updateProgress);
-        }
-      },
-      { passive: true }
-    );
-    updateProgress();
+    }
   }
+
+  window.addEventListener(
+    "scroll",
+    function () {
+      if (!ticking) {
+        ticking = true;
+        window.requestAnimationFrame(updateScrollUi);
+      }
+    },
+    { passive: true }
+  );
+  updateScrollUi();
 
   /* ---------- Filtro de proyectos ---------- */
   var filters = document.getElementById("project-filters");
@@ -197,7 +230,13 @@
       { rootMargin: "0px 0px -6% 0px", threshold: 0.05 }
     );
     reveals.forEach(function (el) {
-      io.observe(el);
+      // Lo que ya está en pantalla al cargar entra de inmediato.
+      var rect = el.getBoundingClientRect();
+      if (rect.top < window.innerHeight * 0.94) {
+        el.classList.add("is-visible");
+      } else {
+        io.observe(el);
+      }
     });
   } else {
     reveals.forEach(function (el) {
@@ -207,22 +246,27 @@
 
   /* ---------- Sección activa en la navegación ---------- */
   var navLinks = Array.prototype.slice.call(
-    document.querySelectorAll('.site-nav a[href^="#"]')
+    document.querySelectorAll('.site-nav a[href^="#"], .site-nav a[href^="/#"]')
   );
-  if (navLinks.length && "IntersectionObserver" in window) {
-    var sections = navLinks
+  var homeLinks = navLinks.filter(function (a) {
+    return a.getAttribute("href").indexOf("#") !== -1;
+  });
+  if (homeLinks.length && "IntersectionObserver" in window) {
+    var sections = homeLinks
       .map(function (a) {
-        return document.querySelector(a.getAttribute("href"));
+        var href = a.getAttribute("href");
+        var id = "#" + href.split("#")[1];
+        return document.querySelector(id);
       })
       .filter(Boolean);
     var navObserver = new IntersectionObserver(
       function (entries) {
         entries.forEach(function (entry) {
           if (!entry.isIntersecting) return;
-          navLinks.forEach(function (a) {
-            if (a.getAttribute("href") === "#" + entry.target.id) {
-              a.setAttribute("aria-current", "location");
-            } else {
+          homeLinks.forEach(function (a) {
+            if (a.getAttribute("href").split("#")[1] === entry.target.id) {
+              if (!a.hasAttribute("aria-current")) a.setAttribute("aria-current", "location");
+            } else if (a.getAttribute("aria-current") === "location") {
               a.removeAttribute("aria-current");
             }
           });
