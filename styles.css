@@ -41,6 +41,12 @@
   --shadow-card: 0 30px 70px -40px rgba(0, 0, 0, 0.9);
   --selection-bg: #ff5b1f;
   --selection-ink: #140903;
+  --ambient-ember-core: rgba(255, 178, 106, 0.34);
+  --ambient-ember-mid: rgba(255, 91, 31, 0.18);
+  --ambient-ember-edge: rgba(255, 91, 31, 0.06);
+  --ambient-blue-core: rgba(164, 196, 255, 0.3);
+  --ambient-blue-mid: rgba(79, 127, 214, 0.2);
+  --ambient-blue-edge: rgba(46, 80, 168, 0.07);
 
   /* Escala */
   --container: 1180px;
@@ -83,6 +89,12 @@
   --shadow-card: 0 30px 60px -40px rgba(60, 45, 25, 0.35);
   --selection-bg: #c2410c;
   --selection-ink: #ffffff;
+  --ambient-ember-core: rgba(234, 88, 12, 0.18);
+  --ambient-ember-mid: rgba(184, 58, 11, 0.1);
+  --ambient-ember-edge: rgba(184, 58, 11, 0.035);
+  --ambient-blue-core: rgba(45, 84, 170, 0.16);
+  --ambient-blue-mid: rgba(31, 74, 156, 0.09);
+  --ambient-blue-edge: rgba(31, 74, 156, 0.03);
 }
 
 /* ---------- Reset suave ---------- */
@@ -124,6 +136,7 @@ body {
 
 /* El footer queda pegado al pie en páginas cortas (404, proyectos) */
 main {
+  position: relative;
   flex: 1 0 auto;
   padding-top: var(--header-h);
 }
@@ -1128,6 +1141,82 @@ html.theme-switching *::after {
   .hero-title {
     font-size: clamp(2.35rem, 12vw, 3.5rem);
   }
+}
+
+/* ---------- Destellos ambientales (ámbar / celeste) ---------- */
+/* Capas estáticas, sin blur: el degradé ya es difuso y no repinta al scrollear. */
+#sobre-mi::before,
+#trayectoria::before,
+#proyectos::before,
+#habilidades::before,
+#contacto::before,
+body:not(:has(.hero)) main > .section::before,
+body:not(:has(.hero)) main > .section:last-of-type::after {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  width: min(94vw, 1040px);
+  height: min(82vh, 760px);
+  pointer-events: none;
+  background: radial-gradient(
+    ellipse 68% 62% at 50% 50%,
+    var(--ambient-core) 0%,
+    var(--ambient-mid) 34%,
+    var(--ambient-edge) 54%,
+    transparent 74%
+  );
+}
+
+.section > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* Home: destellos cada tanto, alternando lado y color, debajo del hero */
+#sobre-mi::before,
+#proyectos::before,
+#contacto::before,
+body:not(:has(.hero)) main > .section:nth-child(odd)::before {
+  --ambient-core: var(--ambient-ember-core);
+  --ambient-mid: var(--ambient-ember-mid);
+  --ambient-edge: var(--ambient-ember-edge);
+}
+
+#trayectoria::before,
+#habilidades::before,
+body:not(:has(.hero)) main > .section:nth-child(even)::before,
+body:not(:has(.hero)) main > .section:last-of-type::after {
+  --ambient-core: var(--ambient-blue-core);
+  --ambient-mid: var(--ambient-blue-mid);
+  --ambient-edge: var(--ambient-blue-edge);
+}
+
+#sobre-mi::before,
+#habilidades::before,
+body:not(:has(.hero)) main > .section:nth-child(odd)::before {
+  top: 0;
+  left: calc(50% - 50vw - 16vw);
+}
+
+#trayectoria::before,
+#contacto::before,
+body:not(:has(.hero)) main > .section:nth-child(even)::before {
+  top: 2vh;
+  left: calc(50% - 50vw + 28vw);
+}
+
+#proyectos::before {
+  top: 6vh;
+  left: calc(50% - 50vw - 12vw);
+  width: min(88vw, 960px);
+  height: min(72vh, 660px);
+}
+
+/* Cierre de páginas interiores: un destello extra al final del contenido */
+body:not(:has(.hero)) main > .section:last-of-type::after {
+  top: auto;
+  bottom: 4%;
+  left: calc(50% - 50vw + 30vw);
 }
 
 /* ---------- Secciones ---------- */
@@ -2174,6 +2263,13 @@ main > .section:first-child {
   .hero-orb,
   .hero-glow,
   .hero-beam,
+  #sobre-mi::before,
+  #trayectoria::before,
+  #proyectos::before,
+  #habilidades::before,
+  #contacto::before,
+  body:not(:has(.hero)) main > .section::before,
+  body:not(:has(.hero)) main > .section:last-of-type::after,
   .scroll-progress,
   .filters,
   .contact-actions {
