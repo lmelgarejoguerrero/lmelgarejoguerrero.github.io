@@ -12,6 +12,38 @@
 
   var root = document.documentElement;
   root.classList.add("js");
+  var isEn = (root.getAttribute("lang") || "").toLowerCase().indexOf("en") === 0;
+  var t = isEn
+    ? {
+        themeToLight: "Light theme. Switch to dark theme.",
+        themeToDark: "Dark theme. Switch to light theme.",
+        themeLight: "Light theme",
+        themeDark: "Dark theme",
+        openMenu: "Open menu",
+        closeMenu: "Close menu",
+        copiedLink: "Link copied",
+        copyFailed: "Could not copy",
+        copiedEmail: "Copied",
+        copyEmail: "Copy email",
+        projectsShown: function (n) {
+          return n + (n === 1 ? " project shown" : " projects shown");
+        }
+      }
+    : {
+        themeToLight: "Tema oscuro. Cambiar a tema claro.",
+        themeToDark: "Tema claro. Cambiar a tema oscuro.",
+        themeLight: "Tema claro",
+        themeDark: "Tema oscuro",
+        openMenu: "Abrir menú",
+        closeMenu: "Cerrar menú",
+        copiedLink: "Enlace copiado",
+        copyFailed: "No se pudo copiar",
+        copiedEmail: "Copiado",
+        copyEmail: "Copiar email",
+        projectsShown: function (n) {
+          return n + (n === 1 ? " proyecto mostrado" : " proyectos mostrados");
+        }
+      };
 
   var reduceMotion = Boolean(
     window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches
@@ -44,11 +76,10 @@
   if (toggle) {
     var mode = readTheme();
     var renderTheme = function (announce) {
-      var next = mode === "dark" ? "claro" : "oscuro";
       toggle.setAttribute("data-mode", mode);
-      toggle.setAttribute("aria-label", "Tema " + (mode === "dark" ? "oscuro" : "claro") + ". Cambiar a tema " + next + ".");
-      toggle.title = "Tema " + (mode === "dark" ? "oscuro" : "claro");
-      if (announce && themeStatus) themeStatus.textContent = "Tema " + (mode === "dark" ? "oscuro" : "claro");
+      toggle.setAttribute("aria-label", mode === "dark" ? t.themeToLight : t.themeToDark);
+      toggle.title = mode === "dark" ? t.themeDark : t.themeLight;
+      if (announce && themeStatus) themeStatus.textContent = mode === "dark" ? t.themeDark : t.themeLight;
     };
     applyTheme(mode);
     renderTheme(false);
@@ -75,7 +106,7 @@
     var setMenu = function (open) {
       header.classList.toggle("is-open", open);
       menuToggle.setAttribute("aria-expanded", String(open));
-      menuToggle.setAttribute("aria-label", open ? "Cerrar menú" : "Abrir menú");
+      menuToggle.setAttribute("aria-label", open ? t.closeMenu : t.openMenu);
     };
     menuToggle.addEventListener("click", function () {
       setMenu(!header.classList.contains("is-open"));
@@ -150,8 +181,7 @@
         }
       });
       if (filterStatus) {
-        filterStatus.textContent =
-          visible + (visible === 1 ? " proyecto mostrado" : " proyectos mostrados");
+        filterStatus.textContent = t.projectsShown(visible);
       }
     });
   }
@@ -203,17 +233,70 @@
       if (navigator.clipboard && navigator.clipboard.writeText) {
         navigator.clipboard.writeText(url).then(
           function () {
-            feedback("Enlace copiado");
+            feedback(t.copiedLink);
           },
           function () {
-            feedback(fallbackCopy(url) ? "Enlace copiado" : "No se pudo copiar");
+            feedback(fallbackCopy(url) ? t.copiedLink : t.copyFailed);
           }
         );
       } else {
-        feedback(fallbackCopy(url) ? "Enlace copiado" : "No se pudo copiar");
+        feedback(fallbackCopy(url) ? t.copiedLink : t.copyFailed);
       }
     });
   }
+
+  /* ---------- Copiar email ---------- */
+  var emailButtons = Array.prototype.slice.call(document.querySelectorAll("[data-copy-email]"));
+  emailButtons.forEach(function (btn) {
+    var original = btn.textContent.trim() || t.copyEmail;
+    var resetTimer = null;
+    var status = document.getElementById(btn.getAttribute("aria-describedby") || "") || document.getElementById("copy-status");
+    var setFeedback = function (msg, copied) {
+      btn.textContent = msg;
+      btn.classList.toggle("is-copied", copied);
+      if (status) status.textContent = msg;
+      if (resetTimer) clearTimeout(resetTimer);
+      resetTimer = setTimeout(function () {
+        btn.textContent = original;
+        btn.classList.remove("is-copied");
+      }, 2000);
+    };
+    var fallbackCopy = function (text) {
+      var ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      var ok = false;
+      try {
+        ok = document.execCommand("copy");
+      } catch (e) {
+        ok = false;
+      }
+      document.body.removeChild(ta);
+      return ok;
+    };
+    btn.addEventListener("click", function () {
+      var email = btn.getAttribute("data-copy-email") || "lucasmelgarejo1503@gmail.com";
+      var done = function (ok) {
+        setFeedback(ok ? t.copiedEmail : t.copyFailed, ok);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(email).then(
+          function () {
+            done(true);
+          },
+          function () {
+            done(fallbackCopy(email));
+          }
+        );
+      } else {
+        done(fallbackCopy(email));
+      }
+    });
+  });
 
   /* ---------- Animación de entrada ---------- */
   var reveals = Array.prototype.slice.call(document.querySelectorAll(".reveal"));

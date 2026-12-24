@@ -6,8 +6,22 @@
    - Mobile-first, accesible (WCAG AA), respeta prefers-reduced-motion.
    ========================================================================== */
 
-/* ---------- Tipografía (Geist + Geist Mono vía Google Fonts) ---------- */
-/* Si las fuentes no cargan, el fallback del sistema mantiene la jerarquía. */
+/* ---------- Tipografía autoalojada (Geist + Geist Mono) ---------- */
+@font-face {
+  font-family: "Geist";
+  src: url("/assets/fonts/Geist-Variable.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Geist Mono";
+  src: url("/assets/fonts/GeistMono-Variable.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
 
 /* ---------- Tokens ---------- */
 :root {
@@ -393,6 +407,41 @@ hr {
   display: inline-flex;
   align-items: center;
   gap: 0.4rem;
+}
+
+.lang-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.15rem;
+  min-height: 44px;
+  padding: 0 0.45rem;
+  border: 1px solid var(--line);
+  border-radius: var(--pill);
+  background: color-mix(in srgb, var(--surface) 70%, transparent);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+}
+
+.lang-switch a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 28px;
+  min-height: 36px;
+  padding: 0 0.28rem;
+  color: var(--muted);
+  text-decoration: none;
+  border-radius: 8px;
+}
+
+.lang-switch a:hover,
+.lang-switch a[aria-current="true"] {
+  color: var(--ink);
+}
+
+.lang-switch span {
+  color: var(--line-strong);
 }
 
 .theme-toggle,
@@ -1878,7 +1927,134 @@ main > .section:first-child {
 }
 
 .contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
   margin-top: 1.5rem;
+}
+
+.contact-email {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 0.75rem 1.25rem;
+}
+
+.contact-email > a {
+  flex: 1 1 16rem;
+}
+
+.copy-email {
+  flex: none;
+  min-height: 44px;
+  margin-bottom: 0.85rem;
+}
+
+.copy-email.is-copied,
+.copy-btn.is-copied {
+  border-color: var(--ember);
+  color: var(--ember-2);
+}
+
+.cv-downloads {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin-top: 1.5rem;
+}
+
+.cv-block {
+  padding-block: clamp(1.4rem, 3vw, 2rem);
+  border-bottom: 1px solid var(--line);
+}
+
+.cv-block:first-child {
+  border-top: 1px solid var(--line);
+}
+
+.cv-block h3 {
+  margin: 0 0 0.35rem;
+  font-size: clamp(1.15rem, 1.9vw, 1.4rem);
+  letter-spacing: -0.025em;
+}
+
+.cv-meta {
+  margin: 0 0 0.75rem;
+  color: var(--ember-2);
+  font-size: 0.925rem;
+}
+
+.note-list {
+  display: grid;
+  gap: 0;
+  border-top: 1px solid var(--line);
+}
+
+.note-card {
+  display: grid;
+  gap: 0.45rem;
+  padding: clamp(1.25rem, 2.6vw, 1.85rem) 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.note-card h2,
+.note-card h3 {
+  margin: 0;
+  font-size: clamp(1.25rem, 2.4vw, 1.7rem);
+  letter-spacing: -0.03em;
+  line-height: 1.2;
+}
+
+.note-card h2 a,
+.note-card h3 a {
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.note-card h2 a:hover,
+.note-card h3 a:hover {
+  color: var(--ember-2);
+}
+
+.note-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem 0.9rem;
+  color: var(--muted);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.03em;
+}
+
+.note-year {
+  margin: clamp(1.75rem, 4vw, 2.5rem) 0 0.35rem;
+  color: var(--muted);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+}
+
+.article-body {
+  max-width: 68ch;
+}
+
+.article-body p + p {
+  margin-top: 1.15rem;
+}
+
+.footer-email {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.55rem 0.75rem;
+}
+
+.footer-email .copy-email {
+  min-height: 36px;
+  margin: 0;
+  padding: 0.35rem 0.8rem;
+  font-size: 0.8125rem;
 }
 
 /* ---------- Página interior (sobre mí, proyectos, 404) ---------- */
