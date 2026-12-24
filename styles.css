@@ -684,8 +684,7 @@ html.theme-switching *::after {
   );
 }
 
-:root[data-theme="light"] .hero-glow,
-:root[data-theme="light"] .hero-beam {
+:root[data-theme="light"] .hero-glow {
   mix-blend-mode: multiply;
 }
 
@@ -700,20 +699,29 @@ html.theme-switching *::after {
 }
 
 :root[data-theme="light"] .hero-beam {
-  opacity: calc(0.28 * (1 - min(1, var(--hero-progress, 0) * 1.8)));
-  filter: blur(2px);
+  mix-blend-mode: normal;
+  opacity: calc(0.62 * (1 - min(1, var(--hero-progress, 0) * 1.8)));
+  filter: blur(2.5px);
   background: linear-gradient(
     90deg,
-    rgba(31, 74, 156, 0) 0%,
-    rgba(31, 74, 156, 0.35) 22%,
-    rgba(23, 20, 14, 0.28) 46%,
-    rgba(184, 58, 11, 0.32) 62%,
-    rgba(184, 58, 11, 0) 84%
+    rgba(255, 252, 246, 0) 0%,
+    rgba(176, 206, 255, 0.38) 22%,
+    rgba(255, 252, 246, 0.78) 46%,
+    rgba(255, 198, 150, 0.48) 62%,
+    rgba(255, 198, 150, 0) 84%
   );
 }
 
 :root[data-theme="light"] .hero-beam-soft {
-  opacity: calc(0.22 * (1 - min(1, var(--hero-progress, 0) * 1.8)));
+  opacity: calc(0.42 * (1 - min(1, var(--hero-progress, 0) * 1.8)));
+  background: linear-gradient(
+    90deg,
+    rgba(176, 206, 255, 0) 0%,
+    rgba(164, 196, 255, 0.28) 22%,
+    rgba(255, 248, 238, 0.46) 45%,
+    rgba(255, 176, 120, 0.3) 62%,
+    rgba(255, 176, 120, 0) 84%
+  );
 }
 
 .hero-fallback,

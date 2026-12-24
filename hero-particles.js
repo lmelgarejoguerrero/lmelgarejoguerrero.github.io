@@ -153,9 +153,11 @@
     "  float flare = exp(-abs(flareUv.y) / (u_radius * 0.042)) * exp(-abs(flareUv.x) / (u_radius * 2.05));\n" +
     "  flare *= mix(1.0, 0.48, u_light);\n" +
     "  flare *= smoothstep(3.45, 1.92, abs(flareUv.x) / u_radius);\n" +
-    "  vec3 flareCol = mix(ice, amber, smoothstep(-0.45, 0.72, flareUv.x / u_radius));\n" +
-    "  flareCol = mix(flareCol, vec3(1.0), exp(-abs(flareUv.x) / (u_radius * 0.32)) * 0.7);\n" +
-    "  float alpha = sphere * mix(0.96, 0.92, u_light) + halo * 0.52 + rim * 0.24 + tendril * 0.58 + flare * 0.34;\n" +
+    "  vec3 flareIce = mix(ice, vec3(0.78, 0.88, 1.0), u_light);\n" +
+    "  vec3 flareAmber = mix(amber, vec3(1.0, 0.78, 0.52), u_light);\n" +
+    "  vec3 flareCol = mix(flareIce, flareAmber, smoothstep(-0.45, 0.72, flareUv.x / u_radius));\n" +
+    "  flareCol = mix(flareCol, vec3(1.0), exp(-abs(flareUv.x) / (u_radius * 0.32)) * mix(0.7, 0.9, u_light));\n" +
+    "  float alpha = sphere * mix(0.96, 0.92, u_light) + halo * 0.52 + rim * 0.24 + tendril * 0.58 + flare * mix(0.34, 0.2, u_light);\n" +
     "  vec3 rgb = col * sphere + ice * halo * 0.34 + mist * rim * cool * 0.22 + amber * tendril * 1.0 + flareCol * flare;\n" +
     "  rgb += ice * rim * cool * 0.22;\n" +
     "  float canvasR = length((v_uv - 0.5) * 2.0);\n" +
