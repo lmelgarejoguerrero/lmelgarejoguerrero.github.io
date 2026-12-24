@@ -586,6 +586,8 @@ html.theme-switching *::after {
 }
 
 .hero-inner {
+  position: relative;
+  z-index: 3;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -624,72 +626,28 @@ html.theme-switching *::after {
   margin-top: 0.35rem;
 }
 
-/* ---------- Escena cinematográfica del retrato (sin marco circular) ---------- */
+/* ---------- Escena cinematográfica: orbe de luz, haz y grano ---------- */
 .hero-stage {
   position: relative;
+  z-index: 0;
   display: flex;
   justify-content: center;
-  align-items: flex-end;
-  height: clamp(310px, 35vw, 494px);
+  align-items: center;
+  height: clamp(288px, 30vw, 460px);
   margin-top: clamp(0.25rem, 1.4vw, 1rem);
 }
 
-.cine-portrait {
+.cine-scene {
   position: relative;
   z-index: 2;
-  margin: 0;
-  isolation: isolate;
-}
-
-.hero-portrait {
-  width: clamp(256px, 31vw, 436px);
-}
-
-.cine-portrait img {
-  position: relative;
-  z-index: 2;
-  display: block;
-  width: 100%;
-  height: auto;
-  filter:
-    brightness(0.96) contrast(1.08) saturate(0.86)
-    drop-shadow(-16px -12px 34px rgba(86, 128, 224, 0.5))
-    drop-shadow(18px 12px 44px rgba(255, 91, 31, 0.42));
-}
-
-.portrait-scene {
-  position: absolute;
-  inset: 0;
-  z-index: 1;
-  pointer-events: none;
-}
-
-.scene-orb {
-  position: absolute;
-  left: 50%;
-  top: 50%;
-  width: 88%;
+  width: clamp(252px, 28vw, 388px);
   aspect-ratio: 1;
-  transform: translate(-50%, -58%);
-  border-radius: 50%;
-  background:
-    conic-gradient(
-      from 210deg at 50% 50%,
-      rgba(79, 127, 214, 0) 0deg,
-      rgba(84, 132, 230, 0.75) 55deg,
-      rgba(190, 214, 255, 0.9) 110deg,
-      rgba(255, 176, 110, 0.9) 150deg,
-      rgba(255, 91, 31, 0.55) 200deg,
-      rgba(255, 91, 31, 0) 265deg
-    );
-  filter: blur(18px) saturate(1.15);
-  opacity: 0.55;
-  mix-blend-mode: screen;
-  animation: orb-drift 14s ease-in-out infinite alternate;
+  isolation: isolate;
 }
 
 .scene-glow {
   position: absolute;
+  z-index: 0;
   border-radius: 50%;
   mix-blend-mode: screen;
   pointer-events: none;
@@ -698,32 +656,33 @@ html.theme-switching *::after {
 .scene-glow-blue {
   left: 50%;
   top: 50%;
-  width: 168%;
-  aspect-ratio: 1.05;
-  transform: translate(-76%, -74%) rotate(-16deg);
-  background: radial-gradient(closest-side, rgba(128, 166, 255, 0.9), rgba(63, 102, 196, 0.5) 46%, transparent 76%);
-  filter: blur(34px);
-  opacity: 0.85;
-  animation: glow-blue 11s ease-in-out infinite alternate;
+  width: 190%;
+  aspect-ratio: 1.04;
+  transform: translate(-70%, -72%) rotate(-16deg);
+  background: radial-gradient(closest-side, rgba(128, 166, 255, 0.86), rgba(63, 102, 196, 0.46) 46%, transparent 74%);
+  filter: blur(30px);
+  opacity: 0.82;
+  animation: glow-blue 12s ease-in-out infinite alternate;
 }
 
 .scene-glow-ember {
   left: 50%;
   top: 50%;
-  width: 156%;
+  width: 176%;
   aspect-ratio: 1;
-  transform: translate(-20%, -16%) rotate(18deg);
-  background: radial-gradient(closest-side, rgba(255, 178, 106, 0.92), rgba(255, 91, 31, 0.5) 46%, transparent 76%);
-  filter: blur(36px);
-  opacity: 0.85;
-  animation: glow-ember 13s ease-in-out -4s infinite alternate;
+  transform: translate(-28%, -22%) rotate(18deg);
+  background: radial-gradient(closest-side, rgba(255, 178, 106, 0.88), rgba(255, 91, 31, 0.46) 46%, transparent 74%);
+  filter: blur(32px);
+  opacity: 0.82;
+  animation: glow-ember 14s ease-in-out -4s infinite alternate;
 }
 
 .scene-beam {
   position: absolute;
   left: 50%;
-  top: 67%;
-  width: 250%;
+  top: 62%;
+  z-index: 1;
+  width: 290%;
   height: clamp(4px, 0.5vw, 7px);
   transform: translate(-50%, -50%) rotate(-7deg);
   border-radius: 999px;
@@ -745,7 +704,7 @@ html.theme-switching *::after {
 .scene-beam-soft {
   height: clamp(30px, 6vw, 68px);
   filter: blur(28px);
-  opacity: 0.6;
+  opacity: 0.62;
   background: linear-gradient(
     90deg,
     rgba(79, 127, 214, 0) 0%,
@@ -756,20 +715,103 @@ html.theme-switching *::after {
   );
 }
 
+.scene-orb-wrap {
+  position: absolute;
+  inset: 4%;
+  z-index: 2;
+  border-radius: 50%;
+}
+
+/* Halo giratorio: azul arriba-izquierda, blanco arriba, ember a la derecha */
+.scene-orb-wrap::before {
+  content: "";
+  position: absolute;
+  inset: -8%;
+  border-radius: 50%;
+  background: conic-gradient(
+    from 210deg at 50% 50%,
+    rgba(79, 127, 214, 0) 0deg,
+    rgba(96, 140, 238, 0.9) 55deg,
+    rgba(214, 228, 255, 1) 110deg,
+    rgba(255, 232, 208, 1) 150deg,
+    rgba(255, 128, 58, 0.92) 200deg,
+    rgba(255, 91, 31, 0) 265deg
+  );
+  filter: blur(20px) saturate(1.12);
+  opacity: 0.92;
+  mix-blend-mode: screen;
+  animation: rim-orbit 28s linear infinite;
+}
+
+/* Esfera oscura con luz interior azul y brasa */
+.scene-orb {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  overflow: hidden;
+  background: radial-gradient(92% 88% at 32% 24%, #182031 0%, #0d101a 28%, #07080c 56%, #020203 100%);
+  box-shadow:
+    inset 22px 26px 48px -16px rgba(104, 146, 240, 0.5),
+    inset -24px -30px 52px -14px rgba(255, 91, 31, 0.55),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.07),
+    0 30px 70px -22px rgba(0, 0, 0, 0.9),
+    0 24px 90px -30px rgba(255, 91, 31, 0.45);
+  animation: orb-float 10s ease-in-out infinite alternate;
+}
+
+/* Filo luminoso nítido */
+.scene-orb::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  border-radius: 50%;
+  padding: 2px;
+  background: conic-gradient(
+    from 210deg at 50% 50%,
+    rgba(79, 127, 214, 0) 0deg,
+    rgba(111, 147, 232, 0.92) 55deg,
+    rgba(228, 238, 255, 0.98) 110deg,
+    rgba(255, 228, 198, 0.98) 150deg,
+    rgba(255, 122, 50, 0.94) 200deg,
+    rgba(255, 91, 31, 0) 265deg
+  );
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  mask-composite: exclude;
+  filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.4));
+  pointer-events: none;
+}
+
+.scene-orb::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background:
+    radial-gradient(62% 54% at 74% 82%, rgba(255, 91, 31, 0.36), transparent 68%),
+    radial-gradient(54% 48% at 26% 22%, rgba(111, 147, 232, 0.32), transparent 66%);
+  mix-blend-mode: screen;
+  pointer-events: none;
+}
+
 .scene-grain {
   position: absolute;
-  inset: -30% -36%;
+  inset: -32% -40%;
   z-index: 3;
   pointer-events: none;
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='168' height='168'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E");
   background-size: 168px 168px;
-  opacity: 0.46;
+  opacity: 0.5;
   mix-blend-mode: screen;
-  -webkit-mask-image: radial-gradient(54% 52% at 50% 50%, #000 0%, rgba(0, 0, 0, 0.75) 38%, transparent 68%);
-  mask-image: radial-gradient(54% 52% at 50% 50%, #000 0%, rgba(0, 0, 0, 0.75) 38%, transparent 68%);
+  -webkit-mask-image: radial-gradient(52% 50% at 50% 50%, #000 0%, rgba(0, 0, 0, 0.78) 40%, transparent 72%);
+  mask-image: radial-gradient(52% 50% at 50% 50%, #000 0%, rgba(0, 0, 0, 0.78) 40%, transparent 72%);
 }
 
 .hero-meta {
+  position: relative;
+  z-index: 3;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -788,6 +830,8 @@ html.theme-switching *::after {
 
 /* Resumen en tres columnas debajo del hero */
 .highlights {
+  position: relative;
+  z-index: 3;
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 0;
@@ -835,36 +879,43 @@ html.theme-switching *::after {
   color: var(--ember-2);
 }
 
-@keyframes orb-drift {
+@keyframes orb-float {
   from {
-    opacity: 0.42;
-    transform: translate(-50%, -58%) rotate(-8deg) scale(0.96);
+    transform: translateY(5px) scale(0.992);
   }
   to {
-    opacity: 0.68;
-    transform: translate(-50%, -58%) rotate(14deg) scale(1.05);
+    transform: translateY(-6px) scale(1.008);
+  }
+}
+
+@keyframes rim-orbit {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
   }
 }
 
 @keyframes glow-blue {
   from {
-    opacity: 0.68;
-    transform: translate(-76%, -74%) rotate(-16deg) scale(0.96);
+    opacity: 0.66;
+    transform: translate(-70%, -72%) rotate(-16deg) scale(0.96);
   }
   to {
-    opacity: 0.95;
-    transform: translate(-76%, -74%) rotate(-9deg) scale(1.06);
+    opacity: 0.94;
+    transform: translate(-70%, -72%) rotate(-9deg) scale(1.06);
   }
 }
 
 @keyframes glow-ember {
   from {
-    opacity: 0.65;
-    transform: translate(-20%, -16%) rotate(18deg) scale(0.97);
+    opacity: 0.62;
+    transform: translate(-28%, -22%) rotate(18deg) scale(0.96);
   }
   to {
-    opacity: 0.95;
-    transform: translate(-20%, -16%) rotate(10deg) scale(1.07);
+    opacity: 0.94;
+    transform: translate(-28%, -22%) rotate(10deg) scale(1.06);
   }
 }
 
@@ -1616,64 +1667,6 @@ main > .section:first-child {
   margin-top: 1.5rem;
 }
 
-.page-hero-profile {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  align-items: center;
-  gap: clamp(1.75rem, 5vw, 4rem);
-}
-
-.page-hero-copy {
-  position: relative;
-  z-index: 3;
-}
-
-.profile-photo {
-  margin: 0;
-}
-
-.page-hero-profile::before {
-  opacity: 0.45;
-}
-
-.page-photo {
-  width: clamp(250px, 27vw, 390px);
-  justify-self: center;
-}
-
-.page-photo .scene-glow-blue {
-  width: 130%;
-  filter: blur(24px);
-  opacity: 0.74;
-}
-
-.page-photo .scene-glow-ember {
-  width: 120%;
-  filter: blur(26px);
-  opacity: 0.72;
-}
-
-.page-photo .scene-orb {
-  width: 74%;
-  filter: blur(14px);
-}
-
-.page-photo .scene-beam {
-  top: 71%;
-  width: 142%;
-}
-
-.page-photo .scene-beam-soft {
-  height: clamp(22px, 3.4vw, 42px);
-  filter: blur(18px);
-}
-
-.page-photo .scene-grain {
-  inset: -18% -14%;
-  background-size: 140px 140px;
-  opacity: 0.4;
-}
-
 .fact-list {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
@@ -1884,15 +1877,6 @@ main > .section:first-child {
     border-top: 0;
   }
 
-  .page-hero-profile {
-    grid-template-columns: 1fr;
-  }
-
-  .page-hero-profile .profile-photo {
-    order: -1;
-    width: min(64vw, 250px);
-  }
-
   .faq-item p {
     padding-right: 0;
   }
@@ -1949,6 +1933,7 @@ main > .section:first-child {
   }
 
   .scene-orb,
+  .scene-orb-wrap::before,
   .scene-glow-blue,
   .scene-glow-ember {
     animation: none;
@@ -1960,8 +1945,8 @@ main > .section:first-child {
   body::after,
   .site-header,
   .site-footer,
-  .portrait-scene,
-  .scene-grain,
+  .hero-stage,
+  .cine-scene,
   .scroll-progress,
   .filters,
   .contact-actions {

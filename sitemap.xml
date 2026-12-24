@@ -5,10 +5,6 @@
     <loc>https://lucasmelgarejo.me/</loc>
     <lastmod>2026-12-24</lastmod>
     <image:image>
-      <image:loc>https://lucasmelgarejo.me/lucas-melgarejo.jpg</image:loc>
-      <image:title>Lucas Melgarejo, estudiante de Negocios y Tecnología en el ITBA</image:title>
-    </image:image>
-    <image:image>
       <image:loc>https://lucasmelgarejo.me/og-image.jpg</image:loc>
       <image:title>Lucas Melgarejo · Negocios y Tecnología · ITBA · Buenos Aires</image:title>
     </image:image>
@@ -16,10 +12,6 @@
   <url>
     <loc>https://lucasmelgarejo.me/sobre-mi/</loc>
     <lastmod>2026-12-24</lastmod>
-    <image:image>
-      <image:loc>https://lucasmelgarejo.me/lucas-melgarejo.jpg</image:loc>
-      <image:title>Retrato de Lucas Melgarejo</image:title>
-    </image:image>
   </url>
   <url>
     <loc>https://lucasmelgarejo.me/proyectos/</loc>

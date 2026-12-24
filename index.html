@@ -44,8 +44,6 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="sitemap" type="application/xml" href="/sitemap.xml">
 
-  <link rel="preload" as="image" href="/lucas-melgarejo-cutout.webp" type="image/webp" fetchpriority="high">
-
   <!-- Tipografía -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -76,15 +74,6 @@
       "givenName": "Lucas",
       "familyName": "Melgarejo",
       "url": "https://lucasmelgarejo.me/",
-      "image": {
-        "@type": "ImageObject",
-        "@id": "https://lucasmelgarejo.me/#photo",
-        "url": "https://lucasmelgarejo.me/lucas-melgarejo.jpg",
-        "contentUrl": "https://lucasmelgarejo.me/lucas-melgarejo.jpg",
-        "width": 800,
-        "height": 800,
-        "caption": "Lucas Melgarejo"
-      },
       "mainEntityOfPage": {
         "@id": "https://lucasmelgarejo.me/#profilepage"
       },
@@ -362,18 +351,17 @@
         </div>
       </div>
 
-      <div class="container hero-stage reveal">
-        <figure class="cine-portrait hero-portrait">
-          <span class="portrait-scene" aria-hidden="true">
+      <div class="container hero-stage reveal" aria-hidden="true">
+        <div class="cine-scene">
+          <span class="scene-glow scene-glow-blue"></span>
+          <span class="scene-glow scene-glow-ember"></span>
+          <span class="scene-beam scene-beam-soft"></span>
+          <span class="scene-beam"></span>
+          <span class="scene-orb-wrap">
             <span class="scene-orb"></span>
-            <span class="scene-glow scene-glow-blue"></span>
-            <span class="scene-glow scene-glow-ember"></span>
-            <span class="scene-beam scene-beam-soft"></span>
-            <span class="scene-beam"></span>
           </span>
-          <img src="/lucas-melgarejo-cutout.webp" alt="Retrato de Lucas Melgarejo" width="800" height="800" fetchpriority="high" decoding="async">
-          <span class="scene-grain" aria-hidden="true"></span>
-        </figure>
+          <span class="scene-grain"></span>
+        </div>
       </div>
       <p class="hero-meta reveal">ITBA · Negocios y Tecnología <span aria-hidden="true">—</span> desde 2024</p>
 
