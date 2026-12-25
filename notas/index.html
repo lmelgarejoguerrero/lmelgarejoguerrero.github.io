@@ -41,6 +41,7 @@
   <link rel="icon" href="/favicon.svg?v=20261224b" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=20261224b">
   <link rel="sitemap" type="application/xml" href="/sitemap.xml">
+  <link rel="alternate" type="application/rss+xml" title="Notas de Lucas Melgarejo (RSS)" href="/notas/feed.xml">
 
   <link rel="preload" href="/assets/fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/GeistMono-Variable.woff2" as="font" type="font/woff2" crossorigin>
@@ -54,8 +55,104 @@
     })();
   </script>
 
-  <link rel="stylesheet" href="/styles.css?v=20261225a">
+  <link rel="stylesheet" href="/styles.css?v=20261225b">
   <script src="/app.js?v=20261224k" defer></script>
+
+  <!-- Datos estructurados schema.org (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://lucasmelgarejo.me/#person",
+        "name": "Lucas Melgarejo",
+        "alternateName": "Lucas Melgarejo Guerrero",
+        "url": "https://lucasmelgarejo.me/",
+        "sameAs": [
+          "https://www.linkedin.com/in/lucas-melgarejo",
+          "https://github.com/lmelgarejoguerrero",
+          "https://x.com/lucassmelga"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://lucasmelgarejo.me/#website",
+        "url": "https://lucasmelgarejo.me/",
+        "name": "Lucas Melgarejo",
+        "inLanguage": "es-AR",
+        "publisher": {
+          "@id": "https://lucasmelgarejo.me/#person"
+        }
+      },
+      {
+        "@type": "CollectionPage",
+        "@id": "https://lucasmelgarejo.me/notas/#collectionpage",
+        "url": "https://lucasmelgarejo.me/notas/",
+        "name": "Notas · Lucas Melgarejo",
+        "description": "Notas cortas de Lucas Melgarejo sobre el BootCamp de Trama ITBA, la trivia F1 del ITBA Future Day y la comunidad de paydece.",
+        "inLanguage": "es-AR",
+        "isPartOf": {
+          "@id": "https://lucasmelgarejo.me/#website"
+        },
+        "about": {
+          "@id": "https://lucasmelgarejo.me/#person"
+        },
+        "dateModified": "2026-12-24T16:00:00-03:00",
+        "breadcrumb": {
+          "@id": "https://lucasmelgarejo.me/notas/#breadcrumb"
+        },
+        "mainEntity": {
+          "@id": "https://lucasmelgarejo.me/notas/#lista"
+        }
+      },
+      {
+        "@type": "ItemList",
+        "@id": "https://lucasmelgarejo.me/notas/#lista",
+        "name": "Notas de Lucas Melgarejo",
+        "numberOfItems": 3,
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "BootCamp Emprendedores de Trama ITBA: qué me dejó validar una idea en tres días",
+            "url": "https://lucasmelgarejo.me/notas/bootcamp-emprendedores-trama-itba/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Trivia F1 en ITBA Future Day: cómo armamos una experiencia web para el stand de Negocios y Tecnología",
+            "url": "https://lucasmelgarejo.me/notas/trivia-f1-itba-future-day/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Lo que aprendí escalando la comunidad de paydece de 0 a más de 3.000 usuarios",
+            "url": "https://lucasmelgarejo.me/notas/comunidad-paydece/"
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://lucasmelgarejo.me/notas/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Inicio",
+            "item": "https://lucasmelgarejo.me/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Notas",
+            "item": "https://lucasmelgarejo.me/notas/"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
 
   <script defer src="https://cloud.umami.is/script.js" data-website-id="79a787c3-bf63-4e9b-b588-16d3091f49e4"></script>
 </head>
@@ -135,8 +232,8 @@
     <div class="container footer-inner">
       <p>© <span id="year">2026</span> Lucas Melgarejo · Buenos Aires, Argentina</p>
       <p class="footer-email">
-        <a href="mailto:lucasmelgarejo1503@gmail.com">lucasmelgarejo1503@gmail.com</a>
-        <button type="button" class="btn btn-ghost copy-email" data-copy-email="lucasmelgarejo1503@gmail.com">Copiar email</button>
+        <a href="mailto:lucasmelgarejo1503@gmail.com" data-umami-event="footer-email">lucasmelgarejo1503@gmail.com</a>
+        <button type="button" class="btn btn-ghost copy-email" data-copy-email="lucasmelgarejo1503@gmail.com" data-umami-event="copy-email">Copiar email</button>
       </p>
       <nav class="footer-nav" aria-label="Páginas del sitio">
         <a href="/">Inicio</a>

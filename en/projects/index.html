@@ -41,6 +41,7 @@
   <link rel="icon" href="/favicon.svg?v=20261224b" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=20261224b">
   <link rel="sitemap" type="application/xml" href="/sitemap.xml">
+  <link rel="alternate" type="application/rss+xml" title="Notes by Lucas Melgarejo (RSS)" href="/en/notes/feed.xml">
 
   <link rel="preload" href="/assets/fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/GeistMono-Variable.woff2" as="font" type="font/woff2" crossorigin>
@@ -54,8 +55,116 @@
     })();
   </script>
 
-  <link rel="stylesheet" href="/styles.css?v=20261225a">
+  <link rel="stylesheet" href="/styles.css?v=20261225b">
   <script src="/app.js?v=20261224k" defer></script>
+
+  <!-- Structured data schema.org (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://lucasmelgarejo.me/#person",
+        "name": "Lucas Melgarejo",
+        "alternateName": "Lucas Melgarejo Guerrero",
+        "url": "https://lucasmelgarejo.me/",
+        "sameAs": [
+          "https://www.linkedin.com/in/lucas-melgarejo",
+          "https://github.com/lmelgarejoguerrero",
+          "https://x.com/lucassmelga"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://lucasmelgarejo.me/#website",
+        "url": "https://lucasmelgarejo.me/",
+        "name": "Lucas Melgarejo",
+        "inLanguage": "en",
+        "publisher": {
+          "@id": "https://lucasmelgarejo.me/#person"
+        }
+      },
+      {
+        "@type": "CollectionPage",
+        "@id": "https://lucasmelgarejo.me/en/projects/#collectionpage",
+        "url": "https://lucasmelgarejo.me/en/projects/",
+        "name": "Projects by Lucas Melgarejo",
+        "description": "Projects by Lucas Melgarejo: Lingo (2nd place at Tech Trek Picanthon 2026), the ITBA Future Day F1 trivia, Atiend, My degree · Plan L20, and StepEnergy.",
+        "inLanguage": "en",
+        "isPartOf": {
+          "@id": "https://lucasmelgarejo.me/#website"
+        },
+        "about": {
+          "@id": "https://lucasmelgarejo.me/#person"
+        },
+        "dateModified": "2026-12-24T16:00:00-03:00",
+        "breadcrumb": {
+          "@id": "https://lucasmelgarejo.me/en/projects/#breadcrumb"
+        },
+        "mainEntity": {
+          "@id": "https://lucasmelgarejo.me/en/projects/#lista"
+        }
+      },
+      {
+        "@type": "ItemList",
+        "@id": "https://lucasmelgarejo.me/en/projects/#lista",
+        "name": "Projects by Lucas Melgarejo",
+        "numberOfItems": 5,
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Lingo",
+            "url": "https://lucasmelgarejo.me/en/projects/lingo/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "F1 Trivia · ITBA Future Day",
+            "url": "https://lucasmelgarejo.me/en/projects/trivia-f1-itba-future-day/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Atiend",
+            "url": "https://lucasmelgarejo.me/en/projects/atiend/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "My degree · Plan L20",
+            "url": "https://lucasmelgarejo.me/en/projects/mi-carrera-plan-l20/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "StepEnergy",
+            "url": "https://lucasmelgarejo.me/en/projects/stepenergy/"
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://lucasmelgarejo.me/en/projects/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://lucasmelgarejo.me/en/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Projects",
+            "item": "https://lucasmelgarejo.me/en/projects/"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
 
   <script defer src="https://cloud.umami.is/script.js" data-website-id="79a787c3-bf63-4e9b-b588-16d3091f49e4"></script>
 </head>
@@ -104,11 +213,11 @@
       </section>
       <section class="section container" aria-label="Project list">
         <ul class="project-grid">
-          <li class="project-card project-card-featured reveal"><article><p class="project-kicker"><span class="kicker-dot" aria-hidden="true"></span>Picanthon 2026 · 2nd place</p><h2 class="card-title"><a href="/en/projects/lingo/">Lingo</a></h2><p class="project-desc">AI school support that teaches instead of solving, with the Lumi tutor and a daily WhatsApp report to parents. Team El Huerto at Tech Trek Picanthon 2026.</p><p class="project-links"><a href="/en/projects/lingo/">View project <span aria-hidden="true">→</span></a></p><ul class="tags"><li>Edtech</li><li>Applied AI</li><li>Product</li></ul></article></li>
-          <li class="project-card reveal"><article><p class="project-kicker">ITBA Future Day · Team</p><h2 class="card-title"><a href="/en/projects/trivia-f1-itba-future-day/">F1 Trivia · ITBA Future Day</a></h2><p class="project-desc">Responsive Formula 1 web trivia built and deployed with a team for ITBA Future Day, with participant registration, VR simulator ranking, and Google Sheets data.</p><p class="project-links"><a href="/en/projects/trivia-f1-itba-future-day/">View project <span aria-hidden="true">→</span></a></p><ul class="tags"><li>JavaScript</li><li>Google Apps Script</li><li>Google Sheets</li><li>Vercel</li></ul></article></li>
-          <li class="project-card reveal"><article><p class="project-kicker">Own project · Past</p><h2 class="card-title"><a href="/en/projects/atiend/">Atiend</a></h2><p class="project-desc">Past AI and business-development project to automate inquiries, orders, and commercial follow-up, which I ran with a friend.</p><p class="project-links"><a href="/en/projects/atiend/">View project <span aria-hidden="true">→</span></a></p><ul class="tags"><li>AI</li><li>Supabase</li><li>Vercel</li><li>GitHub</li><li>Meta ecosystem</li></ul></article></li>
-          <li class="project-card reveal"><article><p class="project-kicker">Personal project · Open source</p><h2 class="card-title"><a href="/en/projects/mi-carrera-plan-l20/">My degree · Plan L20</a></h2><p class="project-desc">Personal board to organize the ITBA degree: courses, prerequisites, minors, and schedules.</p><p class="project-links"><a href="/en/projects/mi-carrera-plan-l20/">View project <span aria-hidden="true">→</span></a></p><ul class="tags"><li>Next.js 16</li><li>React 19</li><li>TypeScript</li><li>Tailwind CSS 4</li></ul></article></li>
-          <li class="project-card reveal"><article><p class="project-kicker">Entrepreneurship BootCamp · Trama ITBA · May 2026</p><h2 class="card-title"><a href="/en/projects/stepenergy/">StepEnergy</a></h2><p class="project-desc">Bootcamp project: piezoelectric boots to generate auxiliary energy in mining contexts.</p><p class="project-links"><a href="/en/projects/stepenergy/">View project <span aria-hidden="true">→</span></a></p><ul class="tags"><li>Entrepreneurship</li><li>Validation</li><li>Pitch</li></ul></article></li>
+          <li class="project-card project-card-featured reveal"><article><p class="project-kicker"><span class="kicker-dot" aria-hidden="true"></span>Picanthon 2026 · 2nd place</p><h2 class="card-title"><a href="/en/projects/lingo/" data-umami-event="project-view" data-umami-event-project="lingo">Lingo</a></h2><p class="project-desc">AI school support that teaches instead of solving, with the Lumi tutor and a daily WhatsApp report to parents. Team El Huerto at Tech Trek Picanthon 2026.</p><p class="project-links"><a href="/en/projects/lingo/" data-umami-event="project-view" data-umami-event-project="lingo">View project <span aria-hidden="true">→</span></a></p><ul class="tags"><li>Edtech</li><li>Applied AI</li><li>Product</li></ul></article></li>
+          <li class="project-card reveal"><article><p class="project-kicker">ITBA Future Day · Team</p><h2 class="card-title"><a href="/en/projects/trivia-f1-itba-future-day/" data-umami-event="project-view" data-umami-event-project="trivia-f1">F1 Trivia · ITBA Future Day</a></h2><p class="project-desc">Responsive Formula 1 web trivia built and deployed with a team for ITBA Future Day, with participant registration, VR simulator ranking, and Google Sheets data.</p><p class="project-links"><a href="/en/projects/trivia-f1-itba-future-day/" data-umami-event="project-view" data-umami-event-project="trivia-f1">View project <span aria-hidden="true">→</span></a></p><ul class="tags"><li>JavaScript</li><li>Google Apps Script</li><li>Google Sheets</li><li>Vercel</li></ul></article></li>
+          <li class="project-card reveal"><article><p class="project-kicker">Own project · Past</p><h2 class="card-title"><a href="/en/projects/atiend/" data-umami-event="project-view" data-umami-event-project="atiend">Atiend</a></h2><p class="project-desc">Past AI and business-development project to automate inquiries, orders, and commercial follow-up, which I ran with a friend.</p><p class="project-links"><a href="/en/projects/atiend/" data-umami-event="project-view" data-umami-event-project="atiend">View project <span aria-hidden="true">→</span></a></p><ul class="tags"><li>AI</li><li>Supabase</li><li>Vercel</li><li>GitHub</li><li>Meta ecosystem</li></ul></article></li>
+          <li class="project-card reveal"><article><p class="project-kicker">Personal project · Open source</p><h2 class="card-title"><a href="/en/projects/mi-carrera-plan-l20/" data-umami-event="project-view" data-umami-event-project="plan-l20">My degree · Plan L20</a></h2><p class="project-desc">Personal board to organize the ITBA degree: courses, prerequisites, minors, and schedules.</p><p class="project-links"><a href="/en/projects/mi-carrera-plan-l20/" data-umami-event="project-view" data-umami-event-project="plan-l20">View project <span aria-hidden="true">→</span></a></p><ul class="tags"><li>Next.js 16</li><li>React 19</li><li>TypeScript</li><li>Tailwind CSS 4</li></ul></article></li>
+          <li class="project-card reveal"><article><p class="project-kicker">Entrepreneurship BootCamp · Trama ITBA · May 2026</p><h2 class="card-title"><a href="/en/projects/stepenergy/" data-umami-event="project-view" data-umami-event-project="stepenergy">StepEnergy</a></h2><p class="project-desc">Bootcamp project: piezoelectric boots to generate auxiliary energy in mining contexts.</p><p class="project-links"><a href="/en/projects/stepenergy/" data-umami-event="project-view" data-umami-event-project="stepenergy">View project <span aria-hidden="true">→</span></a></p><ul class="tags"><li>Entrepreneurship</li><li>Validation</li><li>Pitch</li></ul></article></li>
         </ul>
       </section>
 
@@ -118,8 +227,8 @@
     <div class="container footer-inner">
       <p>© <span id="year">2026</span> Lucas Melgarejo · Buenos Aires, Argentina</p>
       <p class="footer-email">
-        <a href="mailto:lucasmelgarejo1503@gmail.com">lucasmelgarejo1503@gmail.com</a>
-        <button type="button" class="btn btn-ghost copy-email" data-copy-email="lucasmelgarejo1503@gmail.com">Copy email</button>
+        <a href="mailto:lucasmelgarejo1503@gmail.com" data-umami-event="footer-email">lucasmelgarejo1503@gmail.com</a>
+        <button type="button" class="btn btn-ghost copy-email" data-copy-email="lucasmelgarejo1503@gmail.com" data-umami-event="copy-email">Copy email</button>
       </p>
       <nav class="footer-nav" aria-label="Site pages">
         <a href="/en/">Home</a>

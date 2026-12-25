@@ -41,6 +41,7 @@
   <link rel="icon" href="/favicon.svg?v=20261224b" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=20261224b">
   <link rel="sitemap" type="application/xml" href="/sitemap.xml">
+  <link rel="alternate" type="application/rss+xml" title="Notas de Lucas Melgarejo (RSS)" href="/notas/feed.xml">
 
   <link rel="preload" href="/assets/fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/GeistMono-Variable.woff2" as="font" type="font/woff2" crossorigin>
@@ -54,8 +55,78 @@
     })();
   </script>
 
-  <link rel="stylesheet" href="/styles.css?v=20261225a">
+  <link rel="stylesheet" href="/styles.css?v=20261225b">
   <script src="/app.js?v=20261224k" defer></script>
+
+  <!-- Datos estructurados schema.org (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://lucasmelgarejo.me/#person",
+        "name": "Lucas Melgarejo",
+        "alternateName": "Lucas Melgarejo Guerrero",
+        "url": "https://lucasmelgarejo.me/",
+        "sameAs": [
+          "https://www.linkedin.com/in/lucas-melgarejo",
+          "https://github.com/lmelgarejoguerrero",
+          "https://x.com/lucassmelga"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://lucasmelgarejo.me/#website",
+        "url": "https://lucasmelgarejo.me/",
+        "name": "Lucas Melgarejo",
+        "inLanguage": "es-AR",
+        "publisher": {
+          "@id": "https://lucasmelgarejo.me/#person"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://lucasmelgarejo.me/cv/#webpage",
+        "url": "https://lucasmelgarejo.me/cv/",
+        "name": "CV de Lucas Melgarejo · ITBA, Newsan y paydece",
+        "description": "CV de Lucas Melgarejo: estudiante de Negocios y Tecnología en el ITBA, pasante de Back Office en Grupo Newsan y ex Community Manager en paydece.",
+        "inLanguage": "es-AR",
+        "isPartOf": {
+          "@id": "https://lucasmelgarejo.me/#website"
+        },
+        "about": {
+          "@id": "https://lucasmelgarejo.me/#person"
+        },
+        "mainEntity": {
+          "@id": "https://lucasmelgarejo.me/#person"
+        },
+        "dateModified": "2026-12-24T16:00:00-03:00",
+        "breadcrumb": {
+          "@id": "https://lucasmelgarejo.me/cv/#breadcrumb"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://lucasmelgarejo.me/cv/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Inicio",
+            "item": "https://lucasmelgarejo.me/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "CV",
+            "item": "https://lucasmelgarejo.me/cv/"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
 
   <script defer src="https://cloud.umami.is/script.js" data-website-id="79a787c3-bf63-4e9b-b588-16d3091f49e4"></script>
 </head>
@@ -108,8 +179,8 @@
           Combino análisis de negocio, datos, IA aplicada y ejecución de producto.
         </p>
         <div class="cv-downloads reveal">
-          <a class="btn btn-primary" href="/cv/Lucas-Melgarejo-CV-ES.pdf" download>Descargar CV en español (PDF)</a>
-          <a class="btn btn-ghost" href="/cv/Lucas-Melgarejo-CV-EN.pdf" download>Download CV in English (PDF)</a>
+          <a class="btn btn-primary" href="/cv/Lucas-Melgarejo-CV-ES.pdf" download data-umami-event="cv-download-es">Descargar CV en español (PDF)</a>
+          <a class="btn btn-ghost" href="/cv/Lucas-Melgarejo-CV-EN.pdf" download data-umami-event="cv-download-en">Download CV in English (PDF)</a>
         </div>
       </section>
 
@@ -224,14 +295,14 @@
         <div class="contact reveal">
           <ul class="contact-links">
             <li class="contact-email">
-              <a href="mailto:lucasmelgarejo1503@gmail.com">
+              <a href="mailto:lucasmelgarejo1503@gmail.com" data-umami-event="contact-email">
                 <span class="contact-label">Email</span>
                 <span class="contact-value">lucasmelgarejo1503@gmail.com</span>
               </a>
-              <button type="button" class="btn btn-ghost copy-email" data-copy-email="lucasmelgarejo1503@gmail.com">Copiar email</button>
+              <button type="button" class="btn btn-ghost copy-email" data-copy-email="lucasmelgarejo1503@gmail.com" data-umami-event="copy-email">Copiar email</button>
             </li>
             <li>
-              <a href="https://www.linkedin.com/in/lucas-melgarejo" rel="me noopener" target="_blank">
+              <a href="https://www.linkedin.com/in/lucas-melgarejo" rel="me noopener" target="_blank" data-umami-event="contact-linkedin">
                 <span class="contact-label">LinkedIn</span>
                 <span class="contact-value">linkedin.com/in/lucas-melgarejo</span>
               </a>
@@ -246,8 +317,8 @@
     <div class="container footer-inner">
       <p>© <span id="year">2026</span> Lucas Melgarejo · Buenos Aires, Argentina</p>
       <p class="footer-email">
-        <a href="mailto:lucasmelgarejo1503@gmail.com">lucasmelgarejo1503@gmail.com</a>
-        <button type="button" class="btn btn-ghost copy-email" data-copy-email="lucasmelgarejo1503@gmail.com">Copiar email</button>
+        <a href="mailto:lucasmelgarejo1503@gmail.com" data-umami-event="footer-email">lucasmelgarejo1503@gmail.com</a>
+        <button type="button" class="btn btn-ghost copy-email" data-copy-email="lucasmelgarejo1503@gmail.com" data-umami-event="copy-email">Copiar email</button>
       </p>
       <nav class="footer-nav" aria-label="Páginas del sitio">
         <a href="/">Inicio</a>

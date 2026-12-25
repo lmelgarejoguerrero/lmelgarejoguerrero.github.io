@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Notes · Lucas Melgarejo</title>
+    <link>https://lucasmelgarejo.me/en/notes/</link>
+    <description>Short notes by Lucas Melgarejo on programs, projects, and lessons across business and technology.</description>
+    <language>en</language>
+    <lastBuildDate>Tue, 01 Dec 2026 00:00:00 -0300</lastBuildDate>
+    <atom:link href="https://lucasmelgarejo.me/en/notes/feed.xml" rel="self" type="application/rss+xml"/>
+    <copyright>© 2026 Lucas Melgarejo</copyright>
+    <item>
+      <title>What I learned growing paydece's community from 0 to more than 3,000 members</title>
+      <link>https://lucasmelgarejo.me/en/notes/paydece-community/</link>
+      <guid isPermaLink="true">https://lucasmelgarejo.me/en/notes/paydece-community/</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 -0300</pubDate>
+      <dc:creator>Lucas Melgarejo</dc:creator>
+      <description>From May 2022 to June 2023 I was Community Manager at paydece. I built and grew the international community from 0 to more than 3,000 members.</description>
+      <content:encoded><![CDATA[<p>From May 2022 to June 2023 I worked as Community Manager at paydece, a fintech/DeFi platform. The job was not “being on social.” I built and grew the international community from 0 to more than 3,000 members across LinkedIn, X (Twitter), Instagram, Discord, and Telegram.</p><p>One part was acquisition: creator campaigns, plus live interviews and talks on X with people from the crypto ecosystem, which I organized and often hosted. The other part was operations: onboarding to a self-custody platform, and P2P incidents and disputes. If the user does not understand the next step, the community grows and the experience breaks.</p><p>To avoid deciding blind, I analyzed growth and engagement KPIs in Google Looker Studio. The dashboard did not replace conversations with users, but it did show which channel or piece of content deserved another week of work.</p><p>What stayed with me is that community, support, and data are the same system. Split them and you get tidy numbers and stuck users.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>F1 trivia at ITBA Future Day: how we built a web experience for the Business and Technology stand</title>
+      <link>https://lucasmelgarejo.me/en/notes/f1-trivia-future-day/</link>
+      <guid isPermaLink="true">https://lucasmelgarejo.me/en/notes/f1-trivia-future-day/</guid>
+      <pubDate>Mon, 01 Jun 2026 00:00:00 -0300</pubDate>
+      <dc:creator>Lucas Melgarejo</dc:creator>
+      <description>In June 2026 our team built an F1 web trivia for ITBA Future Day, coordinated with the Business and Technology degree leadership.</description>
+      <content:encoded><![CDATA[<p>In June 2026, for ITBA Future Day, our team built a lead-capture and participation experience for the Business and Technology degree stand. The work was coordinated with the degree leadership. The event ran as ITBA Future Day x F1 Sprint.</p><p>The core piece was a Formula 1 trivia. The flow had to serve the stand, not just entertain: participant registration, questions, a ranking for a VR simulator, and data capture in Google Sheets through Apps Script. We deployed it on Vercel. The demo is still at <a href="https://f1-trivia-itba.vercel.app/">f1-trivia-itba.vercel.app</a> and the code is on <a href="https://github.com/lmelgarejoguerrero/F1-trivia">GitHub</a>.</p><p>At the stand I also explained the degree to high-school students. That part mattered: the trivia opened the conversation, and then someone had to explain what Business and Technology actually covers without turning it into a brochure.</p><p>The rule I kept from the project is simple: if the data is not recorded and the next step is unclear, the experience ends when the screen goes dark.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Trama ITBA Entrepreneurship BootCamp: what three days of validating an idea actually taught me</title>
+      <link>https://lucasmelgarejo.me/en/notes/trama-bootcamp/</link>
+      <guid isPermaLink="true">https://lucasmelgarejo.me/en/notes/trama-bootcamp/</guid>
+      <pubDate>Fri, 01 May 2026 00:00:00 -0300</pubDate>
+      <dc:creator>Lucas Melgarejo</dc:creator>
+      <description>In May 2026 I was selected from 500 applicants for Trama ITBA's Entrepreneurship BootCamp: three days of validation, a new team, and a pitch to judges.</description>
+      <content:encoded><![CDATA[<p>In May 2026 I was selected from 500 applicants to join a cohort of 150 in Trama ITBA's Entrepreneurship BootCamp. The format was short on purpose: three days of talks, validation, and development of a business idea with a new team, then a presentation to judges.</p><p>The project we worked on was StepEnergy: piezoelectric boots meant to generate auxiliary energy in mining contexts. We did not take a product to market. What we did do was treat the problem, the viability, and the pitch as one piece of work.</p><p>The useful part was the constraint. Three days is not enough time to fall in love with a solution. You have to say which problem you are solving, for whom, and what minimum evidence is enough to continue or stop. The team was new, so coordination mattered as much as the idea: clear roles, a story that could be told in a few minutes, and a presentation the judges could actually discuss.</p><p>That is the filter I still use on a business project: problem and evidence first, tools after.</p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

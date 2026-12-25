@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Notas · Lucas Melgarejo</title>
+    <link>https://lucasmelgarejo.me/notas/</link>
+    <description>Notas cortas de Lucas Melgarejo sobre programas, proyectos y aprendizajes en negocio y tecnología.</description>
+    <language>es-AR</language>
+    <lastBuildDate>Tue, 01 Dec 2026 00:00:00 -0300</lastBuildDate>
+    <atom:link href="https://lucasmelgarejo.me/notas/feed.xml" rel="self" type="application/rss+xml"/>
+    <copyright>© 2026 Lucas Melgarejo</copyright>
+    <item>
+      <title>Lo que aprendí escalando la comunidad de paydece de 0 a más de 3.000 usuarios</title>
+      <link>https://lucasmelgarejo.me/notas/comunidad-paydece/</link>
+      <guid isPermaLink="true">https://lucasmelgarejo.me/notas/comunidad-paydece/</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 -0300</pubDate>
+      <dc:creator>Lucas Melgarejo</dc:creator>
+      <description>Entre mayo de 2022 y junio de 2023 fui Community Manager en paydece. Creé y escalé la comunidad internacional de 0 a más de 3.000 miembros.</description>
+      <content:encoded><![CDATA[<p>Entre mayo de 2022 y junio de 2023 trabajé como Community Manager en paydece, una plataforma fintech/DeFi. El trabajo no fue “estar en redes”. Creé y escalé la comunidad internacional de 0 a más de 3.000 miembros en LinkedIn, X (Twitter), Instagram, Discord y Telegram.</p><p>Una parte fue adquisición: campañas con creadores de contenido, y entrevistas y charlas en vivo por X con referentes del ecosistema cripto, que organicé y en varias ocasiones conduje. Otra parte fue operación: onboarding a una plataforma autocustodia, e incidencias y disputas P2P. Si el usuario no entiende el siguiente paso, la comunidad crece y la experiencia se rompe.</p><p>Para no decidir a ciegas, analicé KPIs de crecimiento y engagement en Google Looker Studio. El tablero no reemplazaba la conversación con usuarios, pero sí mostraba qué canal o qué pieza de contenido merecía otra semana de trabajo.</p><p>Lo que me quedó es que comunidad, soporte y dato son el mismo sistema. Separarlos produce números lindos y usuarios trabados.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Trivia F1 en ITBA Future Day: cómo armamos una experiencia web para el stand de Negocios y Tecnología</title>
+      <link>https://lucasmelgarejo.me/notas/trivia-f1-itba-future-day/</link>
+      <guid isPermaLink="true">https://lucasmelgarejo.me/notas/trivia-f1-itba-future-day/</guid>
+      <pubDate>Mon, 01 Jun 2026 00:00:00 -0300</pubDate>
+      <dc:creator>Lucas Melgarejo</dc:creator>
+      <description>En junio de 2026 armamos con un equipo una trivia web de Fórmula 1 para el ITBA Future Day, coordinada con la dirección de Negocios y Tecnología.</description>
+      <content:encoded><![CDATA[<p>En junio de 2026, para el ITBA Future Day, armamos con un equipo una experiencia web de captación y participación para el stand de la Licenciatura en Negocios y Tecnología. El trabajo se coordinó con la dirección de la carrera. El evento se presentó como ITBA Future Day x F1 Sprint.</p><p>La pieza central fue una trivia de Fórmula 1. El flujo tenía que servir al stand, no solo entretener: registro de participantes, preguntas, clasificación para un simulador VR y captura de datos en Google Sheets mediante Apps Script. El despliegue fue en Vercel. La demo sigue en <a href="https://f1-trivia-itba.vercel.app/">f1-trivia-itba.vercel.app</a> y el código en <a href="https://github.com/lmelgarejoguerrero/F1-trivia">GitHub</a>.</p><p>En el stand también conté la carrera a estudiantes de secundaria. Esa parte importa: la trivia abría la conversación, y después había que explicar qué se estudia en Negocios y Tecnología sin convertirlo en un folleto.</p><p>Lo que me dejó el proyecto es una regla simple para una activación: si el dato no queda registrado y el siguiente paso no está claro, la experiencia se termina cuando se apaga la pantalla.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>BootCamp Emprendedores de Trama ITBA: qué me dejó validar una idea en tres días</title>
+      <link>https://lucasmelgarejo.me/notas/bootcamp-emprendedores-trama-itba/</link>
+      <guid isPermaLink="true">https://lucasmelgarejo.me/notas/bootcamp-emprendedores-trama-itba/</guid>
+      <pubDate>Fri, 01 May 2026 00:00:00 -0300</pubDate>
+      <dc:creator>Lucas Melgarejo</dc:creator>
+      <description>En mayo de 2026 fui seleccionado entre 500 postulantes para el BootCamp Emprendedores de Trama ITBA. Tres días de validación, un equipo nuevo y una presentación ante jurados.</description>
+      <content:encoded><![CDATA[<p>En mayo de 2026 me seleccionaron entre 500 postulantes para integrar una cohorte de 150 participantes del BootCamp Emprendedores de Trama ITBA. El formato fue corto a propósito: tres días de charlas, validación y desarrollo de una idea de negocio con un equipo nuevo, y una presentación ante jurados.</p><p>El proyecto con el que trabajamos fue StepEnergy: botas piezoeléctricas para generar energía auxiliar en contextos mineros. No llegamos a un producto en mercado. Lo que sí hicimos fue tratar el problema, la viabilidad y el pitch como un mismo trabajo, no como tres entregables sueltos.</p><p>Lo que me llevé es concreto. En tres días no hay tiempo para enamorarse de la solución. Hay que decir qué problema se está resolviendo, para quién, y qué evidencia mínima alcanza para seguir o para cortar. El equipo era nuevo, así que la coordinación importó tanto como la idea: roles claros, una historia que se pudiera contar en pocos minutos y una presentación que el jurado pudiera discutir.</p><p>Eso es lo que después uso cuando miro un proyecto de negocio: primero el problema y la evidencia, después la herramienta.</p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

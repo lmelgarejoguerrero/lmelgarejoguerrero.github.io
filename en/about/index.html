@@ -41,6 +41,7 @@
   <link rel="icon" href="/favicon.svg?v=20261224b" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=20261224b">
   <link rel="sitemap" type="application/xml" href="/sitemap.xml">
+  <link rel="alternate" type="application/rss+xml" title="Notes by Lucas Melgarejo (RSS)" href="/en/notes/feed.xml">
 
   <link rel="preload" href="/assets/fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/GeistMono-Variable.woff2" as="font" type="font/woff2" crossorigin>
@@ -54,8 +55,78 @@
     })();
   </script>
 
-  <link rel="stylesheet" href="/styles.css?v=20261225a">
+  <link rel="stylesheet" href="/styles.css?v=20261225b">
   <script src="/app.js?v=20261224k" defer></script>
+
+  <!-- Structured data schema.org (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://lucasmelgarejo.me/#person",
+        "name": "Lucas Melgarejo",
+        "alternateName": "Lucas Melgarejo Guerrero",
+        "url": "https://lucasmelgarejo.me/",
+        "sameAs": [
+          "https://www.linkedin.com/in/lucas-melgarejo",
+          "https://github.com/lmelgarejoguerrero",
+          "https://x.com/lucassmelga"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://lucasmelgarejo.me/#website",
+        "url": "https://lucasmelgarejo.me/",
+        "name": "Lucas Melgarejo",
+        "inLanguage": "en",
+        "publisher": {
+          "@id": "https://lucasmelgarejo.me/#person"
+        }
+      },
+      {
+        "@type": "AboutPage",
+        "@id": "https://lucasmelgarejo.me/en/about/#aboutpage",
+        "url": "https://lucasmelgarejo.me/en/about/",
+        "name": "About Lucas Melgarejo",
+        "description": "Biography of Lucas Melgarejo: Business and Technology student at ITBA, Back Office intern at Newsan, and former Community Manager at paydece.",
+        "inLanguage": "en",
+        "isPartOf": {
+          "@id": "https://lucasmelgarejo.me/#website"
+        },
+        "about": {
+          "@id": "https://lucasmelgarejo.me/#person"
+        },
+        "mainEntity": {
+          "@id": "https://lucasmelgarejo.me/#person"
+        },
+        "dateModified": "2026-12-24T16:00:00-03:00",
+        "breadcrumb": {
+          "@id": "https://lucasmelgarejo.me/en/about/#breadcrumb"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://lucasmelgarejo.me/en/about/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://lucasmelgarejo.me/en/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "About",
+            "item": "https://lucasmelgarejo.me/en/about/"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
 
   <script defer src="https://cloud.umami.is/script.js" data-website-id="79a787c3-bf63-4e9b-b588-16d3091f49e4"></script>
 </head>
@@ -114,9 +185,9 @@
         <div class="section-head reveal"><h2 id="hitos-title">Milestones</h2></div>
         <div class="section-content">
           <ol class="timeline">
-            <li class="timeline-item reveal"><p class="timeline-date">December 2026</p><div class="timeline-body"><h3>2nd place · <a href="/en/projects/lingo/">Tech Trek Picanthon 2026</a></h3><p class="timeline-org">Lingo · Team El Huerto</p><p>With team El Huerto I presented Lingo, an AI school-support product that teaches instead of solving, and we placed 2nd.</p></div></li>
+            <li class="timeline-item reveal"><p class="timeline-date">December 2026</p><div class="timeline-body"><h3>2nd place · <a href="/en/projects/lingo/" data-umami-event="project-view" data-umami-event-project="lingo">Tech Trek Picanthon 2026</a></h3><p class="timeline-org">Lingo · Team El Huerto</p><p>With team El Huerto I presented Lingo, an AI school-support product that teaches instead of solving, and we placed 2nd.</p></div></li>
             <li class="timeline-item reveal"><p class="timeline-date">May 2026</p><div class="timeline-body"><h3>Entrepreneurship BootCamp · Trama ITBA</h3><p class="timeline-org">Selected from 500 applicants · cohort of 150</p><p>Three days of talks, development, and validation of a business idea with a new team, plus a presentation to judges. Project: StepEnergy.</p></div></li>
-            <li class="timeline-item reveal"><p class="timeline-date">ITBA Future Day</p><div class="timeline-body"><h3><a href="/en/projects/trivia-f1-itba-future-day/">F1 Trivia · ITBA Future Day</a></h3><p class="timeline-org">Team project · ITBA Future Day x F1 Sprint</p><p>With a team I built and deployed a responsive Formula 1 web trivia for ITBA Future Day, coordinated with the degree leadership.</p></div></li>
+            <li class="timeline-item reveal"><p class="timeline-date">ITBA Future Day</p><div class="timeline-body"><h3><a href="/en/projects/trivia-f1-itba-future-day/" data-umami-event="project-view" data-umami-event-project="trivia-f1">F1 Trivia · ITBA Future Day</a></h3><p class="timeline-org">Team project · ITBA Future Day x F1 Sprint</p><p>With a team I built and deployed a responsive Formula 1 web trivia for ITBA Future Day, coordinated with the degree leadership.</p></div></li>
             <li class="timeline-item reveal"><p class="timeline-date">May 2022 – June 2023</p><div class="timeline-body"><h3>Community Manager · paydece</h3><p class="timeline-org">Fintech / DeFi platform · paydece.io</p></div></li>
           </ol>
           <p class="more-link reveal"><a href="/en/#trayectoria">See the full experience <span aria-hidden="true">→</span></a> · <a href="/en/projects/">See all projects <span aria-hidden="true">→</span></a></p>
@@ -129,8 +200,8 @@
     <div class="container footer-inner">
       <p>© <span id="year">2026</span> Lucas Melgarejo · Buenos Aires, Argentina</p>
       <p class="footer-email">
-        <a href="mailto:lucasmelgarejo1503@gmail.com">lucasmelgarejo1503@gmail.com</a>
-        <button type="button" class="btn btn-ghost copy-email" data-copy-email="lucasmelgarejo1503@gmail.com">Copy email</button>
+        <a href="mailto:lucasmelgarejo1503@gmail.com" data-umami-event="footer-email">lucasmelgarejo1503@gmail.com</a>
+        <button type="button" class="btn btn-ghost copy-email" data-copy-email="lucasmelgarejo1503@gmail.com" data-umami-event="copy-email">Copy email</button>
       </p>
       <nav class="footer-nav" aria-label="Site pages">
         <a href="/en/">Home</a>

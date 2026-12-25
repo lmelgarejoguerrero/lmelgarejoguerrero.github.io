@@ -45,6 +45,7 @@
   <link rel="icon" href="/favicon.svg?v=20261224b" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=20261224b">
   <link rel="sitemap" type="application/xml" href="/sitemap.xml">
+  <link rel="alternate" type="application/rss+xml" title="Notas de Lucas Melgarejo (RSS)" href="/notas/feed.xml">
 
   <link rel="preload" href="/assets/fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/GeistMono-Variable.woff2" as="font" type="font/woff2" crossorigin>
@@ -59,9 +60,9 @@
     })();
   </script>
 
-  <link rel="stylesheet" href="/styles.css?v=20261225a">
+  <link rel="stylesheet" href="/styles.css?v=20261225b">
   <script src="/app.js?v=20261224k" defer></script>
-  <script src="/hero-particles.js?v=20261225a" defer></script>
+  <script src="/hero-particles.js?v=20261225b" defer></script>
 
   <!-- Datos estructurados schema.org (JSON-LD) -->
   <script type="application/ld+json">
@@ -378,9 +379,9 @@
               para convertir problemas de negocio en producto.
             </p>
             <div class="hero-actions">
-              <a class="btn btn-primary" href="#proyectos">Ver proyectos</a>
-              <a class="btn btn-ghost" href="/cv/">Ver CV</a>
-              <a class="btn btn-ghost" href="mailto:lucasmelgarejo1503@gmail.com">Hablemos</a>
+              <a class="btn btn-primary" href="#proyectos" data-umami-event="hero-projects">Ver proyectos</a>
+              <a class="btn btn-ghost" href="/cv/" data-umami-event="hero-cv">Ver CV</a>
+              <a class="btn btn-ghost" href="mailto:lucasmelgarejo1503@gmail.com" data-umami-event="hero-email">Hablemos</a>
             </div>
           </div>
 
@@ -545,12 +546,12 @@
           <li class="project-card project-card-featured reveal" data-category="producto">
             <article aria-labelledby="p-lingo">
               <p class="project-kicker"><span class="kicker-dot" aria-hidden="true"></span>Picanthon 2026 · 2.° puesto</p>
-              <h3 id="p-lingo"><a href="/proyectos/lingo/">Lingo</a></h3>
+              <h3 id="p-lingo"><a href="/proyectos/lingo/" data-umami-event="project-view" data-umami-event-project="lingo">Lingo</a></h3>
               <p class="project-desc">
                 Apoyo escolar con IA que enseña en vez de resolver, con el tutor Lumi y un reporte diario por WhatsApp
                 a madres y padres. Proyecto del equipo El Huerto en la Tech Trek Picanthon 2026.
               </p>
-              <p class="project-links"><a href="/proyectos/lingo/">Ver el proyecto <span aria-hidden="true">→</span><span class="visually-hidden">: Lingo</span></a></p>
+              <p class="project-links"><a href="/proyectos/lingo/" data-umami-event="project-view" data-umami-event-project="lingo">Ver el proyecto <span aria-hidden="true">→</span><span class="visually-hidden">: Lingo</span></a></p>
               <ul class="tags" aria-label="Temas">
                 <li>Edtech</li>
                 <li>IA aplicada</li>
@@ -562,14 +563,14 @@
           <li class="project-card reveal" data-category="web">
             <article aria-labelledby="p-f1">
               <p class="project-kicker">ITBA Future Day · Equipo</p>
-              <h3 id="p-f1"><a href="/proyectos/trivia-f1-itba-future-day/">Trivia F1 · ITBA Future Day</a></h3>
+              <h3 id="p-f1"><a href="/proyectos/trivia-f1-itba-future-day/" data-umami-event="project-view" data-umami-event-project="trivia-f1">Trivia F1 · ITBA Future Day</a></h3>
               <p class="project-desc">
                 Con un equipo construí y desplegué una trivia web responsive de Fórmula 1 para el ITBA Future Day
                 (ITBA Future Day x F1 Sprint), en coordinación con la dirección de la carrera. Implementé lógica
                 aleatoria, registro de participantes, clasificación para el simulador VR y captura de datos en
                 Google Sheets mediante Apps Script, con despliegue en Vercel.
               </p>
-              <p class="project-links"><a href="/proyectos/trivia-f1-itba-future-day/">Ver el proyecto <span aria-hidden="true">→</span><span class="visually-hidden">: Trivia F1 · ITBA Future Day</span></a> · <a href="https://f1-trivia-itba.vercel.app/" rel="noopener" target="_blank">Demo <span aria-hidden="true">↗</span><span class="visually-hidden"> (se abre en una pestaña nueva)</span></a> · <a href="https://github.com/lmelgarejoguerrero/F1-trivia" rel="noopener" target="_blank">Código en GitHub <span aria-hidden="true">↗</span><span class="visually-hidden"> (se abre en una pestaña nueva)</span></a></p>
+              <p class="project-links"><a href="/proyectos/trivia-f1-itba-future-day/" data-umami-event="project-view" data-umami-event-project="trivia-f1">Ver el proyecto <span aria-hidden="true">→</span><span class="visually-hidden">: Trivia F1 · ITBA Future Day</span></a> · <a href="https://f1-trivia-itba.vercel.app/" rel="noopener" target="_blank" data-umami-event="project-demo" data-umami-event-project="trivia-f1">Demo <span aria-hidden="true">↗</span><span class="visually-hidden"> (se abre en una pestaña nueva)</span></a> · <a href="https://github.com/lmelgarejoguerrero/F1-trivia" rel="noopener" target="_blank" data-umami-event="project-code" data-umami-event-project="trivia-f1">Código en GitHub <span aria-hidden="true">↗</span><span class="visually-hidden"> (se abre en una pestaña nueva)</span></a></p>
               <ul class="tags" aria-label="Tecnologías">
                 <li>JavaScript</li>
                 <li>Google Apps Script</li>
@@ -582,14 +583,14 @@
           <li class="project-card reveal" data-category="producto">
             <article aria-labelledby="p-atiend">
               <p class="project-kicker">Proyecto propio · Anterior</p>
-              <h3 id="p-atiend"><a href="/proyectos/atiend/">Atiend</a></h3>
+              <h3 id="p-atiend"><a href="/proyectos/atiend/" data-umami-event="project-view" data-umami-event-project="atiend">Atiend</a></h3>
               <p class="project-desc">
                 Proyecto de IA y desarrollo de negocios que llevé adelante junto a un amigo, con dedicación parcial.
                 Relevé necesidades con potenciales clientes, analicé nichos y oportunidades comerciales y participé
                 en la definición y validación de la propuesta de valor. Desarrollé e implementé soluciones de IA
                 para automatizar consultas, pedidos y seguimiento.
               </p>
-              <p class="project-links"><a href="/proyectos/atiend/">Ver el proyecto <span aria-hidden="true">→</span><span class="visually-hidden">: Atiend</span></a></p>
+              <p class="project-links"><a href="/proyectos/atiend/" data-umami-event="project-view" data-umami-event-project="atiend">Ver el proyecto <span aria-hidden="true">→</span><span class="visually-hidden">: Atiend</span></a></p>
               <ul class="tags" aria-label="Tecnologías">
                 <li>IA</li>
                 <li>Supabase</li>
@@ -603,12 +604,12 @@
           <li class="project-card reveal" data-category="web">
             <article aria-labelledby="p-materias">
               <p class="project-kicker">Proyecto personal · Open source</p>
-              <h3 id="p-materias"><a href="/proyectos/mi-carrera-plan-l20/">Mi carrera · Plan L20</a></h3>
+              <h3 id="p-materias"><a href="/proyectos/mi-carrera-plan-l20/" data-umami-event="project-view" data-umami-event-project="plan-l20">Mi carrera · Plan L20</a></h3>
               <p class="project-desc">
                 Tablero personal para organizar la carrera: materias, correlativas, minors y horarios, con las
                 153 materias del catálogo, planificador de cuatrimestres y copias de seguridad en JSON.
               </p>
-              <p class="project-links"><a href="/proyectos/mi-carrera-plan-l20/">Ver el proyecto <span aria-hidden="true">→</span><span class="visually-hidden">: Mi carrera · Plan L20</span></a> · <a href="https://github.com/lmelgarejoguerrero/proyecto-materias" rel="noopener" target="_blank">Código en GitHub <span aria-hidden="true">↗</span><span class="visually-hidden"> (se abre en una pestaña nueva)</span></a></p>
+              <p class="project-links"><a href="/proyectos/mi-carrera-plan-l20/" data-umami-event="project-view" data-umami-event-project="plan-l20">Ver el proyecto <span aria-hidden="true">→</span><span class="visually-hidden">: Mi carrera · Plan L20</span></a> · <a href="https://github.com/lmelgarejoguerrero/proyecto-materias" rel="noopener" target="_blank" data-umami-event="project-code" data-umami-event-project="plan-l20">Código en GitHub <span aria-hidden="true">↗</span><span class="visually-hidden"> (se abre en una pestaña nueva)</span></a></p>
               <ul class="tags" aria-label="Tecnologías">
                 <li>Next.js 16</li>
                 <li>React 19</li>
@@ -621,12 +622,12 @@
           <li class="project-card reveal" data-category="emprendimiento">
             <article aria-labelledby="p-step">
               <p class="project-kicker">BootCamp Emprendedores · Trama ITBA · Mayo 2026</p>
-              <h3 id="p-step"><a href="/proyectos/stepenergy/">StepEnergy</a></h3>
+              <h3 id="p-step"><a href="/proyectos/stepenergy/" data-umami-event="project-view" data-umami-event-project="stepenergy">StepEnergy</a></h3>
               <p class="project-desc">
                 Proyecto del bootcamp de emprendedores: botas piezoeléctricas para generar energía auxiliar
                 en contextos mineros. Trabajamos el problema, la viabilidad y la presentación ante jurados.
               </p>
-              <p class="project-links"><a href="/proyectos/stepenergy/">Ver el proyecto <span aria-hidden="true">→</span><span class="visually-hidden">: StepEnergy</span></a></p>
+              <p class="project-links"><a href="/proyectos/stepenergy/" data-umami-event="project-view" data-umami-event-project="stepenergy">Ver el proyecto <span aria-hidden="true">→</span><span class="visually-hidden">: StepEnergy</span></a></p>
               <ul class="tags" aria-label="Temas">
                 <li>Emprendedorismo</li>
                 <li>Validación</li>
@@ -635,7 +636,7 @@
             </article>
           </li>
         </ul>
-        <p class="more-link reveal"><a href="/proyectos/">Ver todos los proyectos de Lucas Melgarejo <span aria-hidden="true">→</span></a></p>
+        <p class="more-link reveal"><a href="/proyectos/" data-umami-event="projects-all">Ver todos los proyectos de Lucas Melgarejo <span aria-hidden="true">→</span></a></p>
       </div>
     </section>
 
@@ -765,28 +766,28 @@
         <p>Si querés charlar sobre negocios, tecnología, datos, IA aplicada o algún proyecto, me encontrás acá:</p>
         <ul class="contact-links">
           <li class="contact-email">
-            <a href="mailto:lucasmelgarejo1503@gmail.com">
+            <a href="mailto:lucasmelgarejo1503@gmail.com" data-umami-event="contact-email">
               <span class="contact-label">Email</span>
               <span class="contact-value">lucasmelgarejo1503@gmail.com <span aria-hidden="true">↗</span></span>
             </a>
-            <button type="button" class="btn btn-ghost copy-email" data-copy-email="lucasmelgarejo1503@gmail.com">Copiar email</button>
+            <button type="button" class="btn btn-ghost copy-email" data-copy-email="lucasmelgarejo1503@gmail.com" data-umami-event="copy-email">Copiar email</button>
           </li>
           <li>
-            <a href="https://www.linkedin.com/in/lucas-melgarejo" rel="me noopener" target="_blank">
+            <a href="https://www.linkedin.com/in/lucas-melgarejo" rel="me noopener" target="_blank" data-umami-event="contact-linkedin">
               <span class="contact-label">LinkedIn</span>
               <span class="contact-value">linkedin.com/in/lucas-melgarejo <span aria-hidden="true">↗</span></span>
               <span class="visually-hidden"> (se abre en una pestaña nueva)</span>
             </a>
           </li>
           <li>
-            <a href="https://github.com/lmelgarejoguerrero" rel="me noopener" target="_blank">
+            <a href="https://github.com/lmelgarejoguerrero" rel="me noopener" target="_blank" data-umami-event="contact-github">
               <span class="contact-label">GitHub</span>
               <span class="contact-value">github.com/lmelgarejoguerrero <span aria-hidden="true">↗</span></span>
               <span class="visually-hidden"> (se abre en una pestaña nueva)</span>
             </a>
           </li>
         </ul>
-        <p class="more-link"><a href="/cv/">Ver el CV y descargar PDF <span aria-hidden="true">→</span></a> · <a href="/notas/">Leer las notas <span aria-hidden="true">→</span></a></p>
+        <p class="more-link"><a href="/cv/" data-umami-event="contact-cv">Ver el CV y descargar PDF <span aria-hidden="true">→</span></a> · <a href="/notas/" data-umami-event="contact-notes">Leer las notas <span aria-hidden="true">→</span></a></p>
         <div class="contact-actions">
           <button type="button" class="btn btn-ghost copy-btn" id="copy-link" hidden>
             Copiar enlace de esta página
@@ -801,8 +802,8 @@
     <div class="container footer-inner">
       <p>© <span id="year">2026</span> Lucas Melgarejo · Buenos Aires, Argentina</p>
       <p class="footer-email">
-        <a href="mailto:lucasmelgarejo1503@gmail.com">lucasmelgarejo1503@gmail.com</a>
-        <button type="button" class="btn btn-ghost copy-email" data-copy-email="lucasmelgarejo1503@gmail.com">Copiar email</button>
+        <a href="mailto:lucasmelgarejo1503@gmail.com" data-umami-event="footer-email">lucasmelgarejo1503@gmail.com</a>
+        <button type="button" class="btn btn-ghost copy-email" data-copy-email="lucasmelgarejo1503@gmail.com" data-umami-event="copy-email">Copiar email</button>
       </p>
       <nav class="footer-nav" aria-label="Páginas del sitio">
         <a href="/">Inicio</a>

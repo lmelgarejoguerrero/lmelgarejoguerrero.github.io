@@ -83,3 +83,8 @@ Fetch these clean Markdown files instead of HTML:
 - https://lucasmelgarejo.me/en/notes/trama-bootcamp/
 - https://lucasmelgarejo.me/en/notes/f1-trivia-future-day/
 - https://lucasmelgarejo.me/en/notes/paydece-community/
+
+## Feeds
+
+- Notas (ES): https://lucasmelgarejo.me/notas/feed.xml
+- Notes (EN): https://lucasmelgarejo.me/en/notes/feed.xml
