@@ -232,7 +232,7 @@ Bootcamp project: piezoelectric boots to generate auxiliary energy in mining con
 - Pandas
 - Google Sheets
 - Bizagi Modeler
-- Generative AI (ChatGPT)
+- Generative AI
 - GitHub
 
 ### Courses

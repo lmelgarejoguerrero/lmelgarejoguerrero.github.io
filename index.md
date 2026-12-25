@@ -289,7 +289,7 @@ en contextos mineros. Trabajamos el problema, la viabilidad y la presentación a
 
 - Bizagi Modeler
 
-- IA generativa (ChatGPT)
+- IA generativa
 
 - GitHub
 
@@ -351,7 +351,7 @@ En mayo de 2026 participó del BootCamp Emprendedores de Trama ITBA, donde fue s
 
 ### ¿Qué herramientas maneja Lucas Melgarejo?
 
-Según su CV, trabaja con Excel, Power BI, Google Looker Studio, SQL Server, Python, Pandas, Google Sheets, Bizagi Modeler, IA generativa (ChatGPT) y GitHub. En sus proyectos también usa Next.js, React, TypeScript, Supabase, Vercel y Google Apps Script.
+Según su CV, trabaja con Excel, Power BI, Google Looker Studio, SQL Server, Python, Pandas, Google Sheets, Bizagi Modeler, IA generativa y GitHub. En sus proyectos también usa Next.js, React, TypeScript, Supabase, Vercel y Google Apps Script.
 
 ### ¿Dónde se puede contactar a Lucas Melgarejo?
 
