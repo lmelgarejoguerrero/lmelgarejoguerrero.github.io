@@ -330,9 +330,7 @@ hr {
   backdrop-filter: none;
   border-bottom: 1px solid transparent;
   transition: border-color var(--dur) var(--ease),
-    background-color var(--dur) var(--ease),
-    backdrop-filter var(--dur) var(--ease),
-    -webkit-backdrop-filter var(--dur) var(--ease);
+    background-color var(--dur) var(--ease);
 }
 
 .site-header.is-scrolled,
@@ -627,8 +625,15 @@ html.theme-switching *::after {
   --hero-progress: 0;
   position: relative;
   isolation: isolate;
-  height: 175vh;
+  height: 160vh;
   background: #050506;
+}
+
+/* Pantallas bajas: el track del hero no necesita tanto recorrido */
+@media (max-height: 800px) and (min-width: 761px) {
+  .hero {
+    height: 150vh;
+  }
 }
 
 .hero-pin {
@@ -677,8 +682,14 @@ html.theme-switching *::after {
   width: min(78vw, 760px);
   aspect-ratio: 1.04;
   transform: translate(-70%, -72%) rotate(-16deg);
-  background: radial-gradient(closest-side, rgba(128, 166, 255, 0.86), rgba(63, 102, 196, 0.46) 42%, transparent 66%);
-  filter: blur(34px);
+  background: radial-gradient(
+    closest-side,
+    rgba(128, 166, 255, 0.8),
+    rgba(96, 134, 224, 0.52) 26%,
+    rgba(63, 102, 196, 0.28) 46%,
+    rgba(63, 102, 196, 0.09) 64%,
+    transparent 82%
+  );
   opacity: 0.82;
   animation: glow-blue 12s ease-in-out infinite alternate;
 }
@@ -689,8 +700,14 @@ html.theme-switching *::after {
   width: min(72vw, 700px);
   aspect-ratio: 1;
   transform: translate(-28%, -22%) rotate(18deg);
-  background: radial-gradient(closest-side, rgba(255, 178, 106, 0.88), rgba(255, 91, 31, 0.46) 42%, transparent 66%);
-  filter: blur(36px);
+  background: radial-gradient(
+    closest-side,
+    rgba(255, 178, 106, 0.8),
+    rgba(255, 130, 60, 0.5) 26%,
+    rgba(255, 91, 31, 0.26) 46%,
+    rgba(255, 91, 31, 0.08) 64%,
+    transparent 82%
+  );
   opacity: 0.82;
   animation: glow-ember 14s ease-in-out -4s infinite alternate;
 }
@@ -738,13 +755,27 @@ html.theme-switching *::after {
 }
 
 :root[data-theme="light"] .hero-glow-blue {
-  background: radial-gradient(closest-side, rgba(45, 84, 170, 0.28), rgba(45, 84, 170, 0.12) 42%, transparent 66%);
-  opacity: 0.7;
+  background: radial-gradient(
+    closest-side,
+    rgba(45, 84, 170, 0.26),
+    rgba(45, 84, 170, 0.14) 28%,
+    rgba(45, 84, 170, 0.06) 48%,
+    rgba(45, 84, 170, 0.02) 64%,
+    transparent 82%
+  );
+  opacity: 0.72;
 }
 
 :root[data-theme="light"] .hero-glow-ember {
-  background: radial-gradient(closest-side, rgba(234, 88, 12, 0.26), rgba(184, 58, 11, 0.12) 42%, transparent 66%);
-  opacity: 0.68;
+  background: radial-gradient(
+    closest-side,
+    rgba(234, 88, 12, 0.26),
+    rgba(220, 80, 16, 0.14) 28%,
+    rgba(184, 58, 11, 0.06) 48%,
+    rgba(184, 58, 11, 0.02) 64%,
+    transparent 82%
+  );
+  opacity: 0.7;
 }
 
 :root[data-theme="light"] .hero-beam {
@@ -802,14 +833,14 @@ html.theme-switching *::after {
 
 :root[data-theme="light"] .hero-fallback {
   background:
-    radial-gradient(circle at 30% 24%, rgba(255, 250, 242, 0.7), transparent 26%),
-    radial-gradient(circle at 74% 56%, rgba(184, 58, 11, 0.28), transparent 34%),
-    radial-gradient(92% 88% at 32% 24%, #3a3126 0%, #241e16 42%, #16120e 100%);
+    radial-gradient(circle at 30% 24%, rgba(176, 204, 250, 0.66), transparent 26%),
+    radial-gradient(circle at 74% 56%, rgba(238, 112, 42, 0.52), transparent 34%),
+    radial-gradient(92% 88% at 32% 24%, #2c4a84 0%, #1b2f5a 34%, #101b36 62%, #080d1c 100%);
   box-shadow:
-    inset 16px 18px 36px -16px rgba(31, 74, 156, 0.32),
-    inset -18px -20px 40px -14px rgba(184, 58, 11, 0.3),
-    0 0 0 1px rgba(31, 74, 156, 0.22),
-    0 22px 50px -24px rgba(60, 45, 25, 0.35);
+    inset 18px 22px 40px -16px rgba(64, 120, 230, 0.5),
+    inset -20px -24px 44px -14px rgba(230, 96, 30, 0.55),
+    0 0 0 1px rgba(24, 60, 140, 0.4),
+    0 22px 50px -24px rgba(40, 55, 95, 0.45);
 }
 
 .hero-orb {
@@ -926,15 +957,15 @@ html.theme-switching *::after {
 
 :root[data-theme="light"] .hero-orb-body {
   background:
-    radial-gradient(circle at 30% 24%, rgba(255, 250, 242, 0.55), transparent 26%),
-    radial-gradient(circle at 74% 56%, rgba(184, 58, 11, 0.24), transparent 34%),
-    radial-gradient(92% 88% at 32% 24%, #3a3126 0%, #241e16 42%, #16120e 100%);
+    radial-gradient(circle at 30% 24%, rgba(176, 204, 250, 0.55), transparent 26%),
+    radial-gradient(circle at 74% 56%, rgba(238, 112, 42, 0.42), transparent 34%),
+    radial-gradient(92% 88% at 32% 24%, #2c4a84 0%, #1b2f5a 34%, #101b36 62%, #080d1c 100%);
   box-shadow:
-    inset 18px 22px 40px -16px rgba(31, 74, 156, 0.28),
-    inset -20px -24px 44px -14px rgba(184, 58, 11, 0.3),
-    inset 0 0 0 1px rgba(23, 20, 14, 0.08),
-    0 24px 54px -22px rgba(60, 45, 25, 0.28),
-    0 18px 60px -28px rgba(184, 58, 11, 0.22);
+    inset 18px 22px 40px -16px rgba(64, 120, 230, 0.45),
+    inset -20px -24px 44px -14px rgba(230, 96, 30, 0.5),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.08),
+    0 24px 54px -22px rgba(40, 55, 95, 0.4),
+    0 18px 60px -28px rgba(230, 96, 30, 0.3);
 }
 
 :root[data-theme="light"] .hero-orb-body::before {
@@ -1170,15 +1201,31 @@ html.theme-switching *::after {
 }
 
 @media (max-width: 760px) {
+  .hero {
+    height: 150vh;
+  }
+
+  .hero-glow-blue {
+    top: 53%;
+  }
+
+  .hero-glow-ember {
+    top: 57%;
+  }
+
+  .hero-beam {
+    top: 53%;
+  }
+
   .hero-fallback,
   .hero-orb {
-    top: 46%;
-    width: min(58vw, 32svh, 280px);
+    top: 49%;
+    width: min(56vw, 31svh, 268px);
   }
 
   .hero-facts {
     grid-template-columns: 1fr;
-    gap: 0.7rem;
+    gap: 0.62rem;
   }
 
   .hero-facts > div:nth-child(2),
@@ -1197,6 +1244,25 @@ html.theme-switching *::after {
 
   .hero-title {
     font-size: clamp(2.35rem, 12vw, 3.5rem);
+  }
+}
+
+/* Teléfonos bajos (iPhone SE, Android compactos): el orbe se achica un poco
+   para quedar entre los metadatos y el copy sin pisar el texto. */
+@media (max-width: 760px) and (max-height: 760px) {
+  .hero-fallback,
+  .hero-orb {
+    top: 46%;
+    width: min(44vw, 25svh, 200px);
+  }
+
+  .hero-glow-blue,
+  .hero-beam {
+    top: 50%;
+  }
+
+  .hero-glow-ember {
+    top: 54%;
   }
 }
 
