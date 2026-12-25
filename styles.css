@@ -407,39 +407,83 @@ hr {
   gap: 0.4rem;
 }
 
+/* Switch de idioma: dos destinos y un pulgar que marca el activo */
 .lang-switch {
-  display: inline-flex;
+  position: relative;
+  display: inline-grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 1fr;
   align-items: center;
-  gap: 0.15rem;
   min-height: 44px;
-  padding: 0 0.45rem;
+  padding: 4px;
   border: 1px solid var(--line);
   border-radius: var(--pill);
   background: color-mix(in srgb, var(--surface) 70%, transparent);
   font-family: var(--font-mono);
-  font-size: 0.72rem;
-  letter-spacing: 0.06em;
-}
-
-.lang-switch a {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-width: 28px;
-  min-height: 36px;
-  padding: 0 0.28rem;
-  color: var(--muted);
-  text-decoration: none;
-  border-radius: 8px;
-}
-
-.lang-switch a:hover,
-.lang-switch a[aria-current="true"] {
-  color: var(--ink);
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  isolation: isolate;
 }
 
 .lang-switch span {
-  color: var(--line-strong);
+  display: none;
+}
+
+.lang-switch a {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 36px;
+  min-height: 34px;
+  padding: 0 0.5rem;
+  color: var(--muted);
+  text-decoration: none;
+  border-radius: var(--pill);
+  transition: color var(--dur-fast) var(--ease);
+}
+
+.lang-switch a:hover {
+  color: var(--ink);
+}
+
+.lang-switch a:focus-visible {
+  border-radius: var(--pill);
+}
+
+@supports selector(:has(*)) {
+  .lang-switch::before {
+    content: "";
+    position: absolute;
+    top: 4px;
+    bottom: 4px;
+    left: 4px;
+    z-index: 0;
+    width: calc(50% - 4px);
+    border-radius: var(--pill);
+    background: var(--ink);
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.28);
+    transition: transform var(--dur) var(--ease);
+  }
+
+  .lang-switch:has(a[lang="en"][aria-current="true"])::before {
+    transform: translateX(100%);
+  }
+
+  .lang-switch a[aria-current="true"],
+  .lang-switch a[aria-current="true"]:hover {
+    color: var(--bg);
+    font-weight: 600;
+  }
+}
+
+@supports not selector(:has(*)) {
+  .lang-switch a[aria-current="true"] {
+    color: var(--ink);
+    font-weight: 600;
+  }
 }
 
 .theme-toggle,
@@ -1011,6 +1055,14 @@ html.theme-switching *::after {
 .hero-stage.is-live .hero-fallback,
 .hero-stage.is-live .hero-orb {
   opacity: 0;
+}
+
+/* Fuera del viewport: pausa las animaciones decorativas del hero */
+.hero.is-offscreen .hero-glow-blue,
+.hero.is-offscreen .hero-glow-ember,
+.hero.is-offscreen .hero-orb-halo,
+.hero.is-offscreen .hero-orb-body {
+  animation-play-state: paused;
 }
 
 @keyframes orb-float {

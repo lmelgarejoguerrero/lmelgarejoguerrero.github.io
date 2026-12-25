@@ -1004,6 +1004,8 @@
   if ("IntersectionObserver" in window) {
     var io = new IntersectionObserver(function (entries) {
       visible = Boolean(entries[0] && entries[0].isIntersecting);
+      // Pausa también las animaciones CSS decorativas cuando el hero sale de pantalla.
+      hero.classList.toggle("is-offscreen", !visible);
       if (visible) start();
       else stop();
     }, { threshold: 0.01 });
