@@ -17,7 +17,7 @@ para convertir problemas de negocio en producto.
 
 [Ver proyectos](#proyectos)
 [Ver CV](https://lucasmelgarejo.me/cv/)
-[Hablemos](mailto:lucasmelgarejo1503@gmail.com)
+[Hablemos](mailto:lucas@lucasmelgarejo.me)
 
 # Lucas Melgarejo
 
@@ -38,7 +38,8 @@ Proyecto Lingo · Equipo El Huerto
 ## Sobre mí
 
 Soy Lucas Melgarejo, de Buenos Aires. Desde marzo de 2024 curso la Licenciatura en Negocios y Tecnología
-en el Instituto Tecnológico de Buenos Aires (ITBA) y trabajo como pasante Back Office en Newsan.
+en el Instituto Tecnológico de Buenos Aires (ITBA) y trabajo como pasante Back Office en Grupo Newsan,
+dentro del programa #Newgen, donde doy soporte a la operación diaria con foco en procesos, datos y automatización de reportes.
 
 Entre mayo de 2022 y junio de 2023 trabajé como Community Manager en paydece, una plataforma fintech/DeFi:
 analicé KPI en Google Looker Studio, acompañé el onboarding de usuarios y moderé una comunidad global de
@@ -48,7 +49,7 @@ Desarrollé el proyecto propio Atiend y participo en competencias y programas de
 emprendedorismo, como el BootCamp Emprendedores de Trama ITBA (mayo de 2026) y la Tech Trek Picanthon 2026,
 donde mi equipo salió 2.°.
 
-[Leer la biografía completa de Lucas Melgarejo →](https://lucasmelgarejo.me/sobre-mi/)
+[Leer mi biografía completa y las preguntas frecuentes →](https://lucasmelgarejo.me/sobre-mi/)
 
 02
 
@@ -58,11 +59,19 @@ donde mi equipo salió 2.°.
 
 -
 
-Actualidad
+Noviembre 2026 – Actualidad
 
 #### Pasante Back Office
 
-Newsan · Buenos Aires
+Grupo Newsan · Programa #Newgen · Buenos Aires (híbrido)
+
+Doy soporte a la operación diaria en el área de Back Office, con foco en procesos, datos y coordinación entre áreas:
+
+- Hago seguimiento y control de procesos operativos de back office en una operación de gran escala.
+
+- Analizo y ordeno datos para mejorar tiempos de respuesta, trazabilidad y toma de decisiones.
+
+- Automatizo reportes operativos para reducir carga manual y agilizar el seguimiento diario.
 
 -
 
@@ -239,7 +248,7 @@ en contextos mineros. Trabajamos el problema, la viabilidad y la presentación a
 
 - Pitch
 
-[Ver todos los proyectos de Lucas Melgarejo →](https://lucasmelgarejo.me/proyectos/)
+[Ver todos mis proyectos →](https://lucasmelgarejo.me/proyectos/)
 
 04
 
@@ -327,44 +336,12 @@ en contextos mineros. Trabajamos el problema, la viabilidad y la presentación a
 
 06
 
-## Preguntas frecuentes
-
-### ¿Quién es Lucas Melgarejo?
-
-Lucas Melgarejo es un estudiante de la Licenciatura en Negocios y Tecnología del Instituto Tecnológico de Buenos Aires (ITBA), en Buenos Aires, Argentina, y pasante Back Office en Newsan. Antes trabajó como Community Manager en paydece, una plataforma fintech/DeFi, entre mayo de 2022 y junio de 2023.
-
-### ¿Qué estudia Lucas Melgarejo?
-
-Estudia la Licenciatura en Negocios y Tecnología en el ITBA desde marzo de 2024. Antes cursó el CBC y materias de la Licenciatura en Economía en la Universidad de Buenos Aires (UBA), entre 2021 y 2023, y terminó el bachillerato con orientación en Economía en el Instituto Nuestra Señora del Huerto A-97.
-
-### ¿En qué trabajó Lucas Melgarejo en paydece?
-
-Entre mayo de 2022 y junio de 2023 fue Community Manager de paydece (paydece.io), una plataforma fintech/DeFi. Analizó KPI en Google Looker Studio, acompañó el onboarding y resolvió incidencias técnicas de usuarios, escaló y moderó una comunidad global de más de 3.000 miembros y gestionó la comunicación en LinkedIn, Twitter, Instagram, Discord y Telegram.
-
-### ¿Cuáles son los proyectos clave de Lucas Melgarejo?
-
-Sus proyectos clave son Lingo, un apoyo escolar con IA que enseña en vez de resolver, con el que su equipo El Huerto salió 2.° en la Tech Trek Picanthon 2026; la trivia web responsive de Fórmula 1 que construyó y desplegó con un equipo para el ITBA Future Day, con registro de participantes, clasificación para un simulador VR y captura de datos en Google Sheets; Atiend, un proyecto anterior de IA para automatizar la atención comercial por WhatsApp; y Mi carrera · Plan L20, un tablero web para organizar su carrera en el ITBA.
-
-### ¿Qué hizo Lucas Melgarejo en el BootCamp Emprendedores de Trama ITBA?
-
-En mayo de 2026 participó del BootCamp Emprendedores de Trama ITBA, donde fue seleccionado entre 500 postulantes para integrar una cohorte de 150 participantes. Durante tres días hubo charlas, desarrollo y validación de una idea de negocio con un equipo nuevo y una presentación ante jurados.
-
-### ¿Qué herramientas maneja Lucas Melgarejo?
-
-Según su CV, trabaja con Excel, Power BI, Google Looker Studio, SQL Server, Python, Pandas, Google Sheets, Bizagi Modeler, IA generativa y GitHub. En sus proyectos también usa Next.js, React, TypeScript, Supabase, Vercel y Google Apps Script.
-
-### ¿Dónde se puede contactar a Lucas Melgarejo?
-
-Por mail en lucasmelgarejo1503@gmail.com, en LinkedIn (linkedin.com/in/lucas-melgarejo) y en GitHub (github.com/lmelgarejoguerrero).
-
-07
-
 ## Contacto
 
 Si querés charlar sobre negocios, tecnología, datos, IA aplicada o algún proyecto, me encontrás acá:
 
 - [Email
-lucasmelgarejo1503@gmail.com ↗](mailto:lucasmelgarejo1503@gmail.com)
+lucas@lucasmelgarejo.me ↗](mailto:lucas@lucasmelgarejo.me)
 
 - [LinkedIn
 linkedin.com/in/lucas-melgarejo ↗

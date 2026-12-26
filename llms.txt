@@ -1,6 +1,6 @@
 # Lucas Melgarejo
 
-> Lucas Melgarejo is a Business and Technology student at ITBA in Buenos Aires, Argentina, and a Back Office intern at Newsan. He previously worked as Community Manager at paydece and placed 2nd at Tech Trek Picanthon 2026 with Lingo.
+> Lucas Melgarejo is a Business and Technology student at ITBA in Buenos Aires, Argentina, and a Back Office intern at Grupo Newsan (#Newgen), where he supports daily operations with a focus on processes, data, and report automation. He previously worked as Community Manager at paydece and placed 2nd at Tech Trek Picanthon 2026 with Lingo.
 
 Official site: https://lucasmelgarejo.me/
 Last updated: 26 December 2026.
@@ -41,14 +41,14 @@ Fetch these clean Markdown files instead of HTML:
 ## Profile
 
 - Business and Technology student at ITBA since March 2024.
-- Back Office intern at Grupo Newsan (#Newgen), November 2026 – present.
+- Back Office intern at Grupo Newsan (#Newgen), November 2026 – present: tracks and controls back-office operational processes in a large-scale operation, analyzes and organizes data to improve response times, traceability, and decision-making, and automates operational reports to reduce manual workload.
 - Former Community Manager at paydece (May 2022 – June 2023).
 - Co-founded Atiend (January 2026 – October 2026), a past project.
 
 ## Now (December 2026)
 
 - Studying: Business and Technology at ITBA, Buenos Aires (since March 2024).
-- Working: Back Office intern at Grupo Newsan, #Newgen program (since November 2026).
+- Working: Back Office intern at Grupo Newsan, #Newgen program (since November 2026): back-office processes, data analysis, and automation of operational reports.
 - Latest milestone: 2nd place at Tech Trek Picanthon 2026 with Lingo and team El Huerto (December 2026).
 
 ## Projects at a glance
@@ -61,7 +61,7 @@ Fetch these clean Markdown files instead of HTML:
 
 ## Contact
 
-- Email: lucasmelgarejo1503@gmail.com
+- Email: lucas@lucasmelgarejo.me
 - LinkedIn: https://www.linkedin.com/in/lucas-melgarejo
 - GitHub: https://github.com/lmelgarejoguerrero
 - X: https://x.com/lucassmelga

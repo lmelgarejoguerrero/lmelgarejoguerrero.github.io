@@ -299,7 +299,7 @@
       return ok;
     };
     btn.addEventListener("click", function () {
-      var email = btn.getAttribute("data-copy-email") || "lucasmelgarejo1503@gmail.com";
+      var email = btn.getAttribute("data-copy-email") || "lucas@lucasmelgarejo.me";
       var done = function (ok) {
         setFeedback(ok ? t.copiedEmail : t.copyFailed, ok);
       };

@@ -12,7 +12,7 @@ to turn business problems into product.
 
 [View projects](#proyectos)
 [View CV](https://lucasmelgarejo.me/en/cv/)
-[Let's talk](mailto:lucasmelgarejo1503@gmail.com)
+[Let's talk](mailto:lucas@lucasmelgarejo.me)
 
 # Lucas Melgarejo
 
@@ -32,13 +32,13 @@ Lingo · Team El Huerto
 
 ## About
 
-I'm Lucas Melgarejo, from Buenos Aires. Since March 2024 I have been studying Business and Technology at the Instituto Tecnológico de Buenos Aires (ITBA), and I work as a Back Office intern at Newsan.
+I'm Lucas Melgarejo, from Buenos Aires. Since March 2024 I have been studying Business and Technology at the Instituto Tecnológico de Buenos Aires (ITBA), and I work as a Back Office intern at Grupo Newsan, within the #Newgen program, where I support daily operations with a focus on processes, data, and report automation.
 
 From May 2022 to June 2023 I worked as Community Manager at paydece, a fintech/DeFi platform: I analyzed KPIs in Google Looker Studio, supported user onboarding, and moderated a global community of more than 3,000 members. I use Excel, Power BI, SQL, and Python to analyze information and support decisions.
 
 I developed the earlier project Atiend and take part in entrepreneurship programs and competitions, including Trama ITBA's Entrepreneurship BootCamp (May 2026) and Tech Trek Picanthon 2026, where my team placed 2nd.
 
-[Read the full biography of Lucas Melgarejo →](https://lucasmelgarejo.me/en/about/)
+[Read my full biography and FAQ →](https://lucasmelgarejo.me/en/about/)
 
 02
 
@@ -48,11 +48,19 @@ I developed the earlier project Atiend and take part in entrepreneurship program
 
 -
 
-Present
+November 2026 – Present
 
 #### Back Office Intern
 
-Newsan · Buenos Aires
+Grupo Newsan · #Newgen Program · Buenos Aires (hybrid)
+
+I support daily operations in the Back Office area, with a focus on processes, data, and coordination across teams:
+
+- I track and control back-office operational processes in a large-scale operation.
+
+- I analyze and organize data to improve response times, traceability, and decision-making.
+
+- I automate operational reports to reduce manual workload and speed up daily follow-up.
 
 -
 
@@ -202,7 +210,7 @@ Bootcamp project: piezoelectric boots to generate auxiliary energy in mining con
 - Validation
 - Pitch
 
-[See all projects by Lucas Melgarejo →](https://lucasmelgarejo.me/en/projects/)
+[See all my projects →](https://lucasmelgarejo.me/en/projects/)
 
 04
 
@@ -258,32 +266,12 @@ Bootcamp project: piezoelectric boots to generate auxiliary energy in mining con
 
 06
 
-## FAQ
-
-### Who is Lucas Melgarejo?
-
-Lucas Melgarejo is a Business and Technology student at the Instituto Tecnológico de Buenos Aires (ITBA), in Buenos Aires, Argentina, and a Back Office intern at Newsan. He previously worked as Community Manager at paydece, a fintech/DeFi platform, from May 2022 to June 2023.
-
-### What does Lucas Melgarejo study?
-
-He has been studying Business and Technology at ITBA since March 2024. Before that he completed the CBC and Economics courses at Universidad de Buenos Aires (UBA) between 2021 and 2023, and finished high school with an Economics track at Instituto Nuestra Señora del Huerto A-97.
-
-### What did Lucas Melgarejo do at paydece?
-
-From May 2022 to June 2023 he was Community Manager at paydece (paydece.io), a fintech/DeFi platform. He analyzed KPIs in Google Looker Studio, supported onboarding, resolved technical issues, grew and moderated a global community of more than 3,000 members, and managed communication on LinkedIn, Twitter, Instagram, Discord, and Telegram.
-
-### What are Lucas Melgarejo's key projects?
-
-His key projects are Lingo, an AI school-support product that teaches instead of solving, with which team El Huerto placed 2nd at Tech Trek Picanthon 2026; the responsive Formula 1 web trivia he built and deployed with a team for ITBA Future Day; Atiend, a past AI project to automate commercial support on WhatsApp; and My degree · Plan L20, a web board to organize his ITBA degree.
-
-07
-
 ## Contact
 
 If you want to talk about business, technology, data, applied AI, or a project, you can reach me here:
 
 - [Email
-lucasmelgarejo1503@gmail.com ↗](mailto:lucasmelgarejo1503@gmail.com)
+lucas@lucasmelgarejo.me ↗](mailto:lucas@lucasmelgarejo.me)
 
 - [LinkedIn
 linkedin.com/in/lucas-melgarejo ↗](https://www.linkedin.com/in/lucas-melgarejo)

@@ -24,9 +24,15 @@ Business & Technology student at ITBA and Back Office Intern at Grupo Newsan (#N
 
 ### Back Office Intern
 
-Grupo Newsan · #Newgen Internship Program · Nov 2026 – Present
+Grupo Newsan · #Newgen Internship Program · Nov 2026 – Present · Buenos Aires (hybrid)
 
-Commercial operations and support analysis in back office within the #Newgen program.
+I support daily Back Office operations with a focus on processes, data, and coordination across teams.
+
+- Track and control back-office operational processes in a large-scale operation.
+
+- Analyze and organize data to improve response times, traceability, and decision-making.
+
+- Automate operational reports to reduce manual workload and speed up daily follow-up.
 
 ### Community Manager
 
@@ -123,6 +129,6 @@ Instituto Nuestra Señora del Huerto A-97 · 2017 – 2021
 
 ## Contact
 
-- [lucasmelgarejo1503@gmail.com](mailto:lucasmelgarejo1503@gmail.com)
+- [lucas@lucasmelgarejo.me](mailto:lucas@lucasmelgarejo.me)
 
 - [linkedin.com/in/lucas-melgarejo](https://www.linkedin.com/in/lucas-melgarejo)

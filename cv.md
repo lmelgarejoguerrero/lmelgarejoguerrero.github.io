@@ -24,9 +24,15 @@ Estudiante de Negocios y Tecnología en el ITBA y pasante de Back Office en Grup
 
 ### Pasante de Back Office
 
-Grupo Newsan · Programa de Pasantías #Newgen · Nov 2026 – Actualidad
+Grupo Newsan · Programa de Pasantías #Newgen · Nov 2026 – Actualidad · Buenos Aires (híbrido)
 
-Operaciones comerciales y análisis de soporte en back office dentro del programa #Newgen.
+Doy soporte a la operación diaria de Back Office con foco en procesos, datos y coordinación entre áreas.
+
+- Hago seguimiento y control de procesos operativos de back office en una operación de gran escala.
+
+- Analizo y ordeno datos para mejorar tiempos de respuesta, trazabilidad y toma de decisiones.
+
+- Automatizo reportes operativos para reducir carga manual y agilizar el seguimiento diario.
 
 ### Community Manager
 
@@ -123,6 +129,6 @@ Instituto Nuestra Señora del Huerto A-97 · 2017 – 2021
 
 ## Contacto
 
-- [lucasmelgarejo1503@gmail.com](mailto:lucasmelgarejo1503@gmail.com)
+- [lucas@lucasmelgarejo.me](mailto:lucas@lucasmelgarejo.me)
 
 - [linkedin.com/in/lucas-melgarejo](https://www.linkedin.com/in/lucas-melgarejo)
