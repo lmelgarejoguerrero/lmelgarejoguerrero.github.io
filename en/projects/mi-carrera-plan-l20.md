@@ -16,6 +16,14 @@ Personal project · Open source
 [Code on GitHub ↗](https://github.com/lmelgarejoguerrero/proyecto-materias)
 TypePersonal project · open sourceStackNext.js 16, React 19, TypeScript, Tailwind CSS 4
 
+## In 30 seconds
+
+**Problem:** Planning a degree at ITBA meant keeping courses, prerequisites, minors, and schedules in one place.
+
+**What I did:** I built My degree · Plan L20, a personal open-source board with Next.js 16, React 19, TypeScript, and Tailwind CSS 4: the 153 courses in the catalog, a term planner, and JSON backups.
+
+**Result:** The board is published on GitHub as open source.
+
 ## What it includes
 
 - The 153 courses in the catalog.

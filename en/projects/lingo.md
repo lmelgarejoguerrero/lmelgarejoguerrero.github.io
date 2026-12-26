@@ -16,6 +16,14 @@ Lingo is an AI school-support product that teaches instead of solving. With this
 
 EventTech Trek Picanthon 2026Result2nd placeTeamEl HuertoCategoryB2C edtech · Applied AIDateDecember 2026
 
+## In 30 seconds
+
+**Problem:** When a child doesn't understand homework, the adults at home often can't help. In the project's survey, 12% of families said their child last copied the answer from ChatGPT or another AI.
+
+**What I did:** With team El Huerto I presented Lingo, an AI school-support product: Lumi, a tutor that guides with hints and questions instead of giving the answer, plus streaks and a daily WhatsApp report to parents.
+
+**Result:** 2nd place at Tech Trek Picanthon 2026 (December 2026).
+
 ## The problem
 
 When a child does not understand homework, the household often cannot help. According to the project's research, 41% of families said the last time their child had to study something it went badly: 29% did not understand and nobody at home could help, and 12% copied the answer from ChatGPT or another AI. A UNICEF Argentina figure cited in the project says 58% of children aged 9 to 17 had already used ChatGPT and 2 out of 3 use it for school.

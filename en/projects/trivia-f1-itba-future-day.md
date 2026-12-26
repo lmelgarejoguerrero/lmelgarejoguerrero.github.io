@@ -16,6 +16,14 @@ With a team, Lucas Melgarejo built and deployed a **responsive Formula 1 web tri
 [Demo ↗](https://f1-trivia-itba.vercel.app/)[Code on GitHub ↗](https://github.com/lmelgarejoguerrero/F1-trivia)
 EventITBA Future Day (ITBA Future Day x F1 Sprint)TypeWeb app · team projectStackJavaScript, Google Apps Script, Google Sheets, Vercel
 
+## In 30 seconds
+
+**Problem:** The Business and Technology stand at ITBA Future Day needed an activity that drew participants in and, at the same time, captured useful data for the stand and the VR simulator.
+
+**What I did:** With a team I built and deployed a responsive Formula 1 web trivia on Vercel: random question logic, participant registration, ranking for the VR simulator, and data capture in Google Sheets through Apps Script.
+
+**Result:** The trivia went live and was used at the stand to register participants, rank them for the VR simulator, and open conversations with high-school students.
+
 ## What it is
 
 An interactive Formula 1 web app for ITBA Future Day participants. It combines business needs, user experience, and data: participants answer the trivia, register, and the results are stored for the organizers.

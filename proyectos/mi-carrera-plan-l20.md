@@ -18,6 +18,14 @@ Proyecto personal · Open source
 TipoProyecto personal · open source
 StackNext.js 16, React 19, TypeScript, Tailwind CSS 4
 
+## En 30 segundos
+
+**Problema:** Para planificar la carrera en el ITBA hacía falta ordenar en un solo lugar materias, correlativas, minors y horarios.
+
+**Qué hice:** Construí Mi carrera · Plan L20, un tablero personal y open source con Next.js 16, React 19, TypeScript y Tailwind CSS 4: las 153 materias del catálogo, planificador de cuatrimestres y copias de seguridad en JSON.
+
+**Resultado:** El tablero quedó publicado en GitHub como código abierto.
+
 ## Qué incluye
 
 - Las 153 materias del catálogo.

@@ -20,6 +20,14 @@ EquipoEl Huerto
 CategoríaEdtech B2C · IA aplicada
 FechaDiciembre 2026
 
+## En 30 segundos
+
+**Problema:** Cuando un chico no entiende una tarea, muchas veces en casa no pueden ayudarlo. En el relevamiento del proyecto, el 12% de las familias dijo que la última vez copió la respuesta de ChatGPT u otra IA.
+
+**Qué hice:** Con el equipo El Huerto presenté Lingo, un apoyo escolar con IA: Lumi, un tutor que guía con pistas y preguntas en vez de dar la respuesta, con rachas y un reporte diario por WhatsApp a madres y padres.
+
+**Resultado:** 2.° puesto en la Tech Trek Picanthon 2026, en diciembre de 2026.
+
 ## El problema
 
 Cuando un chico no entiende una tarea, muchas veces en casa no pueden ayudarlo. Según el relevamiento del proyecto, el 41% de las familias dijo que la última vez que su hijo tuvo que estudiar algo salió mal: el 29% no entendía y nadie en casa pudo ayudarlo, y el 12% copió la respuesta de ChatGPT u otra IA. Un dato de UNICEF Argentina citado en el proyecto indica que el 58% de los chicos de 9 a 17 años ya usó ChatGPT y que 2 de cada 3 lo usan para la escuela.

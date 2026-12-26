@@ -1,7 +1,7 @@
 /* Lucas Melgarejo · lucasmelgarejo.me
    Interacciones mínimas y accesibles, sin dependencias:
    - Tema: oscuro (por defecto) ↔ claro, persistido en localStorage
-   - Menú móvil accesible (aria-expanded, Escape, clic fuera)
+   - Menú móvil accesible (aria-expanded, foco al abrir y al cerrar, Escape, clic fuera)
    - Barra de progreso de lectura + estado del header
    - Filtro de proyectos por categoría con anuncios ARIA
    - Protección de enlaces placeholder y copiar enlace
@@ -103,30 +103,45 @@
   var siteNav = document.getElementById("site-nav");
 
   if (header && menuToggle && siteNav) {
-    var setMenu = function (open) {
+    var isMenuOpen = function () {
+      return header.classList.contains("is-open");
+    };
+    var setMenu = function (open, restoreFocus) {
+      if (isMenuOpen() === open) return;
       header.classList.toggle("is-open", open);
       menuToggle.setAttribute("aria-expanded", String(open));
       menuToggle.setAttribute("aria-label", open ? t.closeMenu : t.openMenu);
+      if (open) {
+        // Al abrir, el foco pasa al primer enlace del menú.
+        var firstLink = siteNav.querySelector("a[href]");
+        if (firstLink) firstLink.focus();
+      } else if (restoreFocus) {
+        // Al cerrar, el foco vuelve al botón que abrió el menú.
+        menuToggle.focus();
+      }
     };
     menuToggle.addEventListener("click", function () {
-      setMenu(!header.classList.contains("is-open"));
+      var open = !isMenuOpen();
+      setMenu(open, !open);
     });
     siteNav.addEventListener("click", function (event) {
-      if (event.target.closest && event.target.closest("a")) setMenu(false);
+      if (event.target.closest && event.target.closest("a")) setMenu(false, false);
     });
     document.addEventListener("keydown", function (event) {
-      if (event.key === "Escape" && header.classList.contains("is-open")) {
-        setMenu(false);
-        menuToggle.focus();
+      if (event.key === "Escape" && isMenuOpen()) {
+        setMenu(false, true);
       }
     });
     document.addEventListener("click", function (event) {
-      if (!header.classList.contains("is-open")) return;
+      if (!isMenuOpen()) return;
       if (header.contains(event.target)) return;
-      setMenu(false);
+      // Si el clic afuera no cae en otro control, el foco vuelve al botón del menú.
+      var interactive = event.target.closest &&
+        event.target.closest('a[href], button, input, select, textarea, summary, [tabindex]:not([tabindex="-1"])');
+      setMenu(false, !interactive);
     });
     window.addEventListener("resize", function () {
-      if (window.innerWidth > 860 && header.classList.contains("is-open")) setMenu(false);
+      if (window.innerWidth > 860 && isMenuOpen()) setMenu(false, false);
     });
   }
 

@@ -16,6 +16,14 @@ Own project · Past
 
 TypeOwn project · pastDedicationPart time, with a friendFocusApplied AI and business development
 
+## In 30 seconds
+
+**Problem:** Distributors and wholesalers needed to answer inquiries, quote prices, and follow up on sales over WhatsApp; the goal was to automate those tasks with AI.
+
+**What I did:** As co-founder and CBO (January–October 2026), I gathered needs with potential clients, analyzed niches, defined and validated the value proposition, and built and implemented AI agents with Supabase, Vercel, and the Meta ecosystem.
+
+**Result:** AI agents implemented for inquiries, orders, and sales follow-up. The project ran from January to October 2026.
+
 ## What I did at Atiend
 
 - Gathered needs and pain points with potential clients.

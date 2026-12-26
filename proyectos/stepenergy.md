@@ -18,6 +18,14 @@ ProgramaBootCamp Emprendedores · Trama ITBA
 FechaMayo 2026
 SelecciónEntre 500 postulantes · cohorte de 150
 
+## En 30 segundos
+
+**Problema:** En contextos mineros se necesita energía auxiliar: la propuesta fue generar parte de ella con botas piezoeléctricas.
+
+**Qué hice:** En el BootCamp Emprendedores de Trama ITBA (mayo de 2026) trabajé con un equipo nuevo el problema, la viabilidad y el pitch de StepEnergy: botas piezoeléctricas para generar energía auxiliar en contextos mineros.
+
+**Resultado:** Proyecto presentado ante jurados después de tres días de trabajo; fui seleccionado entre 500 postulantes para una cohorte de 150.
+
 ## El bootcamp
 
 En mayo de 2026, Lucas fue seleccionado entre 500 postulantes para integrar una cohorte de 150 participantes del BootCamp Emprendedores de Trama ITBA. Durante tres días hubo charlas, desarrollo y validación de una idea de negocio con un equipo nuevo y una presentación ante jurados.

@@ -19,6 +19,14 @@ EventoITBA Future Day (ITBA Future Day x F1 Sprint)
 TipoAplicación web · proyecto en equipo
 StackJavaScript, Google Apps Script, Google Sheets, Vercel
 
+## En 30 segundos
+
+**Problema:** El stand de Negocios y Tecnología del ITBA Future Day necesitaba una actividad que atrajera participantes y, a la vez, registrara datos útiles para el stand y el simulador VR.
+
+**Qué hice:** Con un equipo construí y desplegué en Vercel una trivia web responsive de Fórmula 1: lógica aleatoria de preguntas, registro de participantes, clasificación para el simulador VR y captura de datos en Google Sheets con Apps Script.
+
+**Resultado:** La trivia quedó online y se usó en el stand para registrar participantes, clasificarlos para el simulador VR y abrir la conversación con estudiantes de secundaria.
+
 ## Qué es
 
 Una aplicación web interactiva con temática de Fórmula 1 pensada para los participantes del ITBA Future Day. Integra necesidades de negocio, experiencia de usuario y datos: los participantes responden la trivia, se registran y los resultados quedan guardados para la organización.

@@ -11,6 +11,16 @@ Biography · Buenos Aires, Argentina
 
 Lucas Melgarejo is a **Business and Technology** student at ITBA and a **Back Office intern at Newsan**. He works at the intersection of business, technology, data, product, and applied AI.
 
+## Now
+
+**Studying:** Business and Technology · ITBA · Buenos Aires · since March 2024
+
+**Working:** Back Office Intern · Grupo Newsan · #Newgen Program · since November 2026
+
+**Latest milestone:** 2nd place at Tech Trek Picanthon 2026 · With Lingo and team El Huerto, in December 2026
+
+Updated December 2026
+
 ## Biography
 
 I'm Lucas Melgarejo, from Buenos Aires. Since March 2024 I have been studying Business and Technology at ITBA and I work as a Back Office intern at Newsan. Before that I completed the CBC and Economics courses at Universidad de Buenos Aires (UBA) between 2021 and 2023, and finished high school with an Economics track at Instituto Nuestra Señora del Huerto A-97.

@@ -14,6 +14,16 @@ Lucas Melgarejo es estudiante de la **Licenciatura en Negocios y Tecnología** e
 ITBA y **pasante Back Office en Newsan**. Trabaja en la intersección de negocios,
 tecnología, datos, producto e IA aplicada.
 
+## Ahora
+
+**Cursando:** Licenciatura en Negocios y Tecnología · ITBA · Buenos Aires · desde marzo de 2024
+
+**Trabajando:** Pasante Back Office · Grupo Newsan · Programa #Newgen · desde noviembre de 2026
+
+**Último hito:** 2.° puesto en la Tech Trek Picanthon 2026 · Con Lingo y el equipo El Huerto, en diciembre de 2026
+
+Actualizado en diciembre de 2026
+
 ## Biografía
 
 Soy Lucas Melgarejo, de Buenos Aires. Desde marzo de 2024 curso la Licenciatura en Negocios y

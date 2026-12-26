@@ -18,6 +18,14 @@ TipoProyecto propio · anterior
 DedicaciónParcial, junto a un amigo
 FocoIA aplicada y desarrollo de negocios
 
+## En 30 segundos
+
+**Problema:** Distribuidores y mayoristas necesitaban responder consultas, cotizar y hacer seguimiento comercial por WhatsApp; el objetivo era automatizar esas tareas con IA.
+
+**Qué hice:** Como cofundador y CBO (enero–octubre de 2026), relevé necesidades con potenciales clientes, analicé nichos, definí y validé la propuesta de valor, y desarrollé e implementé agentes de IA con Supabase, Vercel y el ecosistema Meta.
+
+**Resultado:** Agentes de IA implementados para consultas, pedidos y seguimiento comercial. El proyecto se desarrolló entre enero y octubre de 2026.
+
 ## Qué hice en Atiend
 
 - Relevé necesidades y dolores con potenciales clientes.
