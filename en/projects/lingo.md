@@ -49,9 +49,27 @@ The underlying idea is to learn how to use AI well: ask well, verify, and use it
 
 The project started focused on adults aged 55 to 70 who wanted to learn AI. Data from the first tests led the team to pivot toward families: parents helping children with schoolwork, with a focus on families aged 35 to 44 in CABA, southern Greater Buenos Aires, and Rosario.
 
+## The pitch
+
+The team presented Lingo with a nine-slide pitch: the problem, the solution, a real case, the report to parents, and a closing slide with the business numbers. Some of the slides (in Spanish):
+
+- [Pitch cover: “Apoyo escolar con IA que enseña en vez de resolver”](https://lucasmelgarejo.me/assets/projects/lingo/pitch-portada.webp)
+- [The problem: 41% of families said the last time their child had to study something it went badly](https://lucasmelgarejo.me/assets/projects/lingo/pitch-problema.webp)
+- [The solution: step-by-step guidance, streaks, a report to parents, and using AI well](https://lucasmelgarejo.me/assets/projects/lingo/pitch-solucion.webp)
+- [Ana's case: Lumi guides her through four steps and never writes the answer](https://lucasmelgarejo.me/assets/projects/lingo/pitch-caso-ana.webp)
+- [“Copiar no es aprender”: ChatGPT alone gives the answer; Lumi leads Ana to understand it](https://lucasmelgarejo.me/assets/projects/lingo/pitch-ia-bien-usada.webp)
+- [The report to parents: what the child did, how long they spent, whether they could explain it, and a question for dinner](https://lucasmelgarejo.me/assets/projects/lingo/pitch-reporte.webp)
+- [Closing: results from launch 3 at the GTM Lab (92 families, 1.8% conversion, 3.6× LTV/CAC, and USD 12.99 per month)](https://lucasmelgarejo.me/assets/projects/lingo/pitch-cierre.webp)
+
 ## The team
 
 Lucas Melgarejo was part of team El Huerto, which presented Lingo at Tech Trek Picanthon 2026 and placed 2nd.
+
+Picanthon photos:
+
+- [Team El Huerto members at Tech Trek Picanthon 2026](https://lucasmelgarejo.me/assets/projects/lingo/picanthon-equipo.webp)
+- [Working at night during the Picanthon](https://lucasmelgarejo.me/assets/projects/lingo/picanthon-trabajo.webp)
+- [The Lingo landing page on the laptop, during the Picanthon](https://lucasmelgarejo.me/assets/projects/lingo/laptop-lingo.webp)
 
 ## Other projects by Lucas Melgarejo
 

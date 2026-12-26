@@ -55,8 +55,8 @@ Fetch these clean Markdown files instead of HTML:
 
 - Lingo: AI school-support product whose tutor guides with hints and questions instead of giving the answer; 2nd place at Tech Trek Picanthon 2026 (December 2026).
 - Trivia F1 · ITBA Future Day: responsive Formula 1 web trivia for the Business and Technology stand, with participant registration, VR simulator ranking, and Google Sheets capture (June 2026).
-- Atiend: past project (January–October 2026). Co-founder and CBO; AI agents for WhatsApp sales, quotes, and support for distributors and wholesalers.
-- Mi carrera · Plan L20: open-source Next.js 16 board with the 153 ITBA courses, a term planner, and JSON backups.
+- Atiend: past project (January–October 2026). Co-founder and CBO; AI agents for WhatsApp sales, quotes, and support for distributors and wholesalers. Website (still online): https://www.atiend.com/
+- Mi carrera · Plan L20: open-source Next.js 16 board with the 153 ITBA courses, a term planner, and JSON backups. Live app: https://proyecto-materias.vercel.app/
 - StepEnergy: piezoelectric boots to generate auxiliary energy in mining contexts; Trama ITBA Entrepreneurship BootCamp (May 2026).
 
 ## Contact

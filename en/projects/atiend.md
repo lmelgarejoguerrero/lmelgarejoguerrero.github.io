@@ -13,6 +13,7 @@ Own project · Past
 # Atiend: AI to automate commercial support
 
 **Atiend** was an AI and business-development project that Lucas Melgarejo ran with a friend, part time.
+[Visit the website ↗](https://www.atiend.com/)
 
 TypeOwn project · pastDedicationPart time, with a friendFocusApplied AI and business development
 
@@ -30,6 +31,10 @@ TypeOwn project · pastDedicationPart time, with a friendFocusApplied AI and bus
 - Analyzed niches and commercial opportunities.
 - Helped define and validate the value proposition.
 - Built and implemented AI solutions to automate inquiries, orders, and follow-up.
+
+The project's website is still online: [atiend.com ↗](https://www.atiend.com/).
+
+- [The Atiend home page: orders, quotes, and estimates automated over WhatsApp](https://lucasmelgarejo.me/assets/projects/atiend/sitio-atiend.webp)
 
 ## Technologies
 

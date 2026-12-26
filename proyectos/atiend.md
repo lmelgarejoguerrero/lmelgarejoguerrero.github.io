@@ -13,6 +13,7 @@ Proyecto propio · Anterior
 # Atiend: IA para automatizar la atención comercial
 
 **Atiend** fue un proyecto de IA y desarrollo de negocios que Lucas Melgarejo llevó adelante junto a un amigo, con dedicación parcial.
+[Ver el sitio ↗ (se abre en una pestaña nueva)](https://www.atiend.com/)
 
 TipoProyecto propio · anterior
 DedicaciónParcial, junto a un amigo
@@ -35,6 +36,10 @@ FocoIA aplicada y desarrollo de negocios
 - Participé en la definición y validación de la propuesta de valor.
 
 - Desarrollé e implementé soluciones de IA para automatizar consultas, pedidos y seguimiento.
+
+El sitio del proyecto sigue online: [atiend.com ↗](https://www.atiend.com/).
+
+- [La home de Atiend: pedidos, presupuestos y cotizaciones automatizados por WhatsApp](https://lucasmelgarejo.me/assets/projects/atiend/sitio-atiend.webp)
 
 ## Tecnologías
 

@@ -13,7 +13,7 @@ Proyecto personal · Open source
 # Mi carrera · Plan L20
 
 **Mi carrera · Plan L20** es un tablero personal que armó Lucas Melgarejo para organizar su carrera en el ITBA: materias, correlativas, minors y horarios.
-[Código en GitHub ↗ (se abre en una pestaña nueva)](https://github.com/lmelgarejoguerrero/proyecto-materias)
+[Probar la app ↗ (se abre en una pestaña nueva)](https://proyecto-materias.vercel.app/)[Código en GitHub ↗ (se abre en una pestaña nueva)](https://github.com/lmelgarejoguerrero/proyecto-materias)
 
 TipoProyecto personal · open source
 StackNext.js 16, React 19, TypeScript, Tailwind CSS 4
@@ -24,7 +24,7 @@ StackNext.js 16, React 19, TypeScript, Tailwind CSS 4
 
 **Qué hice:** Construí Mi carrera · Plan L20, un tablero personal y open source con Next.js 16, React 19, TypeScript y Tailwind CSS 4: las 153 materias del catálogo, planificador de cuatrimestres y copias de seguridad en JSON.
 
-**Resultado:** El tablero quedó publicado en GitHub como código abierto.
+**Resultado:** El tablero está online para usar y su código es open source en GitHub.
 
 ## Qué incluye
 
@@ -33,6 +33,10 @@ StackNext.js 16, React 19, TypeScript, Tailwind CSS 4
 - Planificador de cuatrimestres.
 
 - Copias de seguridad en JSON.
+
+La app está online en [proyecto-materias.vercel.app ↗](https://proyecto-materias.vercel.app/).
+
+- [La vista «Mi avance» de la app: carga de materias y plan L20 por cuatrimestre](https://lucasmelgarejo.me/assets/projects/mi-carrera-plan-l20/app-plan-l20.webp)
 
 ## Tecnologías
 

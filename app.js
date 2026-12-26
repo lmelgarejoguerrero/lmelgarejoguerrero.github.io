@@ -5,6 +5,7 @@
    - Barra de progreso de lectura + estado del header
    - Filtro de proyectos por categoría con anuncios ARIA
    - Protección de enlaces placeholder y copiar enlace
+   - Galería de proyectos: vista ampliada con <dialog> nativo
    - Animación de entrada y sección activa en la navegación
 */
 (function () {
@@ -25,6 +26,8 @@
         copyFailed: "Could not copy",
         copiedEmail: "Copied",
         copyEmail: "Copy email",
+        lightbox: "Enlarged image",
+        closeImage: "Close image",
         projectsShown: function (n) {
           return n + (n === 1 ? " project shown" : " projects shown");
         }
@@ -40,6 +43,8 @@
         copyFailed: "No se pudo copiar",
         copiedEmail: "Copiado",
         copyEmail: "Copiar email",
+        lightbox: "Imagen ampliada",
+        closeImage: "Cerrar imagen",
         projectsShown: function (n) {
           return n + (n === 1 ? " proyecto mostrado" : " proyectos mostrados");
         }
@@ -312,6 +317,56 @@
       }
     });
   });
+
+  /* ---------- Galería: vista ampliada con <dialog> nativo ---------- */
+  var lightboxLinks = Array.prototype.slice.call(document.querySelectorAll("a[data-lightbox]"));
+  if (lightboxLinks.length && typeof HTMLDialogElement === "function") {
+    var lightbox = document.createElement("dialog");
+    lightbox.className = "lightbox";
+    lightbox.setAttribute("aria-label", t.lightbox);
+    var lightboxImg = document.createElement("img");
+    lightboxImg.className = "lightbox-img";
+    lightboxImg.decoding = "async";
+    var lightboxCap = document.createElement("p");
+    lightboxCap.className = "lightbox-caption";
+    var lightboxClose = document.createElement("button");
+    lightboxClose.type = "button";
+    lightboxClose.className = "lightbox-close";
+    lightboxClose.setAttribute("aria-label", t.closeImage);
+    lightboxClose.innerHTML = '<span aria-hidden="true">×</span>';
+    lightbox.appendChild(lightboxImg);
+    lightbox.appendChild(lightboxCap);
+    lightbox.appendChild(lightboxClose);
+    document.body.appendChild(lightbox);
+    var lightboxTrigger = null;
+    lightboxLinks.forEach(function (link) {
+      link.addEventListener("click", function (event) {
+        if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button !== 0) return;
+        event.preventDefault();
+        var thumb = link.querySelector("img");
+        var caption = link.getAttribute("data-caption") || "";
+        lightboxTrigger = link;
+        lightboxImg.src = link.getAttribute("href");
+        lightboxImg.alt = thumb ? thumb.alt : "";
+        lightboxCap.textContent = caption;
+        lightboxCap.hidden = !caption;
+        root.classList.add("lightbox-open");
+        lightbox.showModal();
+        lightboxClose.focus();
+      });
+    });
+    lightboxClose.addEventListener("click", function () {
+      lightbox.close();
+    });
+    lightbox.addEventListener("click", function (event) {
+      if (event.target === lightbox) lightbox.close();
+    });
+    lightbox.addEventListener("close", function () {
+      root.classList.remove("lightbox-open");
+      lightboxImg.removeAttribute("src");
+      if (lightboxTrigger) lightboxTrigger.focus();
+    });
+  }
 
   /* ---------- Animación de entrada ---------- */
   var reveals = Array.prototype.slice.call(document.querySelectorAll(".reveal"));

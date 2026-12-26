@@ -26,7 +26,10 @@ ProgramEntrepreneurship BootCamp · Trama ITBADateMay 2026SelectionFrom 500 appl
 
 ## The bootcamp
 
-In May 2026, Lucas was selected from 500 applicants to join a cohort of 150 in Trama ITBA's Entrepreneurship BootCamp. Over three days there were talks, development, and validation of a business idea with a new team, plus a presentation to judges.
+In May 2026, Lucas was selected from 500 applicants to join a cohort of 150 in Trama ITBA's Entrepreneurship BootCamp. Over three days (May 29–31) there were talks, development, and validation of a business idea with a new team, plus a presentation to judges. Trama ITBA's Club de Emprendedores issued him a certificate of participation in the 13th edition.
+
+- [Team photo at Trama ITBA's Entrepreneurship BootCamp (May 2026)](https://lucasmelgarejo.me/assets/projects/stepenergy/bootcamp-equipo.webp)
+- [Certificate of participation in the 13th edition of the BootCamp Emprendedores (May 29–31, 2026)](https://lucasmelgarejo.me/assets/projects/stepenergy/certificado-bootcamp-trama.webp)
 
 ## The project
 

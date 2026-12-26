@@ -28,7 +28,10 @@ SelecciónEntre 500 postulantes · cohorte de 150
 
 ## El bootcamp
 
-En mayo de 2026, Lucas fue seleccionado entre 500 postulantes para integrar una cohorte de 150 participantes del BootCamp Emprendedores de Trama ITBA. Durante tres días hubo charlas, desarrollo y validación de una idea de negocio con un equipo nuevo y una presentación ante jurados.
+En mayo de 2026, Lucas fue seleccionado entre 500 postulantes para integrar una cohorte de 150 participantes del BootCamp Emprendedores de Trama ITBA. Durante tres días (29, 30 y 31 de mayo) hubo charlas, desarrollo y validación de una idea de negocio con un equipo nuevo y una presentación ante jurados. El Club de Emprendedores de Trama del ITBA le extendió el certificado de participación en la decimotercera edición.
+
+- [Foto de equipo del BootCamp Emprendedores de Trama ITBA (mayo de 2026)](https://lucasmelgarejo.me/assets/projects/stepenergy/bootcamp-equipo.webp)
+- [Certificado de participación en la decimotercera edición del BootCamp Emprendedores (29, 30 y 31 de mayo de 2026)](https://lucasmelgarejo.me/assets/projects/stepenergy/certificado-bootcamp-trama.webp)
 
 ## El proyecto
 
